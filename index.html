@@ -297,7 +297,8 @@ nav {
 }
 .cert-card:hover .cert-link { opacity: 1; }
 
-/* HERRAMIENTA */
+/* PROYECTOS */
+.project-list { display: flex; flex-direction: column; gap: var(--space-3); }
 .tool-card {
   border: 1px solid var(--linea); padding: var(--space-10);
   display: grid; grid-template-columns: 1fr auto; gap: var(--space-16); align-items: center;
@@ -480,7 +481,6 @@ footer::before {
         <li><a href="#experiencia" class="nav-item" data-key="nav_exp">Experiencia</a></li>
         <li><a href="#formacion" class="nav-item" data-key="nav_edu">Formación</a></li>
         <li><a href="#proyectos" class="nav-item" data-key="nav_projects">Proyectos</a></li>
-        <li><a href="#herramientas" class="nav-item" data-key="nav_tools">Herramientas</a></li>
         <li><a href="#habilidades" class="nav-item" data-key="nav_skills">Habilidades</a></li>
         <li><a href="#contacto" class="nav-item" data-key="nav_contact">Contacto</a></li>
       </ul>
@@ -725,51 +725,47 @@ footer::before {
 </section>
 </div>
 
-<!-- PROYECTOS -->
+<!-- PROYECTOS (incluye la herramienta de ingeniería de menús) -->
 <div class="wrap-papel">
 <section id="proyectos" class="section">
   <div class="reveal">
     <span class="section-label etiqueta" data-key="sec_projects">03 — Proyectos</span>
   </div>
-  <div class="tool-card reveal">
-    <div>
-      <span class="tool-tag" data-key="proj_tag">Proyecto de Datos · Análisis de Consumo</span>
-      <h3 class="tool-title" data-key="proj_title">The Grocery Report</h3>
-      <p class="tool-desc" data-key="proj_desc">Mi primer proyecto de datos desarrollado desde cero con el objetivo de dominar el ciclo analítico completo: ingesta, limpieza, modelado y visualización final. Aplicado a un entorno real y cotidiano como el consumo de supermercado de una unidad familiar, el proyecto procesa y estructura el histórico de compras para desglosar la evolución de precios por unidad, la distribución del gasto por categoría y los patrones de reaprovisionamiento del hogar.</p>
-    </div>
-    <a href="https://rociogarciadmgz.github.io/the-grocery-report/#idea" target="_blank" class="btn-primary">
-      <span data-key="proj_btn">Ver proyecto</span>
-      <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 10L10 2M10 2H4M10 2v6"/></svg>
-    </a>
-  </div>
-</section>
-</div>
+  <div class="project-list">
 
-<!-- HERRAMIENTA -->
-<div class="wrap-superficie">
-<section id="herramientas" class="section">
-  <div class="reveal">
-    <span class="section-label etiqueta pink" data-key="sec_tools">04 — Herramientas</span>
-  </div>
-  <div class="tool-card reveal">
-    <div>
-      <span class="tool-tag" data-key="tool_tag">Desarrollo Propio · Web App · 2026 · Activo</span>
-      <h3 class="tool-title" data-key="tool_title">Ingeniería de Menús</h3>
-      <p class="tool-desc" data-key="tool_desc">Aplicación interactiva diseñada para analizar la rentabilidad y popularidad de los platos de una carta. Clasifica el menú en base a la matriz de ingeniería de menús (Estrellas, Caballos de batalla, Rompecabezas y Perros) para optimizar los márgenes de beneficio de forma estratégica de un negocio de restauración.</p>
+    <div class="tool-card reveal">
+      <div>
+        <span class="tool-tag" data-key="proj_tag">Proyecto de Datos · Análisis de Consumo</span>
+        <h3 class="tool-title" data-key="proj_title">The Grocery Report</h3>
+        <p class="tool-desc" data-key="proj_desc">Mi primer proyecto de datos desarrollado desde cero con el objetivo de dominar el ciclo analítico completo: ingesta, limpieza, modelado y visualización final. Aplicado a un entorno real y cotidiano como el consumo de supermercado de una unidad familiar, el proyecto procesa y estructura el histórico de compras para desglosar la evolución de precios por unidad, la distribución del gasto por categoría y los patrones de reaprovisionamiento del hogar.</p>
+      </div>
+      <a href="https://rociogarciadmgz.github.io/the-grocery-report/#idea" target="_blank" class="btn-primary">
+        <span data-key="proj_btn">Ver proyecto</span>
+        <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 10L10 2M10 2H4M10 2v6"/></svg>
+      </a>
     </div>
-    <a href="https://rociogarciadmgz.github.io/menu-engineering/" target="_blank" class="btn-primary">
-      <span data-key="tool_btn">Probar herramienta</span>
-      <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 10L10 2M10 2H4M10 2v6"/></svg>
-    </a>
+
+    <div class="tool-card reveal" id="herramientas">
+      <div>
+        <span class="tool-tag" data-key="tool_tag">Desarrollo Propio · Web App · 2026 · Activo</span>
+        <h3 class="tool-title" data-key="tool_title">Ingeniería de Menús</h3>
+        <p class="tool-desc" data-key="tool_desc">Aplicación interactiva diseñada para analizar la rentabilidad y popularidad de los platos de una carta. Clasifica el menú en base a la matriz de ingeniería de menús (Estrellas, Caballos de batalla, Rompecabezas y Perros) para optimizar los márgenes de beneficio de forma estratégica de un negocio de restauración.</p>
+      </div>
+      <a href="https://rociogarciadmgz.github.io/menu-engineering/" target="_blank" class="btn-primary">
+        <span data-key="tool_btn">Probar herramienta</span>
+        <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 10L10 2M10 2H4M10 2v6"/></svg>
+      </a>
+    </div>
+
   </div>
 </section>
 </div>
 
 <!-- HABILIDADES -->
-<div class="wrap-papel">
+<div class="wrap-superficie">
 <section id="habilidades" class="section">
   <div class="reveal">
-    <span class="section-label etiqueta" data-key="sec_skills">05 — Habilidades</span>
+    <span class="section-label etiqueta pink" data-key="sec_skills">04 — Habilidades</span>
   </div>
   <div class="skills-grid">
     <div class="reveal">
@@ -830,7 +826,7 @@ footer::before {
 <script>
 const T = {
   es: {
-    nav_exp:"Experiencia", nav_edu:"Formación", nav_projects:"Proyectos", nav_tools:"Herramientas", nav_skills:"Habilidades", nav_contact:"Contacto",
+    nav_exp:"Experiencia", nav_edu:"Formación", nav_projects:"Proyectos", nav_skills:"Habilidades", nav_contact:"Contacto",
     hero_bio:'Mi perfil profesional se orienta hacia la parte analítica y estratégica de la industria. Aunque cuento con alta formación y experiencia culinaria, mi objetivo es especializarme en la gestión de operaciones, el análisis de datos y la optimización y automatización de procesos para mejorar la eficiencia y la rentabilidad de los negocios de restauración.',
     tk_data:"Análisis de Datos", tk_op:"Gestión Operativa", tk_n8n:"n8n", tk_sql:"SQL · Supabase",
     tk_fb:"F&B Management", tk_ds:"Data Studio", tk_menu:"Ingeniería de Menús", tk_cost:"Control de Costes", tk_ai:"Inteligencia Artificial",
@@ -875,12 +871,11 @@ const T = {
     proj_title:"The Grocery Report",
     proj_desc:"Mi primer proyecto de datos desarrollado desde cero con el objetivo de dominar el ciclo analítico completo: ingesta, limpieza, modelado y visualización final. Aplicado a un entorno real y cotidiano como el consumo de supermercado de una unidad familiar, el proyecto procesa y estructura el histórico de compras para desglosar la evolución de precios por unidad, la distribución del gasto por categoría y los patrones de reaprovisionamiento del hogar.",
     proj_btn:"Ver proyecto",
-    sec_tools:"04 — Herramientas",
     tool_tag:"Desarrollo Propio · Web App · 2026 · Activo",
     tool_title:"Ingeniería de Menús",
     tool_desc:"Aplicación interactiva diseñada para analizar la rentabilidad y popularidad de los platos de una carta. Clasifica el menú en base a la matriz de ingeniería de menús (Estrellas, Caballos de batalla, Rompecabezas y Perros) para optimizar los márgenes de beneficio de forma estratégica de un negocio de restauración.",
     tool_btn:"Probar herramienta",
-    sec_skills:"05 — Habilidades",
+    sec_skills:"04 — Habilidades",
     sk_cat1:"Automatización & Datos", sk_auto_2:"Inteligencia Artificial",
     sk_cat2:"Gestión de Restaurantes", sk_fb:"Alimentación y bebidas",
     sk_inv:"Gestión de inventarios", sk_ops:"Gestión operativa", sk_cost:"Control de costes",
@@ -889,7 +884,7 @@ const T = {
     footer_label:"Contacto"
   },
   en: {
-    nav_exp:"Experience", nav_edu:"Education", nav_projects:"Projects", nav_tools:"Tools", nav_skills:"Skills", nav_contact:"Contact",
+    nav_exp:"Experience", nav_edu:"Education", nav_projects:"Projects", nav_skills:"Skills", nav_contact:"Contact",
     hero_bio:'My professional profile is oriented towards the analytical and strategic side of the industry. Although I have extensive culinary training and experience, my goal is to specialize in operations management, data analysis, and process optimization and automation to improve efficiency and profitability in hospitality businesses.',
     tk_data:"Data Analysis", tk_op:"Operations Management", tk_n8n:"n8n", tk_sql:"SQL · Supabase",
     tk_fb:"F&B Management", tk_ds:"Data Studio", tk_menu:"Menu Engineering", tk_cost:"Cost Control", tk_ai:"Artificial Intelligence",
@@ -934,12 +929,11 @@ const T = {
     proj_title:"The Grocery Report",
     proj_desc:"My first data project built from scratch with the goal of mastering the full analytical cycle: ingestion, cleaning, modeling and final visualization. Applied to a real, everyday setting such as a household's supermarket spending, the project processes and structures the purchase history to break down unit price evolution, spending distribution by category and the household's restocking patterns.",
     proj_btn:"View project",
-    sec_tools:"04 — Tools",
     tool_tag:"Own Development · Web App · 2026 · Active",
     tool_title:"Menu Engineering App",
     tool_desc:"Interactive application designed to analyze the profitability and popularity of menu items. Classifies the menu using the menu engineering matrix (Stars, Plowhorses, Puzzles, and Dogs) to strategically optimize profit margins in a restaurant business.",
     tool_btn:"Try the tool",
-    sec_skills:"05 — Skills",
+    sec_skills:"04 — Skills",
     sk_cat1:"Automation & Data", sk_auto_2:"Artificial Intelligence",
     sk_cat2:"Restaurant Management", sk_fb:"Food & Beverage",
     sk_inv:"Inventory management", sk_ops:"Operations management", sk_cost:"Cost control",
