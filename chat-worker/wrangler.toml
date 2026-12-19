@@ -1,0 +1,11 @@
+name = "cv-chat"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+# Orígenes que pueden llamar al chat (separados por comas)
+ALLOWED_ORIGINS = "https://rociogarciadmgz.github.io,http://localhost:8000,http://127.0.0.1:8000"
+
+# La clave de la API NO va aquí. Guárdala como secreto:
+#   npx wrangler secret put ANTHROPIC_API_KEY
