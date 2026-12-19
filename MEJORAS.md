@@ -9,10 +9,11 @@
 1. **Chat «Pregúntale a mi CV»** (botón flotante y botón del hero). Funciona ya con respuestas locales; si despliegas `chat-worker/`, responde Claude (ver `chat-worker/README.md`).
 2. **Proyectos primero**: la sección de Proyectos va antes que Experiencia y Formación.
 3. **Filtro por habilidad**: al pulsar n8n, Metabase, Gestión operativa, Alimentación y bebidas o Inventarios, se resaltan las experiencias donde se usó.
-4. **Buscador con Ctrl/⌘ + K**: ir a secciones, cambiar tema o idioma, copiar email, descargar el CV, abrir proyectos.
-5. **Modo oscuro** (recuerda la elección y respeta el ajuste del sistema).
-6. **Descargar CV (PDF)**: imprime una versión limpia de la web (sin menú, chat ni animaciones, con todas las experiencias abiertas).
-7. **Barra de progreso de lectura** arriba.
+4. **Buscador con Ctrl/⌘ + K**: ir a secciones, cambiar idioma, copiar email, descargar el CV, abrir proyectos.
+5. **Descargar CV (PDF)**: descarga tu CV real en el idioma de la web (`assets/cv/`).
+6. **Barra de progreso de lectura** arriba.
+7. **Línea de tiempo** en Experiencia, **rol animado** bajo el nombre, **tarjetas de proyecto con inclinación 3D** y **botones magnéticos**.
+8. **Contenido actualizado con el CV en PDF**: TFG, Menu query, Looker, Graphext, Odoo, gestión de cuentas en TRDC y First Certificate.
 
 **Calidad**
 - SEO: título descriptivo, meta description, Open Graph (buena vista previa al compartir en LinkedIn/WhatsApp), datos estructurados `Person` y favicon.

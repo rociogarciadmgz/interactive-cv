@@ -24,22 +24,6 @@
   --header-height: 100px;
 }
 
-/* MODO OSCURO */
-[data-theme="dark"] {
-  color-scheme: dark;
-  --papel: #0f1115;
-  --superficie: #161a21;
-  --linea: #262c36;
-  --tinta: #eef0f3;
-  --tinta-suave: #9aa3b2;
-  --azul: #6ea3ff;
-  --azul-suave: #1b2740;
-  --on-azul: #0f1115;
-  --rosa: #ff6b8b;
-  --rosa-suave: #3a1b24;
-  --focus-ring: 0 0 0 2px #0f1115, 0 0 0 4px #6ea3ff;
-  --sombra: 0 10px 40px -12px rgba(0,0,0,0.6);
-}
 body, nav, .exp-row, .tool-card, .cert-card, .skill-tag, .social-btn, footer, .wrap-superficie, .ticker-wrap {
   transition: background-color 0.3s ease, border-color 0.25s ease, color 0.3s ease, transform 0.2s ease;
 }
@@ -488,9 +472,6 @@ footer::before {
 }
 .icon-btn:hover { border-color: var(--azul); color: var(--azul); }
 .icon-btn svg { width: 16px; height: 16px; }
-.theme-toggle .moon { display: none; }
-[data-theme="dark"] .theme-toggle .sun { display: none; }
-[data-theme="dark"] .theme-toggle .moon { display: block; }
 .kbd {
   font-family: var(--f-mono); font-size: 11px; font-weight: 600;
   border: 1px solid var(--linea); border-bottom-width: 2px; border-radius: var(--radius-sm);
@@ -536,13 +517,13 @@ footer::before {
 .chat-fab {
   position: fixed; right: 24px; bottom: 24px; z-index: 400;
   display: inline-flex; align-items: center; gap: var(--space-2);
-  background: var(--tinta); color: var(--papel); border: none; border-radius: var(--radius-full);
+  background: var(--azul); color: var(--on-azul); border: none; border-radius: var(--radius-full);
   padding: 14px 20px; font-family: var(--f-mono); font-weight: 600; font-size: 13px; letter-spacing: 0.08em;
   box-shadow: var(--sombra); cursor: pointer; transition: transform 0.2s, background 0.2s;
 }
-.chat-fab:hover { transform: translateY(-2px); background: var(--azul); color: var(--on-azul); }
+.chat-fab:hover { transform: translateY(-2px); background: var(--tinta); color: var(--papel); }
 .chat-fab svg { width: 16px; height: 16px; }
-.chat-fab .pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--rosa); box-shadow: 0 0 0 0 var(--rosa); animation: pulse 2s infinite; }
+.chat-fab .pulse { width: 8px; height: 8px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 0 var(--rosa); animation: pulse 2s infinite; }
 @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(240,68,108,0.6); } 70% { box-shadow: 0 0 0 10px rgba(240,68,108,0); } 100% { box-shadow: 0 0 0 0 rgba(240,68,108,0); } }
 
 .chat-panel {
@@ -653,9 +634,6 @@ footer::before {
    MÁS INTERACTIVIDAD
    ========================================================= */
 
-/* Fondo de puntos que reacciona al ratón */
-.hero-canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none; }
-
 /* Rol que se escribe solo */
 .hero-role {
   font-family: var(--f-mono); font-weight: 600; font-size: 18px; line-height: 28px;
@@ -703,13 +681,6 @@ footer::before {
 }
 .tool-card.tilt:hover::after { opacity: 0.9; }
 .tool-card.tilt > * { position: relative; z-index: 1; }
-.tool-card.tilt::before {
-  content: attr(data-num); position: absolute; right: 28px; top: -18px; z-index: 0;
-  font-family: var(--f-titular); font-weight: 700; font-size: 150px; line-height: 1;
-  color: transparent; -webkit-text-stroke: 1.5px var(--linea); pointer-events: none;
-  transition: -webkit-text-stroke-color 0.3s;
-}
-.tool-card.tilt:hover::before { -webkit-text-stroke-color: var(--azul); }
 
 /* Botones magnéticos */
 .magnetic { transition: transform 0.2s ease, background 0.2s, border-color 0.2s, color 0.2s; }
@@ -719,10 +690,9 @@ footer::before {
   .exp-list { padding-left: 26px; }
   .timeline-line { left: 5px; }
   .exp-row::before { left: -27px; top: 28px; width: 12px; height: 12px; }
-  .tool-card.tilt::before { font-size: 96px; right: 12px; top: -10px; }
 }
 @media print {
-  .hero-canvas, .hero-role, .timeline-line, .exp-row::before, .tool-card.tilt::before, .tool-card.tilt::after { display: none !important; }
+  .hero-role, .timeline-line, .exp-row::before, .tool-card.tilt::after { display: none !important; }
   .exp-list { padding-left: 0; }
   .tool-card.tilt { transform: none !important; }
 }

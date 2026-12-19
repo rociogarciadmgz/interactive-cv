@@ -1,7 +1,6 @@
 const T = {
   es: {
     nav_exp:"Experiencia", nav_edu:"Formación", nav_projects:"Proyectos", nav_skills:"Habilidades", nav_contact:"Contacto",
-    hero_bio:'Mi perfil profesional se orienta hacia la parte analítica y estratégica de la industria. Aunque cuento con alta formación y experiencia culinaria, mi objetivo es especializarme en la gestión de operaciones, el análisis de datos y la optimización y automatización de procesos para mejorar la eficiencia y la rentabilidad de los negocios de restauración.',
     tk_data:"Análisis de Datos", tk_op:"Gestión Operativa", tk_n8n:"n8n", tk_sql:"SQL · Supabase",
     tk_fb:"F&B Management", tk_ds:"Data Studio", tk_menu:"Ingeniería de Menús", tk_cost:"Control de Costes", tk_ai:"Inteligencia Artificial",
     sec_exp:"02 — Experiencia",
@@ -9,7 +8,7 @@ const T = {
     exp0_role:"Analista de Datos y Producto", exp0_date:"Jul 2026 — Actualidad",
     exp0_b1:"Análisis de métricas en plataformas de delivery mediante Metabase.",
     exp0_b2:"Creación de dashboards para clientes e insights para propuestas comerciales.",
-    exp0_b3:"Colaboración con el equipo para la mejora continua de la plataforma digital.",
+    exp0_b3:"Gestión de cuentas de clientes e integración de locales, con seguimiento de uso, incidencias de datos y mejoras de producto.",
     badge_intern0:"Prácticas", badge_pt0:"Jornada Parcial",
     exp1_role:"Analista de Operaciones", exp1_date:"May — Jul 2026",
     exp1_b1:"Diseño de dashboards e informes de gestión empresarial.",
@@ -24,7 +23,7 @@ const T = {
     exp3_b1:"Preparación de mise en place y emplatado final durante la campaña de Navidad.",
     badge_pt2:"Jornada Parcial",
     exp4_role:"Auxiliar Administrativa", exp4_date:"Jun — Jul 2025",
-    exp4_b1:"Gestión integral de facturación y conciliación bancaria diaria.",
+    exp4_b1:"Facturación y conciliación bancaria diaria en Odoo.",
     exp4_b2:"Actualización y control de inventario de una bodega con más de 400 referencias.",
     exp4_michelin:"★★ Michelin",
     badge_intern3:"Prácticas", badge_ft2:"Jornada Completa",
@@ -35,26 +34,28 @@ const T = {
     badge_intern4:"Prácticas", badge_ft3:"Jornada Completa",
     sec_edu:"03 — Formación",
     edu_degree:"Grado en Gastronomía e Innovación Culinaria",
-    edu_desc1:"Formación interdisciplinaria que integra la gestión y dirección de empresas del sector gastronómico y de la hostelería, combinando conocimientos teóricos con la práctica directa en cocina, la innovación y la sostenibilidad.",
+    edu_desc1:"Formación interdisciplinaria que integra la gestión y dirección de empresas del sector gastronómico y de la hostelería, combinando conocimientos teóricos con la práctica directa en cocina, la innovación y la sostenibilidad, con especialidad en análisis de datos.",
     sec_certs:"Cursos y Certificaciones",
     cert1_t:"Business Analytics", cert2_t:"n8n + Agentes IA", cert3_t:"MySQL a Supabase", cert4_t:"F&B Management",
     cert1_date:"Mar 2026", cert2_date:"Feb 2026", cert3_date:"Ene 2026", cert4_date:"Oct 2025",
     btn_cert:"Ver →", btn_cert2:"Ver →", btn_cert3:"Ver →", btn_cert4:"Ver →",
     sec_projects:"01 — Proyectos",
-    proj_tag:"Proyecto de Datos · Análisis de Consumo",
+    proj_tag:"Proyecto de Datos · Looker · Graphext",
     proj_title:"The Grocery Report",
     proj_desc:"Mi primer proyecto de datos desarrollado desde cero con el objetivo de dominar el ciclo analítico completo: ingesta, limpieza, modelado y visualización final. Aplicado a un entorno real y cotidiano como el consumo de supermercado de una unidad familiar, el proyecto procesa y estructura el histórico de compras para desglosar la evolución de precios por unidad, la distribución del gasto por categoría y los patrones de reaprovisionamiento del hogar.",
     proj_btn:"Ver proyecto",
     tool_tag:"Desarrollo Propio · Web App · 2026 · Activo",
-    tool_title:"Ingeniería de Menús",
+    tool_title:"Menu query",
     tool_desc:"Aplicación interactiva diseñada para analizar la rentabilidad y popularidad de los platos de una carta. Clasifica el menú en base a la matriz de ingeniería de menús (Estrellas, Caballos de batalla, Rompecabezas y Perros) para optimizar los márgenes de beneficio de forma estratégica de un negocio de restauración.",
     tool_btn:"Probar herramienta",
+    tfg_tag:"Trabajo de Fin de Grado · Forecasting", tfg_title:"Previsión de demanda en delivery",
+    tfg_desc:"Modelo de previsión de la demanda de pedidos a domicilio que incorpora variables exógenas como el clima y los festivos, para anticipar picos de trabajo y ajustar la operativa de los restaurantes.",
     sec_skills:"04 — Habilidades",
-    sk_cat1:"Automatización & Datos", sk_auto_2:"Inteligencia Artificial",
+    sk_cat1:"Automatización & Datos", sk_auto_2:"IA generativa", sk_excel:"Excel y Google Sheets",
     sk_cat2:"Gestión de Restaurantes", sk_fb:"Alimentación y bebidas",
     sk_inv:"Gestión de inventarios", sk_ops:"Gestión operativa", sk_cost:"Control de costes",
     sk_cat3:"Softwares de Gestión", sk_agora:"Ágora",
-    sk_cat4:"Idiomas", lang1:"Español (Nativo)", lang2:"Inglés (B2+)",
+    sk_cat4:"Idiomas", lang1:"Español (Nativo)", lang2:"Inglés (B2 · First Certificate)",
     footer_label:"Contacto",
     cta_chat:"Pregúntale a mi CV", cta_pdf:"Descargar CV (PDF)",
     filter_by:"Filtrando por", filter_clear:"Quitar filtro ×", filter_n:"{n} experiencia(s)",
@@ -66,13 +67,12 @@ const T = {
     chat_err:"Ahora mismo no puedo conectar con la IA. Te respondo con la información básica del CV:",
     cmdk_ph:"Busca una sección, habilidad o acción…", cmdk_empty:"Sin resultados",
     g_section:"Sección", g_action:"Acción", g_link:"Enlace",
-    a_theme:"Cambiar tema claro/oscuro", a_lang:"Switch to English", a_email:"Copiar email", a_pdf:"Descargar CV en PDF", a_chat:"Preguntar a la IA",
+    a_lang:"Switch to English", a_email:"Copiar email", a_pdf:"Descargar CV en PDF", a_chat:"Preguntar a la IA",
     roles:["Análisis de datos para restauración","Automatización de procesos con n8n e IA","Gestión operativa y control de costes","Del pase de cocina al dashboard"],
-    copied:"Email copiado ✓", theme_dark:"Modo oscuro activado", theme_light:"Modo claro activado"
+    copied:"Email copiado ✓"
   },
   en: {
     nav_exp:"Experience", nav_edu:"Education", nav_projects:"Projects", nav_skills:"Skills", nav_contact:"Contact",
-    hero_bio:'My professional profile is oriented towards the analytical and strategic side of the industry. Although I have extensive culinary training and experience, my goal is to specialize in operations management, data analysis, and process optimization and automation to improve efficiency and profitability in hospitality businesses.',
     tk_data:"Data Analysis", tk_op:"Operations Management", tk_n8n:"n8n", tk_sql:"SQL · Supabase",
     tk_fb:"F&B Management", tk_ds:"Data Studio", tk_menu:"Menu Engineering", tk_cost:"Cost Control", tk_ai:"Artificial Intelligence",
     sec_exp:"02 — Experience",
@@ -80,7 +80,7 @@ const T = {
     exp0_role:"Data & Product Analyst", exp0_date:"Jul 2026 — Present",
     exp0_b1:"Analysis of metrics on delivery platforms using Metabase.",
     exp0_b2:"Creation of dashboards for clients and insights for commercial proposals.",
-    exp0_b3:"Collaboration with the team on the continuous improvement of the digital platform.",
+    exp0_b3:"Client account management and restaurant onboarding, including usage tracking, data issues and product improvements.",
     badge_intern0:"Internship", badge_pt0:"Part Time",
     exp1_role:"Operations Analyst", exp1_date:"May — Jul 2026",
     exp1_b1:"Design of dashboards and business management reports.",
@@ -95,7 +95,7 @@ const T = {
     exp3_b1:"Preparation of mise en place and final plating during the Christmas campaign.",
     badge_pt2:"Part Time",
     exp4_role:"Administrative Assistant", exp4_date:"Jun — Jul 2025",
-    exp4_b1:"Comprehensive billing management and daily bank reconciliation.",
+    exp4_b1:"Daily invoicing and bank reconciliation in Odoo.",
     exp4_b2:"Update and control of inventory for a cellar with more than 400 references.",
     exp4_michelin:"★★ Michelin",
     badge_intern3:"Internship", badge_ft2:"Full Time",
@@ -106,26 +106,28 @@ const T = {
     badge_intern4:"Internship", badge_ft3:"Full Time",
     sec_edu:"03 — Education",
     edu_degree:"Bachelor's in Gastronomy and Culinary Innovation",
-    edu_desc1:"Interdisciplinary training integrating the management of companies in the gastronomy and hospitality sector, combining theoretical knowledge with direct kitchen practice, innovation, and sustainability.",
+    edu_desc1:"Interdisciplinary training integrating the management of companies in the gastronomy and hospitality sector, combining theoretical knowledge with direct kitchen practice, innovation, and sustainability, with a specialisation in data analysis.",
     sec_certs:"Courses & Certifications",
     cert1_t:"Business Analytics", cert2_t:"n8n + AI Agents", cert3_t:"MySQL to Supabase", cert4_t:"F&B Management",
     cert1_date:"Mar 2026", cert2_date:"Feb 2026", cert3_date:"Jan 2026", cert4_date:"Oct 2025",
     btn_cert:"View →", btn_cert2:"View →", btn_cert3:"View →", btn_cert4:"View →",
     sec_projects:"01 — Projects",
-    proj_tag:"Data Project · Spending Analysis",
+    proj_tag:"Data Project · Looker · Graphext",
     proj_title:"The Grocery Report",
     proj_desc:"My first data project built from scratch with the goal of mastering the full analytical cycle: ingestion, cleaning, modeling and final visualization. Applied to a real, everyday setting such as a household's supermarket spending, the project processes and structures the purchase history to break down unit price evolution, spending distribution by category and the household's restocking patterns.",
     proj_btn:"View project",
     tool_tag:"Own Development · Web App · 2026 · Active",
-    tool_title:"Menu Engineering App",
+    tool_title:"Menu query",
     tool_desc:"Interactive application designed to analyze the profitability and popularity of menu items. Classifies the menu using the menu engineering matrix (Stars, Plowhorses, Puzzles, and Dogs) to strategically optimize profit margins in a restaurant business.",
     tool_btn:"Try the tool",
+    tfg_tag:"Final Thesis · Forecasting", tfg_title:"Food delivery demand forecasting",
+    tfg_desc:"A demand forecasting model for food delivery orders that includes exogenous variables such as weather and public holidays, to anticipate peaks and adjust restaurant operations.",
     sec_skills:"04 — Skills",
-    sk_cat1:"Automation & Data", sk_auto_2:"Artificial Intelligence",
+    sk_cat1:"Automation & Data", sk_auto_2:"Generative AI", sk_excel:"Excel and Google Sheets",
     sk_cat2:"Restaurant Management", sk_fb:"Food & Beverage",
     sk_inv:"Inventory management", sk_ops:"Operations management", sk_cost:"Cost control",
     sk_cat3:"Management Software", sk_agora:"Agora",
-    sk_cat4:"Languages", lang1:"Spanish (Native)", lang2:"English (B2+)",
+    sk_cat4:"Languages", lang1:"Spanish (Native)", lang2:"English (B2 · First Certificate)",
     footer_label:"Contact",
     cta_chat:"Ask my CV", cta_pdf:"Download CV (PDF)",
     filter_by:"Filtering by", filter_clear:"Clear filter ×", filter_n:"{n} experience(s)",
@@ -137,9 +139,9 @@ const T = {
     chat_err:"I can't reach the AI right now. Here's the basic info from the CV:",
     cmdk_ph:"Search a section, skill or action…", cmdk_empty:"No results",
     g_section:"Section", g_action:"Action", g_link:"Link",
-    a_theme:"Toggle light/dark theme", a_lang:"Cambiar a español", a_email:"Copy email", a_pdf:"Download CV as PDF", a_chat:"Ask the AI",
+    a_lang:"Cambiar a español", a_email:"Copy email", a_pdf:"Download CV as PDF", a_chat:"Ask the AI",
     roles:["Data analysis for hospitality","Process automation with n8n and AI","Operations management and cost control","From the kitchen pass to the dashboard"],
-    copied:"Email copied ✓", theme_dark:"Dark mode on", theme_light:"Light mode on"
+    copied:"Email copied ✓"
   }
 };
 
@@ -209,6 +211,12 @@ function setLang(lang) {
   });
   $('#btn-es').classList.toggle('active', lang === 'es');
   $('#btn-en').classList.toggle('active', lang === 'en');
+  const cv = $('#cvDownload');
+  if (cv) {
+    const file = lang === 'es' ? 'CV_Rocio_Garcia_ES.pdf' : 'CV_Rocio_Garcia_EN.pdf';
+    cv.href = 'assets/cv/' + file;
+    cv.setAttribute('download', file);
+  }
   $('#btn-es').setAttribute('aria-pressed', lang === 'es');
   $('#btn-en').setAttribute('aria-pressed', lang === 'en');
   updateFilterBar();
@@ -217,24 +225,11 @@ function setLang(lang) {
   if (typer.timer) restartTyper();
 }
 
-/* ---------- Tema claro / oscuro ---------- */
-function setTheme(theme, notify) {
-  document.documentElement.setAttribute('data-theme', theme);
-  try { localStorage.setItem('theme', theme); } catch (e) {}
-  const meta = $('meta[name="theme-color"]');
-  if (meta) meta.content = theme === 'dark' ? '#0f1115' : '#3b82f6';
-  if (notify) toast(t(theme === 'dark' ? 'theme_dark' : 'theme_light'));
-}
-function toggleTheme() {
-  setTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark', true);
-}
-$('#themeBtn').addEventListener('click', toggleTheme);
-
 /* ---------- Animación de entrada ---------- */
 window.addEventListener('load', () => {
   setTimeout(() => {
     $$('.name-word').forEach(w => w.classList.add('animate'));
-    ['#hero-role', '#hero-divider', '#hero-bio', '#hero-cta'].forEach(s => $(s).classList.add('animate'));
+    ['#hero-role', '#hero-divider', '#hero-cta'].forEach(s => $(s).classList.add('animate'));
   }, 120);
 });
 
@@ -313,11 +308,11 @@ const LOCAL_KB = [
     es: 'Actualmente trabaja como Analista de Datos y Producto en The Restaurant Data Company (Madrid), analizando métricas de delivery con Metabase y creando dashboards para clientes. Antes, en Azotea Grupo, diseñó dashboards e informes de gestión y estructuró la base de datos de compras.',
     en: 'She currently works as a Data & Product Analyst at The Restaurant Data Company (Madrid), analysing delivery metrics with Metabase and building client dashboards. Before that, at Azotea Grupo, she designed management dashboards and reports and structured the purchasing database.' },
   { k: ['herramient', 'tool', 'software', 'sql', 'n8n', 'supabase', 'habilidad', 'skill', 'odoo', 'gstock'],
-    es: 'Automatización y datos: n8n, IA, Data Studio, SQL, Supabase y Metabase. Softwares de gestión: Gstock, Ágora y Odoo. Además: control de costes, inventarios y gestión operativa.',
-    en: 'Automation & data: n8n, AI, Data Studio, SQL, Supabase and Metabase. Management software: Gstock, Agora and Odoo. Plus cost control, inventory and operations management.' },
-  { k: ['proyect', 'project', 'grocery', 'menu', 'menú', 'app'],
-    es: 'Dos proyectos destacados: «The Grocery Report», un proyecto de datos de principio a fin sobre el gasto de supermercado de un hogar, y una web app de Ingeniería de Menús que clasifica platos en Estrellas, Caballos de batalla, Rompecabezas y Perros.',
-    en: 'Two highlighted projects: “The Grocery Report”, an end-to-end data project on a household\'s supermarket spending, and a Menu Engineering web app that classifies dishes as Stars, Plowhorses, Puzzles and Dogs.' },
+    es: 'Automatización y datos: n8n, IA generativa, SQL, Supabase, Metabase, Looker, Graphext, Data Studio, Excel y Google Sheets. Softwares de gestión: Gstock, Ágora y Odoo. Además: control de costes, inventarios y gestión operativa.',
+    en: 'Automation & data: n8n, generative AI, SQL, Supabase, Metabase, Looker, Graphext, Data Studio, Excel and Google Sheets. Management software: Gstock, Agora and Odoo. Plus cost control, inventory and operations management.' },
+  { k: ['proyect', 'project', 'grocery', 'menu', 'menú', 'app', 'tfg', 'thesis', 'prevision', 'forecast'],
+    es: 'Tres proyectos: «The Grocery Report», análisis de tickets de supermercado con Looker y Graphext; «Menu query», una web de ingeniería de menús que clasifica los platos por popularidad y margen; y su TFG sobre previsión de demanda en delivery con variables como el clima y los festivos.',
+    en: 'Three projects: “The Grocery Report”, a supermarket receipt analysis with Looker and Graphext; “Menu query”, a menu engineering web app based on dish popularity and margin; and her final thesis on food delivery demand forecasting using weather and holidays.' },
   { k: ['michelin', 'cocina', 'kitchen', 'chef', 'restaurante', 'restaurant'],
     es: 'Tiene experiencia en alta cocina: Maruja Limón (★ Michelin, Vigo) como ayudante de cocina y Pepe Vieira (★★ Michelin, Poio) como auxiliar administrativa, gestionando facturación e inventario de una bodega de más de 400 referencias.',
     en: 'She has fine-dining experience: Maruja Limón (★ Michelin, Vigo) as a kitchen assistant and Pepe Vieira (★★ Michelin, Poio) as an administrative assistant, handling billing and inventory for a 400+ reference wine cellar.' },
@@ -325,7 +320,7 @@ const LOCAL_KB = [
     es: 'Estudia el Grado en Gastronomía e Innovación Culinaria en Madrid Culinary Campus (2023–2027). Certificaciones: Business Analytics (Comillas), n8n + Agentes IA, MySQL a Supabase (Udemy) y F&B Management (Coursera).',
     en: 'She is studying a Bachelor\'s in Gastronomy and Culinary Innovation at Madrid Culinary Campus (2023–2027). Certifications: Business Analytics (Comillas), n8n + AI Agents, MySQL to Supabase (Udemy) and F&B Management (Coursera).' },
   { k: ['idioma', 'language', 'ingl', 'english', 'españ', 'spanish'],
-    es: 'Español nativo e inglés B2+.', en: 'Native Spanish and B2+ English.' },
+    es: 'Español nativo e inglés B2 (First Certificate).', en: 'Native Spanish and B2 English (First Certificate).' },
   { k: ['contact', 'email', 'correo', 'linkedin', 'hablar', 'reach'],
     es: 'Puedes escribirle a rociogarciadmgz@gmail.com o encontrarla en LinkedIn (rocio-garcia-dominguez).',
     en: 'You can email her at rociogarciadmgz@gmail.com or find her on LinkedIn (rocio-garcia-dominguez).' },
@@ -436,10 +431,9 @@ function cmdkItems() {
     { label: T[currentLang].nav_skills, grp: 'g_section', run: go('#habilidades') },
     { label: T[currentLang].nav_contact, grp: 'g_section', run: go('#contacto') },
     { label: t('a_chat'), grp: 'g_action', run: openChat },
-    { label: t('a_theme'), grp: 'g_action', run: toggleTheme },
     { label: t('a_lang'), grp: 'g_action', run: () => setLang(currentLang === 'es' ? 'en' : 'es') },
     { label: t('a_email'), grp: 'g_action', run: copyEmail },
-    { label: t('a_pdf'), grp: 'g_action', run: () => setTimeout(() => window.print(), 100) },
+    { label: t('a_pdf'), grp: 'g_action', run: () => $('#cvDownload').click() },
     { label: 'LinkedIn', grp: 'g_link', run: () => window.open('https://linkedin.com/in/rocio-garcia-dominguez', '_blank', 'noopener') },
     { label: 'GitHub', grp: 'g_link', run: () => window.open('https://github.com/rociogarciadmgz', '_blank', 'noopener') },
     { label: 'The Grocery Report', grp: 'g_link', run: () => window.open('https://rociogarciadmgz.github.io/the-grocery-report/#idea', '_blank', 'noopener') },
@@ -537,51 +531,6 @@ function typeLoop() {
   typer.timer = setTimeout(typeLoop, wait);
 }
 function restartTyper() { clearTimeout(typer.timer); typer.i = 0; typer.pos = 0; typer.del = false; typeLoop(); }
-
-/* ---------- Fondo de puntos interactivo ---------- */
-(function heroDots() {
-  const canvas = $('#heroCanvas'), hero = $('#inicio');
-  if (!canvas) return;
-  const ctx = canvas.getContext('2d');
-  const GAP = 28;
-  let w, h, dpr, dots = [], mouse = { x: -999, y: -999 }, running = false, t0 = performance.now();
-  function resize() {
-    dpr = Math.min(devicePixelRatio || 1, 2);
-    w = hero.clientWidth; h = hero.clientHeight;
-    canvas.width = w * dpr; canvas.height = h * dpr;
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    dots = [];
-    for (let y = GAP / 2; y < h; y += GAP) for (let x = GAP / 2; x < w; x += GAP) dots.push({ x, y });
-  }
-  function color(v) { return getComputedStyle(document.documentElement).getPropertyValue(v).trim(); }
-  function draw(now) {
-    const azul = color('--azul'), linea = color('--tinta-suave');
-    ctx.clearRect(0, 0, w, h);
-    // Sin ratón (móvil), el foco se pasea solo
-    let mx = mouse.x, my = mouse.y;
-    if (mx < -900) { const s = (now - t0) / 2600; mx = w * (0.55 + 0.3 * Math.cos(s)); my = h * (0.45 + 0.3 * Math.sin(s * 1.3)); }
-    for (const d of dots) {
-      const dx = d.x - mx, dy = d.y - my, dist = Math.sqrt(dx * dx + dy * dy);
-      const f = Math.max(0, 1 - dist / 170);
-      const push = f * 10;
-      const x = d.x + (dist ? dx / dist : 0) * push, y = d.y + (dist ? dy / dist : 0) * push;
-      ctx.globalAlpha = 0.16 + f * 0.75;
-      ctx.fillStyle = f > 0.05 ? azul : linea;
-      ctx.beginPath(); ctx.arc(x, y, 1.1 + f * 2.2, 0, Math.PI * 2); ctx.fill();
-    }
-    ctx.globalAlpha = 1;
-    if (running) requestAnimationFrame(draw);
-  }
-  resize();
-  addEventListener('resize', resize);
-  hero.addEventListener('mousemove', e => { const r = hero.getBoundingClientRect(); mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top; });
-  hero.addEventListener('mouseleave', () => { mouse.x = mouse.y = -999; });
-  if (reduceMotion) { draw(performance.now()); return; }
-  new IntersectionObserver(([e]) => {
-    if (e.isIntersecting && !running) { running = true; requestAnimationFrame(draw); }
-    else if (!e.isIntersecting) running = false;
-  }).observe(hero);
-})();
 
 /* ---------- Línea de tiempo que se rellena al hacer scroll ---------- */
 function updateTimeline() {
