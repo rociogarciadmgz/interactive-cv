@@ -65,9 +65,9 @@
     <a href="#inicio" class="nav-logo" aria-label="RG. — Inicio"><span class="r">R</span>G<span class="dot">.</span></a>
     <div class="nav-right">
       <ul class="nav-links">
+        <li><a href="#proyectos" class="nav-item" data-key="nav_projects">Proyectos</a></li>
         <li><a href="#experiencia" class="nav-item" data-key="nav_exp">Experiencia</a></li>
         <li><a href="#formacion" class="nav-item" data-key="nav_edu">Formación</a></li>
-        <li><a href="#proyectos" class="nav-item" data-key="nav_projects">Proyectos</a></li>
         <li><a href="#habilidades" class="nav-item" data-key="nav_skills">Habilidades</a></li>
         <li><a href="#contacto" class="nav-item" data-key="nav_contact">Contacto</a></li>
       </ul>
@@ -109,12 +109,6 @@
         <span data-key="cta_pdf">Descargar CV (PDF)</span>
       </button>
     </div>
-    <div class="hero-stats" id="hero-stats">
-      <div class="stat"><div class="stat-num" data-count="6">0</div><div class="stat-label" data-key="st_exp">Experiencias</div></div>
-      <div class="stat"><div class="stat-num" data-count="3" data-suffix="★">0</div><div class="stat-label" data-key="st_mich">Estrellas Michelin</div></div>
-      <div class="stat"><div class="stat-num" data-count="4">0</div><div class="stat-label" data-key="st_cert">Certificaciones</div></div>
-      <div class="stat"><div class="stat-num" data-count="400" data-suffix="+">0</div><div class="stat-label" data-key="st_ref">Refs. de bodega</div></div>
-    </div>
   </div>
 </header>
 
@@ -142,11 +136,47 @@
   </div>
 </div>
 
-<!-- EXPERIENCIA -->
+<!-- PROYECTOS -->
 <div class="wrap-papel">
+<section id="proyectos" class="section">
+  <div class="reveal">
+    <span class="section-label etiqueta" data-key="sec_projects">01 — Proyectos</span>
+  </div>
+  <div class="project-list">
+
+    <div class="tool-card reveal">
+      <div>
+        <span class="tool-tag" data-key="proj_tag">Proyecto de Datos · Análisis de Consumo</span>
+        <h3 class="tool-title" data-key="proj_title">The Grocery Report</h3>
+        <p class="tool-desc" data-key="proj_desc">Mi primer proyecto de datos desarrollado desde cero con el objetivo de dominar el ciclo analítico completo: ingesta, limpieza, modelado y visualización final. Aplicado a un entorno real y cotidiano como el consumo de supermercado de una unidad familiar, el proyecto procesa y estructura el histórico de compras para desglosar la evolución de precios por unidad, la distribución del gasto por categoría y los patrones de reaprovisionamiento del hogar.</p>
+      </div>
+      <a href="https://rociogarciadmgz.github.io/the-grocery-report/#idea" target="_blank" rel="noopener" class="btn-primary">
+        <span data-key="proj_btn">Ver proyecto</span>
+        <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 10L10 2M10 2H4M10 2v6"/></svg>
+      </a>
+    </div>
+
+    <div class="tool-card reveal" id="herramientas">
+      <div>
+        <span class="tool-tag" data-key="tool_tag">Desarrollo Propio · Web App · 2026 · Activo</span>
+        <h3 class="tool-title" data-key="tool_title">Ingeniería de Menús</h3>
+        <p class="tool-desc" data-key="tool_desc">Aplicación interactiva diseñada para analizar la rentabilidad y popularidad de los platos de una carta. Clasifica el menú en base a la matriz de ingeniería de menús (Estrellas, Caballos de batalla, Rompecabezas y Perros) para optimizar los márgenes de beneficio de forma estratégica de un negocio de restauración.</p>
+      </div>
+      <a href="https://rociogarciadmgz.github.io/menu-engineering/" target="_blank" rel="noopener" class="btn-primary">
+        <span data-key="tool_btn">Probar herramienta</span>
+        <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 10L10 2M10 2H4M10 2v6"/></svg>
+      </a>
+    </div>
+
+  </div>
+</section>
+</div>
+
+<!-- EXPERIENCIA -->
+<div class="wrap-superficie">
 <section id="experiencia" class="section">
   <div class="reveal">
-    <span class="section-label etiqueta" data-key="sec_exp">01 — Experiencia</span>
+    <span class="section-label etiqueta pink" data-key="sec_exp">02 — Experiencia</span>
   </div>
   <div class="filter-bar" id="filterBar" role="status">
     <span><span data-key="filter_by">Filtrando por</span> <strong id="filterName"></strong> · <span id="filterCount"></span></span>
@@ -286,10 +316,10 @@
 </div>
 
 <!-- FORMACIÓN -->
-<div class="wrap-superficie">
+<div class="wrap-papel">
 <section id="formacion" class="section">
   <div class="reveal">
-    <span class="section-label etiqueta pink" data-key="sec_edu">02 — Formación</span>
+    <span class="section-label etiqueta" data-key="sec_edu">03 — Formación</span>
   </div>
   <div class="edu-grid reveal">
     <div>
@@ -335,70 +365,6 @@
         </a>
       </div>
     </div>
-  </div>
-</section>
-</div>
-
-<!-- PROYECTOS (incluye la herramienta de ingeniería de menús) -->
-<div class="wrap-papel">
-<section id="proyectos" class="section">
-  <div class="reveal">
-    <span class="section-label etiqueta" data-key="sec_projects">03 — Proyectos</span>
-  </div>
-  <div class="project-list">
-
-    <div class="tool-card reveal">
-      <div>
-        <span class="tool-tag" data-key="proj_tag">Proyecto de Datos · Análisis de Consumo</span>
-        <h3 class="tool-title" data-key="proj_title">The Grocery Report</h3>
-        <p class="tool-desc" data-key="proj_desc">Mi primer proyecto de datos desarrollado desde cero con el objetivo de dominar el ciclo analítico completo: ingesta, limpieza, modelado y visualización final. Aplicado a un entorno real y cotidiano como el consumo de supermercado de una unidad familiar, el proyecto procesa y estructura el histórico de compras para desglosar la evolución de precios por unidad, la distribución del gasto por categoría y los patrones de reaprovisionamiento del hogar.</p>
-      </div>
-      <a href="https://rociogarciadmgz.github.io/the-grocery-report/#idea" target="_blank" rel="noopener" class="btn-primary">
-        <span data-key="proj_btn">Ver proyecto</span>
-        <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 10L10 2M10 2H4M10 2v6"/></svg>
-      </a>
-    </div>
-
-    <div class="demo-card reveal" id="demo">
-      <div>
-        <span class="tool-tag" data-key="demo_tag">Demo en vivo · Pruébala aquí</span>
-        <h3 class="demo-title" data-key="demo_title">¿En qué cuadrante está tu plato?</h3>
-        <p class="demo-desc" data-key="demo_desc">Mueve los controles para simular la popularidad y el margen de un plato frente a la media de la carta. Es una versión mini de mi herramienta de ingeniería de menús.</p>
-        <div class="demo-field">
-          <label for="popRange"><span data-key="demo_pop">Popularidad vs. media</span><output id="popOut">120%</output></label>
-          <input type="range" id="popRange" min="20" max="200" value="120">
-        </div>
-        <div class="demo-field">
-          <label for="marRange"><span data-key="demo_mar">Margen vs. media</span><output id="marOut">80%</output></label>
-          <input type="range" id="marRange" min="20" max="200" value="80">
-        </div>
-        <p class="demo-verdict" id="demoVerdict" aria-live="polite"></p>
-      </div>
-      <div class="matrix-wrap">
-        <div class="matrix" id="matrix">
-          <div class="quad" data-q="puzzle"><span class="q-emoji">🧩</span><span data-key="q_puzzle">Rompecabezas</span></div>
-          <div class="quad" data-q="star"><span class="q-emoji">⭐</span><span data-key="q_star">Estrella</span></div>
-          <div class="quad" data-q="dog"><span class="q-emoji">🐶</span><span data-key="q_dog">Perro</span></div>
-          <div class="quad" data-q="horse"><span class="q-emoji">🐴</span><span data-key="q_horse">Caballo de batalla</span></div>
-          <div class="matrix-dot" id="matrixDot"></div>
-          <span class="axis-x" data-key="axis_pop">Popularidad →</span>
-          <span class="axis-y" data-key="axis_mar">Margen →</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="tool-card reveal" id="herramientas">
-      <div>
-        <span class="tool-tag" data-key="tool_tag">Desarrollo Propio · Web App · 2026 · Activo</span>
-        <h3 class="tool-title" data-key="tool_title">Ingeniería de Menús</h3>
-        <p class="tool-desc" data-key="tool_desc">Aplicación interactiva diseñada para analizar la rentabilidad y popularidad de los platos de una carta. Clasifica el menú en base a la matriz de ingeniería de menús (Estrellas, Caballos de batalla, Rompecabezas y Perros) para optimizar los márgenes de beneficio de forma estratégica de un negocio de restauración.</p>
-      </div>
-      <a href="https://rociogarciadmgz.github.io/menu-engineering/" target="_blank" rel="noopener" class="btn-primary">
-        <span data-key="tool_btn">Probar herramienta</span>
-        <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 10L10 2M10 2H4M10 2v6"/></svg>
-      </a>
-    </div>
-
   </div>
 </section>
 </div>

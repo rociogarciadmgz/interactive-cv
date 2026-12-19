@@ -7,13 +7,12 @@
 
 **Interactividad nueva**
 1. **Chat «Pregúntale a mi CV»** (botón flotante y botón del hero). Funciona ya con respuestas locales; si despliegas `chat-worker/`, responde Claude (ver `chat-worker/README.md`).
-2. **Demo de ingeniería de menús** en Proyectos: dos controles (popularidad y margen) mueven un punto por la matriz Estrella / Caballo / Rompecabezas / Perro y dan una recomendación.
+2. **Proyectos primero**: la sección de Proyectos va antes que Experiencia y Formación.
 3. **Filtro por habilidad**: al pulsar n8n, Metabase, Gestión operativa, Alimentación y bebidas o Inventarios, se resaltan las experiencias donde se usó.
 4. **Buscador con Ctrl/⌘ + K**: ir a secciones, cambiar tema o idioma, copiar email, descargar el CV, abrir proyectos.
 5. **Modo oscuro** (recuerda la elección y respeta el ajuste del sistema).
-6. **Cifras animadas** en el hero: 6 experiencias, 3★ Michelin, 4 certificaciones, 400+ referencias.
-7. **Descargar CV (PDF)**: imprime una versión limpia de la web (sin menú, chat ni animaciones, con todas las experiencias abiertas).
-8. **Barra de progreso de lectura** arriba.
+6. **Descargar CV (PDF)**: imprime una versión limpia de la web (sin menú, chat ni animaciones, con todas las experiencias abiertas).
+7. **Barra de progreso de lectura** arriba.
 
 **Calidad**
 - SEO: título descriptivo, meta description, Open Graph (buena vista previa al compartir en LinkedIn/WhatsApp), datos estructurados `Person` y favicon.

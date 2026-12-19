@@ -4,7 +4,7 @@ const T = {
     hero_bio:'Mi perfil profesional se orienta hacia la parte analítica y estratégica de la industria. Aunque cuento con alta formación y experiencia culinaria, mi objetivo es especializarme en la gestión de operaciones, el análisis de datos y la optimización y automatización de procesos para mejorar la eficiencia y la rentabilidad de los negocios de restauración.',
     tk_data:"Análisis de Datos", tk_op:"Gestión Operativa", tk_n8n:"n8n", tk_sql:"SQL · Supabase",
     tk_fb:"F&B Management", tk_ds:"Data Studio", tk_menu:"Ingeniería de Menús", tk_cost:"Control de Costes", tk_ai:"Inteligencia Artificial",
-    sec_exp:"01 — Experiencia",
+    sec_exp:"02 — Experiencia",
     exp_hint:"Toca cualquier experiencia para ver los detalles ↑",
     exp0_role:"Analista de Datos y Producto", exp0_date:"Jul 2026 — Actualidad",
     exp0_b1:"Análisis de métricas en plataformas de delivery mediante Metabase.",
@@ -33,14 +33,14 @@ const T = {
     exp5_b2:"Responsable del acabado y emplatado final durante el pase.",
     exp5_michelin:"★ Michelin",
     badge_intern4:"Prácticas", badge_ft3:"Jornada Completa",
-    sec_edu:"02 — Formación",
+    sec_edu:"03 — Formación",
     edu_degree:"Grado en Gastronomía e Innovación Culinaria",
     edu_desc1:"Formación interdisciplinaria que integra la gestión y dirección de empresas del sector gastronómico y de la hostelería, combinando conocimientos teóricos con la práctica directa en cocina, la innovación y la sostenibilidad.",
     sec_certs:"Cursos y Certificaciones",
     cert1_t:"Business Analytics", cert2_t:"n8n + Agentes IA", cert3_t:"MySQL a Supabase", cert4_t:"F&B Management",
     cert1_date:"Mar 2026", cert2_date:"Feb 2026", cert3_date:"Ene 2026", cert4_date:"Oct 2025",
     btn_cert:"Ver →", btn_cert2:"Ver →", btn_cert3:"Ver →", btn_cert4:"Ver →",
-    sec_projects:"03 — Proyectos",
+    sec_projects:"01 — Proyectos",
     proj_tag:"Proyecto de Datos · Análisis de Consumo",
     proj_title:"The Grocery Report",
     proj_desc:"Mi primer proyecto de datos desarrollado desde cero con el objetivo de dominar el ciclo analítico completo: ingesta, limpieza, modelado y visualización final. Aplicado a un entorno real y cotidiano como el consumo de supermercado de una unidad familiar, el proyecto procesa y estructura el histórico de compras para desglosar la evolución de precios por unidad, la distribución del gasto por categoría y los patrones de reaprovisionamiento del hogar.",
@@ -57,18 +57,8 @@ const T = {
     sk_cat4:"Idiomas", lang1:"Español (Nativo)", lang2:"Inglés (B2+)",
     footer_label:"Contacto",
     cta_chat:"Pregúntale a mi CV", cta_pdf:"Descargar CV (PDF)",
-    st_exp:"Experiencias", st_mich:"Estrellas Michelin", st_cert:"Certificaciones", st_ref:"Refs. de bodega",
     filter_by:"Filtrando por", filter_clear:"Quitar filtro ×", filter_n:"{n} experiencia(s)",
     skills_hint:"Pulsa una habilidad para ver dónde la he aplicado ↑",
-    demo_tag:"Demo en vivo · Pruébala aquí", demo_title:"¿En qué cuadrante está tu plato?",
-    demo_desc:"Mueve los controles para simular la popularidad y el margen de un plato frente a la media de la carta. Es una versión mini de mi herramienta de ingeniería de menús.",
-    demo_pop:"Popularidad vs. media", demo_mar:"Margen vs. media",
-    q_star:"Estrella", q_horse:"Caballo de batalla", q_puzzle:"Rompecabezas", q_dog:"Perro",
-    axis_pop:"Popularidad →", axis_mar:"Margen →",
-    v_star:"⭐ Estrella: popular y rentable. Mantén la receta, dale visibilidad en carta y cuida la calidad.",
-    v_horse:"🐴 Caballo de batalla: se vende mucho pero deja poco margen. Revisa escandallo, ración o precio.",
-    v_puzzle:"🧩 Rompecabezas: muy rentable pero poco pedido. Reubícalo en carta, renómbralo o haz que el equipo lo recomiende.",
-    v_dog:"🐶 Perro: poco popular y poco rentable. Candidato a reformular o a salir de la carta.",
     fab:"Pregúntame", chat_title:"Pregúntale a mi CV", chat_ph:"Escribe tu pregunta…",
     chat_foot:"Las respuestas se generan a partir de mi CV y pueden contener errores.",
     chat_mode_ai:"Asistente con IA · Claude", chat_mode_local:"Asistente del CV · respuestas rápidas",
@@ -84,7 +74,7 @@ const T = {
     hero_bio:'My professional profile is oriented towards the analytical and strategic side of the industry. Although I have extensive culinary training and experience, my goal is to specialize in operations management, data analysis, and process optimization and automation to improve efficiency and profitability in hospitality businesses.',
     tk_data:"Data Analysis", tk_op:"Operations Management", tk_n8n:"n8n", tk_sql:"SQL · Supabase",
     tk_fb:"F&B Management", tk_ds:"Data Studio", tk_menu:"Menu Engineering", tk_cost:"Cost Control", tk_ai:"Artificial Intelligence",
-    sec_exp:"01 — Experience",
+    sec_exp:"02 — Experience",
     exp_hint:"Tap any experience to see the details ↑",
     exp0_role:"Data & Product Analyst", exp0_date:"Jul 2026 — Present",
     exp0_b1:"Analysis of metrics on delivery platforms using Metabase.",
@@ -113,14 +103,14 @@ const T = {
     exp5_b2:"Responsible for final finishing and plating during service.",
     exp5_michelin:"★ Michelin",
     badge_intern4:"Internship", badge_ft3:"Full Time",
-    sec_edu:"02 — Education",
+    sec_edu:"03 — Education",
     edu_degree:"Bachelor's in Gastronomy and Culinary Innovation",
     edu_desc1:"Interdisciplinary training integrating the management of companies in the gastronomy and hospitality sector, combining theoretical knowledge with direct kitchen practice, innovation, and sustainability.",
     sec_certs:"Courses & Certifications",
     cert1_t:"Business Analytics", cert2_t:"n8n + AI Agents", cert3_t:"MySQL to Supabase", cert4_t:"F&B Management",
     cert1_date:"Mar 2026", cert2_date:"Feb 2026", cert3_date:"Jan 2026", cert4_date:"Oct 2025",
     btn_cert:"View →", btn_cert2:"View →", btn_cert3:"View →", btn_cert4:"View →",
-    sec_projects:"03 — Projects",
+    sec_projects:"01 — Projects",
     proj_tag:"Data Project · Spending Analysis",
     proj_title:"The Grocery Report",
     proj_desc:"My first data project built from scratch with the goal of mastering the full analytical cycle: ingestion, cleaning, modeling and final visualization. Applied to a real, everyday setting such as a household's supermarket spending, the project processes and structures the purchase history to break down unit price evolution, spending distribution by category and the household's restocking patterns.",
@@ -137,18 +127,8 @@ const T = {
     sk_cat4:"Languages", lang1:"Spanish (Native)", lang2:"English (B2+)",
     footer_label:"Contact",
     cta_chat:"Ask my CV", cta_pdf:"Download CV (PDF)",
-    st_exp:"Experiences", st_mich:"Michelin stars", st_cert:"Certifications", st_ref:"Wine cellar refs.",
     filter_by:"Filtering by", filter_clear:"Clear filter ×", filter_n:"{n} experience(s)",
     skills_hint:"Tap a skill to see where I've applied it ↑",
-    demo_tag:"Live demo · Try it here", demo_title:"Which quadrant is your dish in?",
-    demo_desc:"Move the sliders to simulate a dish's popularity and margin against the menu average. It's a mini version of my menu engineering tool.",
-    demo_pop:"Popularity vs. average", demo_mar:"Margin vs. average",
-    q_star:"Star", q_horse:"Plowhorse", q_puzzle:"Puzzle", q_dog:"Dog",
-    axis_pop:"Popularity →", axis_mar:"Margin →",
-    v_star:"⭐ Star: popular and profitable. Keep the recipe, give it visibility on the menu and protect quality.",
-    v_horse:"🐴 Plowhorse: sells a lot but earns little. Review the recipe cost, portion or price.",
-    v_puzzle:"🧩 Puzzle: very profitable but rarely ordered. Reposition it, rename it or get staff to recommend it.",
-    v_dog:"🐶 Dog: unpopular and unprofitable. A candidate to rework or drop from the menu.",
     fab:"Ask me", chat_title:"Ask my CV", chat_ph:"Type your question…",
     chat_foot:"Answers are generated from my CV and may contain mistakes.",
     chat_mode_ai:"AI assistant · Claude", chat_mode_local:"CV assistant · quick answers",
@@ -229,7 +209,6 @@ function setLang(lang) {
   $('#btn-en').classList.toggle('active', lang === 'en');
   $('#btn-es').setAttribute('aria-pressed', lang === 'es');
   $('#btn-en').setAttribute('aria-pressed', lang === 'en');
-  updateDemo();
   updateFilterBar();
   renderChips();
   setChatMode();
@@ -248,25 +227,11 @@ function toggleTheme() {
 }
 $('#themeBtn').addEventListener('click', toggleTheme);
 
-/* ---------- Animación de entrada + contadores ---------- */
-function animateCounters() {
-  $$('.stat-num').forEach(el => {
-    const target = +el.dataset.count, suffix = el.dataset.suffix || '';
-    if (reduceMotion) { el.textContent = target + suffix; return; }
-    const start = performance.now(), dur = 1400;
-    const step = now => {
-      const p = Math.min((now - start) / dur, 1);
-      el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))) + suffix;
-      if (p < 1) requestAnimationFrame(step);
-    };
-    requestAnimationFrame(step);
-  });
-}
+/* ---------- Animación de entrada ---------- */
 window.addEventListener('load', () => {
   setTimeout(() => {
     $$('.name-word').forEach(w => w.classList.add('animate'));
-    ['#hero-divider', '#hero-bio', '#hero-cta', '#hero-stats'].forEach(s => $(s).classList.add('animate'));
-    setTimeout(animateCounters, 800);
+    ['#hero-divider', '#hero-bio', '#hero-cta'].forEach(s => $(s).classList.add('animate'));
   }, 120);
 });
 
@@ -330,24 +295,6 @@ $$('.skill-tag[data-skill]').forEach(tag => {
   tag.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
 });
 
-/* ---------- Demo: matriz de ingeniería de menús ---------- */
-function updateDemo() {
-  const pop = $('#popRange'), mar = $('#marRange');
-  if (!pop) return;
-  const p = +pop.value, m = +mar.value;
-  $('#popOut').textContent = p + '%';
-  $('#marOut').textContent = m + '%';
-  // La media de la carta está en el 100 %: por encima = alto, por debajo = bajo.
-  const q = p >= 100 ? (m >= 100 ? 'star' : 'horse') : (m >= 100 ? 'puzzle' : 'dog');
-  $$('.quad').forEach(el => el.classList.toggle('active', el.dataset.q === q));
-  const pct = v => ((v - 20) / 180) * 100;
-  const dot = $('#matrixDot');
-  dot.style.left = pct(p) + '%';
-  dot.style.bottom = pct(m) + '%';
-  $('#demoVerdict').textContent = t('v_' + q);
-}
-['#popRange', '#marRange'].forEach(s => $(s).addEventListener('input', updateDemo));
-
 /* =========================================================
    CHAT "PREGÚNTALE A MI CV"
    ========================================================= */
@@ -366,8 +313,8 @@ const LOCAL_KB = [
     es: 'Automatización y datos: n8n, IA, Data Studio, SQL, Supabase y Metabase. Softwares de gestión: Gstock, Ágora y Odoo. Además: control de costes, inventarios y gestión operativa.',
     en: 'Automation & data: n8n, AI, Data Studio, SQL, Supabase and Metabase. Management software: Gstock, Agora and Odoo. Plus cost control, inventory and operations management.' },
   { k: ['proyect', 'project', 'grocery', 'menu', 'menú', 'app'],
-    es: 'Dos proyectos destacados: «The Grocery Report», un proyecto de datos de principio a fin sobre el gasto de supermercado de un hogar, y una web app de Ingeniería de Menús que clasifica platos en Estrellas, Caballos de batalla, Rompecabezas y Perros. Puedes probar una mini demo en la sección Proyectos.',
-    en: 'Two highlighted projects: “The Grocery Report”, an end-to-end data project on a household\'s supermarket spending, and a Menu Engineering web app that classifies dishes as Stars, Plowhorses, Puzzles and Dogs. There\'s a mini demo in the Projects section.' },
+    es: 'Dos proyectos destacados: «The Grocery Report», un proyecto de datos de principio a fin sobre el gasto de supermercado de un hogar, y una web app de Ingeniería de Menús que clasifica platos en Estrellas, Caballos de batalla, Rompecabezas y Perros.',
+    en: 'Two highlighted projects: “The Grocery Report”, an end-to-end data project on a household\'s supermarket spending, and a Menu Engineering web app that classifies dishes as Stars, Plowhorses, Puzzles and Dogs.' },
   { k: ['michelin', 'cocina', 'kitchen', 'chef', 'restaurante', 'restaurant'],
     es: 'Tiene experiencia en alta cocina: Maruja Limón (★ Michelin, Vigo) como ayudante de cocina y Pepe Vieira (★★ Michelin, Poio) como auxiliar administrativa, gestionando facturación e inventario de una bodega de más de 400 referencias.',
     en: 'She has fine-dining experience: Maruja Limón (★ Michelin, Vigo) as a kitchen assistant and Pepe Vieira (★★ Michelin, Poio) as an administrative assistant, handling billing and inventory for a 400+ reference wine cellar.' },
@@ -480,10 +427,9 @@ $('#chatForm').addEventListener('submit', e => {
 function cmdkItems() {
   const go = id => () => $(id).scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth' });
   const items = [
+    { label: T[currentLang].nav_projects, grp: 'g_section', run: go('#proyectos') },
     { label: T[currentLang].nav_exp, grp: 'g_section', run: go('#experiencia') },
     { label: T[currentLang].nav_edu, grp: 'g_section', run: go('#formacion') },
-    { label: T[currentLang].nav_projects, grp: 'g_section', run: go('#proyectos') },
-    { label: T[currentLang].demo_title, grp: 'g_section', run: go('#demo') },
     { label: T[currentLang].nav_skills, grp: 'g_section', run: go('#habilidades') },
     { label: T[currentLang].nav_contact, grp: 'g_section', run: go('#contacto') },
     { label: t('a_chat'), grp: 'g_action', run: openChat },
