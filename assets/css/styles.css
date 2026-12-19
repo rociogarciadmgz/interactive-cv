@@ -695,3 +695,11 @@ footer::before {
 .proj-shot, .proj-shot:hover { text-decoration: none; }
 @media (max-width: 900px) { .tool-card { grid-template-columns: 1fr; } }
 .tool-card > * { min-width: 0; }
+.shot-slides { display: grid; }
+.shot-slides img { grid-area: 1 / 1; opacity: 0; transition: opacity 0.4s ease; }
+.shot-slides img.is-on { opacity: 1; }
+.shot-tabs { display: flex; gap: 6px; justify-content: center; margin-top: calc(-1 * var(--space-2)); }
+.shot-tabs button { font-family: var(--f-mono); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; padding: 5px 10px; border-radius: 999px; border: 1px solid var(--linea); background: #fff; color: var(--tinta-suave); cursor: pointer; transition: all 0.2s ease; }
+.shot-tabs button:hover { color: var(--azul); border-color: var(--azul); }
+.shot-tabs button.is-on { background: var(--azul-suave); color: var(--azul); border-color: transparent; }
+@media print { .shot-tabs { display: none; } }

@@ -1,7 +1,7 @@
 const T = {
   es: {
     nav_exp:"Experiencia", nav_edu:"Formación", nav_projects:"Proyectos", nav_skills:"Habilidades", nav_contact:"Contacto",
-    hero_tag:"De la cocina a los datos: ayudo a los restaurantes a decidir mejor.",
+    hero_tag:"De la cocina a los datos: ayudo a los restaurantes a decidir mejor.", shot_red:"Red de productos", shot_cover:"Portada",
     tk_data:"Análisis de Datos", tk_op:"Gestión Operativa", tk_n8n:"n8n", tk_sql:"SQL · Supabase",
     tk_fb:"F&B Management", tk_ds:"Data Studio", tk_menu:"Ingeniería de Menús", tk_cost:"Control de Costes", tk_ai:"Inteligencia Artificial",
     sec_exp:"02 — Experiencia",
@@ -69,7 +69,7 @@ const T = {
   },
   en: {
     nav_exp:"Experience", nav_edu:"Education", nav_projects:"Projects", nav_skills:"Skills", nav_contact:"Contact",
-    hero_tag:"From the kitchen to the data: I help restaurants make better decisions.",
+    hero_tag:"From the kitchen to the data: I help restaurants make better decisions.", shot_red:"Product network", shot_cover:"Cover",
     tk_data:"Data Analysis", tk_op:"Operations Management", tk_n8n:"n8n", tk_sql:"SQL · Supabase",
     tk_fb:"F&B Management", tk_ds:"Data Studio", tk_menu:"Menu Engineering", tk_cost:"Cost Control", tk_ai:"Artificial Intelligence",
     sec_exp:"02 — Experience",
@@ -504,3 +504,15 @@ if (matchMedia('(hover: hover) and (pointer: fine)').matches && !reduceMotion) {
   onScroll();
   updateTimeline();
 })();
+
+
+// Selector de capturas en la tarjeta de The Grocery Report
+document.querySelectorAll('.shot-tabs').forEach(tabs => {
+  const slides = tabs.previousElementSibling.querySelectorAll('.shot-slides img');
+  tabs.addEventListener('click', e => {
+    const btn = e.target.closest('button[data-slide]'); if (!btn) return;
+    const i = +btn.dataset.slide;
+    slides.forEach((img, k) => img.classList.toggle('is-on', k === i));
+    tabs.querySelectorAll('button').forEach((b, k) => { b.classList.toggle('is-on', k === i); b.setAttribute('aria-selected', k === i); });
+  });
+});
