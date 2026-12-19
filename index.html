@@ -91,20 +91,22 @@
 
 <!-- HERO -->
 <header class="hero" id="inicio">
+  <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
   <div class="hero-blob b1"></div>
   <div class="hero-blob b2"></div>
   <div class="hero-inner">
     <h1 class="hero-name">
       <span class="name-word" id="name-first">Rocío</span><span class="name-word italic" id="name-last">García</span>
     </h1>
+    <p class="hero-role" id="hero-role" aria-live="off"><span class="hero-role-prefix">&gt;</span> <span id="typed"></span><span class="caret" aria-hidden="true"></span></p>
     <div class="hero-divider" id="hero-divider"></div>
     <p class="hero-bio" id="hero-bio" data-key="hero_bio">Mi perfil profesional se orienta hacia la parte analítica y estratégica de la industria. Aunque cuento con alta formación y experiencia culinaria, mi objetivo es especializarme en la gestión de operaciones, el análisis de datos y la optimización y automatización de procesos para mejorar la eficiencia y la rentabilidad de los negocios de restauración.</p>
     <div class="hero-cta" id="hero-cta">
-      <button class="btn-primary" onclick="openChat()">
+      <button class="btn-primary magnetic" onclick="openChat()">
         <svg class="spark" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.2 6.6L21 11l-6.8 2.4L12 20l-2.2-6.6L3 11l6.8-2.4z"/></svg>
         <span data-key="cta_chat">Pregúntale a mi CV</span>
       </button>
-      <button class="btn-ghost" onclick="window.print()">
+      <button class="btn-ghost magnetic" onclick="window.print()">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
         <span data-key="cta_pdf">Descargar CV (PDF)</span>
       </button>
@@ -144,7 +146,7 @@
   </div>
   <div class="project-list">
 
-    <div class="tool-card reveal">
+    <div class="tool-card reveal tilt" data-num="01">
       <div>
         <span class="tool-tag" data-key="proj_tag">Proyecto de Datos · Análisis de Consumo</span>
         <h3 class="tool-title" data-key="proj_title">The Grocery Report</h3>
@@ -156,7 +158,7 @@
       </a>
     </div>
 
-    <div class="tool-card reveal" id="herramientas">
+    <div class="tool-card reveal tilt" id="herramientas" data-num="02">
       <div>
         <span class="tool-tag" data-key="tool_tag">Desarrollo Propio · Web App · 2026 · Activo</span>
         <h3 class="tool-title" data-key="tool_title">Ingeniería de Menús</h3>
@@ -183,6 +185,7 @@
     <button onclick="clearSkillFilter()" data-key="filter_clear">Quitar filtro ×</button>
   </div>
   <div class="exp-list">
+    <div class="timeline-line" aria-hidden="true"><div class="timeline-fill" id="timelineFill"></div></div>
 
     <div data-skills="metabase" class="exp-row reveal open" onclick="toggleExp(this)">
       <div class="exp-top">

@@ -67,6 +67,7 @@ const T = {
     cmdk_ph:"Busca una sección, habilidad o acción…", cmdk_empty:"Sin resultados",
     g_section:"Sección", g_action:"Acción", g_link:"Enlace",
     a_theme:"Cambiar tema claro/oscuro", a_lang:"Switch to English", a_email:"Copiar email", a_pdf:"Descargar CV en PDF", a_chat:"Preguntar a la IA",
+    roles:["Análisis de datos para restauración","Automatización de procesos con n8n e IA","Gestión operativa y control de costes","Del pase de cocina al dashboard"],
     copied:"Email copiado ✓", theme_dark:"Modo oscuro activado", theme_light:"Modo claro activado"
   },
   en: {
@@ -137,6 +138,7 @@ const T = {
     cmdk_ph:"Search a section, skill or action…", cmdk_empty:"No results",
     g_section:"Section", g_action:"Action", g_link:"Link",
     a_theme:"Toggle light/dark theme", a_lang:"Cambiar a español", a_email:"Copy email", a_pdf:"Download CV as PDF", a_chat:"Ask the AI",
+    roles:["Data analysis for hospitality","Process automation with n8n and AI","Operations management and cost control","From the kitchen pass to the dashboard"],
     copied:"Email copied ✓", theme_dark:"Dark mode on", theme_light:"Light mode on"
   }
 };
@@ -212,6 +214,7 @@ function setLang(lang) {
   updateFilterBar();
   renderChips();
   setChatMode();
+  if (typer.timer) restartTyper();
 }
 
 /* ---------- Tema claro / oscuro ---------- */
@@ -231,7 +234,7 @@ $('#themeBtn').addEventListener('click', toggleTheme);
 window.addEventListener('load', () => {
   setTimeout(() => {
     $$('.name-word').forEach(w => w.classList.add('animate'));
-    ['#hero-divider', '#hero-bio', '#hero-cta'].forEach(s => $(s).classList.add('animate'));
+    ['#hero-role', '#hero-divider', '#hero-bio', '#hero-cta'].forEach(s => $(s).classList.add('animate'));
   }, 120);
 });
 
@@ -519,10 +522,105 @@ window.addEventListener('beforeprint', () => $$('.exp-row').forEach(r => r.class
   });
 })();
 
+/* ---------- Rol que se escribe solo ---------- */
+const typer = { i: 0, pos: 0, del: false, timer: null };
+function typeLoop() {
+  const roles = T[currentLang].roles, el = $('#typed');
+  if (!el) return;
+  if (reduceMotion) { el.textContent = roles[0]; return; }
+  const word = roles[typer.i % roles.length];
+  typer.pos += typer.del ? -1 : 1;
+  el.textContent = word.slice(0, typer.pos);
+  let wait = typer.del ? 28 : 55;
+  if (!typer.del && typer.pos >= word.length) { typer.del = true; wait = 1900; }
+  else if (typer.del && typer.pos <= 0) { typer.del = false; typer.i++; wait = 350; }
+  typer.timer = setTimeout(typeLoop, wait);
+}
+function restartTyper() { clearTimeout(typer.timer); typer.i = 0; typer.pos = 0; typer.del = false; typeLoop(); }
+
+/* ---------- Fondo de puntos interactivo ---------- */
+(function heroDots() {
+  const canvas = $('#heroCanvas'), hero = $('#inicio');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  const GAP = 28;
+  let w, h, dpr, dots = [], mouse = { x: -999, y: -999 }, running = false, t0 = performance.now();
+  function resize() {
+    dpr = Math.min(devicePixelRatio || 1, 2);
+    w = hero.clientWidth; h = hero.clientHeight;
+    canvas.width = w * dpr; canvas.height = h * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    dots = [];
+    for (let y = GAP / 2; y < h; y += GAP) for (let x = GAP / 2; x < w; x += GAP) dots.push({ x, y });
+  }
+  function color(v) { return getComputedStyle(document.documentElement).getPropertyValue(v).trim(); }
+  function draw(now) {
+    const azul = color('--azul'), linea = color('--tinta-suave');
+    ctx.clearRect(0, 0, w, h);
+    // Sin ratón (móvil), el foco se pasea solo
+    let mx = mouse.x, my = mouse.y;
+    if (mx < -900) { const s = (now - t0) / 2600; mx = w * (0.55 + 0.3 * Math.cos(s)); my = h * (0.45 + 0.3 * Math.sin(s * 1.3)); }
+    for (const d of dots) {
+      const dx = d.x - mx, dy = d.y - my, dist = Math.sqrt(dx * dx + dy * dy);
+      const f = Math.max(0, 1 - dist / 170);
+      const push = f * 10;
+      const x = d.x + (dist ? dx / dist : 0) * push, y = d.y + (dist ? dy / dist : 0) * push;
+      ctx.globalAlpha = 0.16 + f * 0.75;
+      ctx.fillStyle = f > 0.05 ? azul : linea;
+      ctx.beginPath(); ctx.arc(x, y, 1.1 + f * 2.2, 0, Math.PI * 2); ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+    if (running) requestAnimationFrame(draw);
+  }
+  resize();
+  addEventListener('resize', resize);
+  hero.addEventListener('mousemove', e => { const r = hero.getBoundingClientRect(); mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top; });
+  hero.addEventListener('mouseleave', () => { mouse.x = mouse.y = -999; });
+  if (reduceMotion) { draw(performance.now()); return; }
+  new IntersectionObserver(([e]) => {
+    if (e.isIntersecting && !running) { running = true; requestAnimationFrame(draw); }
+    else if (!e.isIntersecting) running = false;
+  }).observe(hero);
+})();
+
+/* ---------- Línea de tiempo que se rellena al hacer scroll ---------- */
+function updateTimeline() {
+  const list = $('.exp-list'), fill = $('#timelineFill');
+  if (!list || !fill) return;
+  const r = list.getBoundingClientRect(), mark = innerHeight * 0.6;
+  const p = Math.min(Math.max((mark - r.top) / r.height, 0), 1);
+  fill.style.transform = `scaleY(${p})`;
+  $$('.exp-row').forEach(row => row.classList.toggle('passed', row.getBoundingClientRect().top + 34 < mark));
+}
+addEventListener('scroll', updateTimeline, { passive: true });
+
+/* ---------- Tarjetas con inclinación 3D y botones magnéticos ---------- */
+if (matchMedia('(hover: hover) and (pointer: fine)').matches && !reduceMotion) {
+  $$('.tilt').forEach(card => {
+    card.addEventListener('mousemove', e => {
+      const r = card.getBoundingClientRect(), px = (e.clientX - r.left) / r.width, py = (e.clientY - r.top) / r.height;
+      card.style.setProperty('--mx', px * 100 + '%');
+      card.style.setProperty('--my', py * 100 + '%');
+      card.style.setProperty('--ry', (px - 0.5) * 5 + 'deg');
+      card.style.setProperty('--rx', (0.5 - py) * 5 + 'deg');
+    });
+    card.addEventListener('mouseleave', () => { card.style.setProperty('--rx', '0deg'); card.style.setProperty('--ry', '0deg'); });
+  });
+  $$('.magnetic').forEach(btn => {
+    btn.addEventListener('mousemove', e => {
+      const r = btn.getBoundingClientRect();
+      btn.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * 0.18}px, ${(e.clientY - r.top - r.height / 2) * 0.3}px)`;
+    });
+    btn.addEventListener('mouseleave', () => { btn.style.transform = ''; });
+  });
+}
+
 /* ---------- Inicio ---------- */
 (function init() {
   let lang = 'es';
   try { lang = localStorage.getItem('lang') || ((navigator.language || 'es').startsWith('es') ? 'es' : 'en'); } catch (e) {}
   setLang(lang);
   onScroll();
+  updateTimeline();
+  setTimeout(restartTyper, 700);
 })();
