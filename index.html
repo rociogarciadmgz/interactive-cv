@@ -30,15 +30,7 @@
 }
 </script>
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-E5335L0LJL"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-E5335L0LJL');
-</script>
+<!-- Google Analytics: solo se carga si se aceptan las cookies (ver assets/js/main.js) -->
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -86,7 +78,6 @@
     <h1 class="hero-name">
       <span class="name-word" id="name-first">Rocío</span><span class="name-word italic" id="name-last">García</span>
     </h1>
-    <p class="hero-role" id="hero-role" aria-live="off"><span class="hero-role-prefix">&gt;</span> <span id="typed"></span><span class="caret" aria-hidden="true"></span></p>
     <div class="hero-divider" id="hero-divider"></div>
     <div class="hero-cta" id="hero-cta">
       <button class="btn-primary magnetic" onclick="openChat()">
@@ -157,14 +148,6 @@
       </a>
     </div>
 
-    <div class="tool-card reveal tilt">
-      <div>
-        <span class="tool-tag" data-key="tfg_tag">Trabajo de Fin de Grado · Forecasting</span>
-        <h3 class="tool-title" data-key="tfg_title">Previsión de demanda en delivery</h3>
-        <p class="tool-desc" data-key="tfg_desc">Modelo de previsión de la demanda de pedidos a domicilio que incorpora variables exógenas como el clima y los festivos, para anticipar picos de trabajo y ajustar la operativa de los restaurantes.</p>
-      </div>
-    </div>
-
   </div>
 </section>
 </div>
@@ -175,14 +158,10 @@
   <div class="reveal">
     <span class="section-label etiqueta pink" data-key="sec_exp">02 — Experiencia</span>
   </div>
-  <div class="filter-bar" id="filterBar" role="status">
-    <span><span data-key="filter_by">Filtrando por</span> <strong id="filterName"></strong> · <span id="filterCount"></span></span>
-    <button onclick="clearSkillFilter()" data-key="filter_clear">Quitar filtro ×</button>
-  </div>
   <div class="exp-list">
     <div class="timeline-line" aria-hidden="true"><div class="timeline-fill" id="timelineFill"></div></div>
 
-    <div data-skills="metabase" class="exp-row reveal open" onclick="toggleExp(this)">
+    <div class="exp-row reveal open" onclick="toggleExp(this)">
       <div class="exp-top">
         <div class="exp-badges">
           <span class="badge badge-blue" data-key="badge_intern0">Prácticas</span>
@@ -204,7 +183,7 @@
       </div></div>
     </div>
 
-    <div data-skills="ops" class="exp-row reveal" onclick="toggleExp(this)">
+    <div class="exp-row reveal" onclick="toggleExp(this)">
       <div class="exp-top">
         <div class="exp-badges">
           <span class="badge badge-blue" data-key="badge_intern">Prácticas</span>
@@ -226,7 +205,7 @@
       </div></div>
     </div>
 
-    <div data-skills="n8n,ops" class="exp-row reveal" onclick="toggleExp(this)">
+    <div class="exp-row reveal" onclick="toggleExp(this)">
       <div class="exp-top">
         <div class="exp-badges">
           <span class="badge badge-blue" data-key="badge_intern2">Prácticas</span>
@@ -247,7 +226,7 @@
       </div></div>
     </div>
 
-    <div data-skills="fb" class="exp-row reveal" onclick="toggleExp(this)">
+    <div class="exp-row reveal" onclick="toggleExp(this)">
       <div class="exp-top">
         <div class="exp-badges">
           <span class="badge badge-gray" data-key="badge_pt2">Jornada Parcial</span>
@@ -266,7 +245,7 @@
       </div></div>
     </div>
 
-    <div data-skills="inv,odoo" class="exp-row reveal" onclick="toggleExp(this)">
+    <div class="exp-row reveal" onclick="toggleExp(this)">
       <div class="exp-top">
         <div class="exp-badges">
           <span class="badge badge-blue" data-key="badge_intern3">Prácticas</span>
@@ -287,7 +266,7 @@
       </div></div>
     </div>
 
-    <div data-skills="fb,ops" class="exp-row reveal" onclick="toggleExp(this)">
+    <div class="exp-row reveal" onclick="toggleExp(this)">
       <div class="exp-top">
         <div class="exp-badges">
           <span class="badge badge-blue" data-key="badge_intern4">Prácticas</span>
@@ -377,12 +356,12 @@
     <div class="reveal">
       <span class="skill-cat-label" data-key="sk_cat1">Automatización & Datos</span>
       <div class="skill-tags">
-        <span class="skill-tag" data-skill="n8n">n8n</span>
+        <span class="skill-tag">n8n</span>
         <span class="skill-tag" data-key="sk_auto_2">IA generativa</span>
         <span class="skill-tag">Data Studio</span>
         <span class="skill-tag">SQL</span>
         <span class="skill-tag">Supabase</span>
-        <span class="skill-tag" data-skill="metabase">Metabase</span>
+        <span class="skill-tag">Metabase</span>
         <span class="skill-tag">Looker</span>
         <span class="skill-tag">Graphext</span>
         <span class="skill-tag" data-key="sk_excel">Excel y Google Sheets</span>
@@ -391,9 +370,9 @@
     <div class="reveal" style="transition-delay:0.07s">
       <span class="skill-cat-label" data-key="sk_cat2">Gestión de Restaurantes</span>
       <div class="skill-tags">
-        <span class="skill-tag" data-skill="fb" data-key="sk_fb">Alimentación y bebidas</span>
-        <span class="skill-tag" data-skill="inv" data-key="sk_inv">Gestión de inventarios</span>
-        <span class="skill-tag" data-skill="ops" data-key="sk_ops">Gestión operativa</span>
+        <span class="skill-tag" data-key="sk_fb">Alimentación y bebidas</span>
+        <span class="skill-tag" data-key="sk_inv">Gestión de inventarios</span>
+        <span class="skill-tag" data-key="sk_ops">Gestión operativa</span>
         <span class="skill-tag" data-key="sk_cost">Control de costes</span>
       </div>
     </div>
@@ -402,7 +381,7 @@
       <div class="skill-tags">
         <span class="skill-tag">Gstock</span>
         <span class="skill-tag" data-key="sk_agora">Ágora</span>
-        <span class="skill-tag" data-skill="odoo">Odoo</span>
+        <span class="skill-tag">Odoo</span>
       </div>
     </div>
     <div class="reveal" style="transition-delay:0.19s">
@@ -413,7 +392,6 @@
       </div>
     </div>
   </div>
-  <p class="skills-hint reveal" data-key="skills_hint">Pulsa una habilidad para ver dónde la he aplicado ↑</p>
 </section>
 </div>
 
@@ -430,6 +408,7 @@
         <a href="https://github.com/rociogarciadmgz" target="_blank" rel="noopener" class="social-btn" aria-label="GitHub">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 00-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 016 0C17.3 4.6 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0012 .3"/></svg>
         </a>
+        <button class="footer-cookies" onclick="openCookieSettings()" data-key="ck_link">Cookies</button>
         <span class="footer-copy"><span class="r">R</span>G. © 2026</span>
       </div>
     </div>
@@ -464,6 +443,27 @@
   <div class="cmdk">
     <input id="cmdkInput" type="text" autocomplete="off" data-key-placeholder="cmdk_ph" placeholder="Busca una sección, habilidad o acción…">
     <ul id="cmdkList" role="listbox"></ul>
+  </div>
+</div>
+
+<!-- AVISO DE COOKIES -->
+<div class="cookie-banner" id="cookieBanner" role="dialog" aria-live="polite" aria-labelledby="ckTitle" hidden>
+  <p class="cookie-title" id="ckTitle" data-key="ck_title">Cookies</p>
+  <p class="cookie-text" data-key="ck_text">Uso cookies de Google Analytics para saber cuántas personas visitan la web y qué secciones les interesan. Solo se activan si las aceptas.</p>
+  <details class="cookie-details">
+    <summary data-key="ck_more">Más información</summary>
+    <table>
+      <thead><tr><th data-key="ck_th_name">Cookie</th><th data-key="ck_th_purpose">Finalidad</th><th data-key="ck_th_dur">Duración</th></tr></thead>
+      <tbody>
+        <tr><td>_ga</td><td data-key="ck_ga">Distinguir visitantes (Google Analytics)</td><td data-key="ck_2y">2 años</td></tr>
+        <tr><td>_ga_E5335L0LJL</td><td data-key="ck_ga2">Mantener el estado de la sesión (Google Analytics)</td><td data-key="ck_2y2">2 años</td></tr>
+      </tbody>
+    </table>
+    <p data-key="ck_extra">Proveedor: Google Ireland Ltd. Los datos son estadísticos y no se usan para publicidad. Tu elección se guarda en este navegador y puedes cambiarla cuando quieras desde «Cookies», al final de la página.</p>
+  </details>
+  <div class="cookie-actions">
+    <button class="btn-ghost" onclick="setConsent('denied')" data-key="ck_reject">Rechazar</button>
+    <button class="btn-primary" onclick="setConsent('granted')" data-key="ck_accept">Aceptar</button>
   </div>
 </div>
 

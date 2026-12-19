@@ -30,7 +30,6 @@ FORMACIÓN
 PROYECTOS
 - The Grocery Report: análisis de tickets de supermercado con Looker y Graphext; proyecto de datos de principio a fin (ingesta, limpieza, modelado y visualización) sobre el gasto de un hogar: evolución de precios por unidad, gasto por categoría y patrones de reaprovisionamiento. https://rociogarciadmgz.github.io/the-grocery-report/
 - Menu query: web app propia de ingeniería de menús (2026) que clasifica los platos de una carta en Estrellas, Caballos de batalla, Rompecabezas y Perros según popularidad y margen. https://rociogarciadmgz.github.io/menu-engineering/
-- TFG: previsión de demanda en delivery con variables exógenas (clima, festivos).
 
 HABILIDADES
 - Automatización y datos: n8n, IA generativa, bases de datos, SQL, Supabase, Metabase, Looker, Graphext, Data Studio, Excel y Google Sheets.

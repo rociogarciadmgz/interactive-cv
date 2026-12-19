@@ -494,24 +494,6 @@ footer::before {
 .btn-primary .spark, .btn-ghost svg { width: 14px; height: 14px; }
 
 
-/* EXPERIENCIA: filtro por habilidad */
-.filter-bar {
-  display: none; align-items: center; gap: var(--space-3); flex-wrap: wrap;
-  margin-bottom: var(--space-4); padding: var(--space-3) var(--space-4);
-  border: 1px dashed var(--azul); border-radius: var(--radius-md); background: var(--azul-suave);
-  font-family: var(--f-mono); font-size: 13px; color: var(--tinta);
-}
-.filter-bar.show { display: flex; }
-.filter-bar strong { color: var(--azul); }
-.filter-bar button {
-  margin-left: auto; background: none; border: none; cursor: pointer;
-  font-family: var(--f-mono); font-weight: 600; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--rosa);
-}
-.exp-row.dim { opacity: 0.32; }
-.exp-row.match { border-color: var(--azul); box-shadow: var(--sombra); }
-.skill-tag.selected { border-color: var(--azul); background: var(--azul); color: var(--on-azul); }
-.skill-tag[data-skill] { cursor: pointer; }
-.skills-hint { font-family: var(--f-mono); font-weight: 600; font-size: 13px; color: var(--tinta-suave); margin-top: var(--space-10); text-align: center; }
 
 /* CHAT IA */
 .chat-fab {
@@ -618,7 +600,7 @@ footer::before {
 @media print {
   :root { --papel: #fff; --superficie: #fff; --tinta: #000; --tinta-suave: #333; }
   nav, .ticker-wrap, .chat-fab, .chat-panel, .cmdk-overlay, .cursor-bubble, .progress-bar,
-  .hero-blob, .hero-cta, .exp-hint, .skills-hint, .filter-bar, .btn-primary, .cert-link, footer::before { display: none !important; }
+  .hero-blob, .hero-cta, .exp-hint, .btn-primary, .cert-link, footer::before { display: none !important; }
   body { cursor: auto; }
   .hero { padding: 0 0 16px; }
   .reveal, .hero-name .name-word, .hero-bio, .hero-divider { opacity: 1 !important; transform: none !important; }
@@ -633,20 +615,6 @@ footer::before {
 /* =========================================================
    MÁS INTERACTIVIDAD
    ========================================================= */
-
-/* Rol que se escribe solo */
-.hero-role {
-  font-family: var(--f-mono); font-weight: 600; font-size: 18px; line-height: 28px;
-  color: var(--azul); margin-top: calc(-1 * var(--space-2)); min-height: 28px;
-  opacity: 0; transition: opacity 0.6s ease 0.35s;
-}
-.hero-role.animate { opacity: 1; }
-.hero-role-prefix { color: var(--rosa); }
-.caret {
-  display: inline-block; width: 10px; height: 20px; margin-left: 3px; vertical-align: -3px;
-  background: var(--azul); animation: caret 1s steps(1) infinite;
-}
-@keyframes caret { 50% { opacity: 0; } }
 
 /* Línea de tiempo en Experiencia */
 .exp-list { position: relative; padding-left: 36px; }
@@ -686,13 +654,41 @@ footer::before {
 .magnetic { transition: transform 0.2s ease, background 0.2s, border-color 0.2s, color 0.2s; }
 
 @media (max-width: 600px) {
-  .hero-role { font-size: 15px; line-height: 24px; min-height: 48px; }
   .exp-list { padding-left: 26px; }
   .timeline-line { left: 5px; }
   .exp-row::before { left: -27px; top: 28px; width: 12px; height: 12px; }
 }
 @media print {
-  .hero-role, .timeline-line, .exp-row::before, .tool-card.tilt::after { display: none !important; }
+  .timeline-line, .exp-row::before, .tool-card.tilt::after { display: none !important; }
   .exp-list { padding-left: 0; }
   .tool-card.tilt { transform: none !important; }
 }
+
+/* AVISO DE COOKIES */
+.cookie-banner {
+  position: fixed; left: 24px; bottom: 24px; z-index: 450;
+  width: min(420px, calc(100vw - 32px));
+  background: var(--superficie); border: 1px solid var(--linea); border-radius: var(--radius-lg);
+  box-shadow: var(--sombra); padding: var(--space-6);
+}
+.cookie-banner[hidden] { display: none; }
+.cookie-title { font-family: var(--f-titular); font-weight: 700; font-size: 18px; margin-bottom: var(--space-2); }
+.cookie-text { font-size: 14px; line-height: 22px; color: var(--tinta-suave); }
+.cookie-details { margin-top: var(--space-3); font-size: 13px; line-height: 20px; color: var(--tinta-suave); }
+.cookie-details summary { cursor: pointer; color: var(--azul); font-family: var(--f-mono); font-weight: 600; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; }
+.cookie-details table { width: 100%; border-collapse: collapse; margin: var(--space-3) 0; font-size: 12px; }
+.cookie-details th, .cookie-details td { text-align: left; padding: 6px 8px 6px 0; border-bottom: 1px solid var(--linea); vertical-align: top; }
+.cookie-details th { font-family: var(--f-mono); color: var(--tinta); }
+.cookie-actions { display: flex; gap: var(--space-2); justify-content: flex-end; margin-top: var(--space-4); }
+.cookie-actions .btn-primary, .cookie-actions .btn-ghost { padding: 10px var(--space-4); font-size: 12px; flex: 1; justify-content: center; }
+.footer-cookies {
+  background: none; border: none; cursor: pointer; padding: 0;
+  font-family: var(--f-mono); font-weight: 600; font-size: 12px; letter-spacing: 0.15em; text-transform: uppercase;
+  color: var(--tinta-suave); text-decoration: underline; text-underline-offset: 3px;
+}
+.footer-cookies:hover { color: var(--azul); }
+@media (max-width: 600px) {
+  .cookie-banner { left: 16px; right: 16px; bottom: 16px; width: auto; padding: var(--space-4); }
+  body.cookie-open .chat-fab { display: none; }
+}
+@media print { .cookie-banner { display: none !important; } }

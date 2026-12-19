@@ -48,8 +48,6 @@ const T = {
     tool_title:"Menu query",
     tool_desc:"Aplicación interactiva diseñada para analizar la rentabilidad y popularidad de los platos de una carta. Clasifica el menú en base a la matriz de ingeniería de menús (Estrellas, Caballos de batalla, Rompecabezas y Perros) para optimizar los márgenes de beneficio de forma estratégica de un negocio de restauración.",
     tool_btn:"Probar herramienta",
-    tfg_tag:"Trabajo de Fin de Grado · Forecasting", tfg_title:"Previsión de demanda en delivery",
-    tfg_desc:"Modelo de previsión de la demanda de pedidos a domicilio que incorpora variables exógenas como el clima y los festivos, para anticipar picos de trabajo y ajustar la operativa de los restaurantes.",
     sec_skills:"04 — Habilidades",
     sk_cat1:"Automatización & Datos", sk_auto_2:"IA generativa", sk_excel:"Excel y Google Sheets",
     sk_cat2:"Gestión de Restaurantes", sk_fb:"Alimentación y bebidas",
@@ -58,8 +56,6 @@ const T = {
     sk_cat4:"Idiomas", lang1:"Español (Nativo)", lang2:"Inglés (B2 · First Certificate)",
     footer_label:"Contacto",
     cta_chat:"Pregúntale a mi CV", cta_pdf:"Descargar CV (PDF)",
-    filter_by:"Filtrando por", filter_clear:"Quitar filtro ×", filter_n:"{n} experiencia(s)",
-    skills_hint:"Pulsa una habilidad para ver dónde la he aplicado ↑",
     fab:"Pregúntame", chat_title:"Pregúntale a mi CV", chat_ph:"Escribe tu pregunta…",
     chat_foot:"Las respuestas se generan a partir de mi CV y pueden contener errores.",
     chat_mode_ai:"Asistente con IA · Claude", chat_mode_local:"Asistente del CV · respuestas rápidas",
@@ -68,7 +64,12 @@ const T = {
     cmdk_ph:"Busca una sección, habilidad o acción…", cmdk_empty:"Sin resultados",
     g_section:"Sección", g_action:"Acción", g_link:"Enlace",
     a_lang:"Switch to English", a_email:"Copiar email", a_pdf:"Descargar CV en PDF", a_chat:"Preguntar a la IA",
-    roles:["Análisis de datos para restauración","Automatización de procesos con n8n e IA","Gestión operativa y control de costes","Del pase de cocina al dashboard"],
+    ck_link:"Cookies", ck_title:"Cookies",
+    ck_text:"Uso cookies de Google Analytics para saber cuántas personas visitan la web y qué secciones les interesan. Solo se activan si las aceptas.",
+    ck_more:"Más información", ck_th_name:"Cookie", ck_th_purpose:"Finalidad", ck_th_dur:"Duración",
+    ck_ga:"Distinguir visitantes (Google Analytics)", ck_ga2:"Mantener el estado de la sesión (Google Analytics)", ck_2y:"2 años", ck_2y2:"2 años",
+    ck_extra:"Proveedor: Google Ireland Ltd. Los datos son estadísticos y no se usan para publicidad. Tu elección se guarda en este navegador y puedes cambiarla cuando quieras desde «Cookies», al final de la página.",
+    ck_reject:"Rechazar", ck_accept:"Aceptar", a_cookies:"Configurar cookies",
     copied:"Email copiado ✓"
   },
   en: {
@@ -120,8 +121,6 @@ const T = {
     tool_title:"Menu query",
     tool_desc:"Interactive application designed to analyze the profitability and popularity of menu items. Classifies the menu using the menu engineering matrix (Stars, Plowhorses, Puzzles, and Dogs) to strategically optimize profit margins in a restaurant business.",
     tool_btn:"Try the tool",
-    tfg_tag:"Final Thesis · Forecasting", tfg_title:"Food delivery demand forecasting",
-    tfg_desc:"A demand forecasting model for food delivery orders that includes exogenous variables such as weather and public holidays, to anticipate peaks and adjust restaurant operations.",
     sec_skills:"04 — Skills",
     sk_cat1:"Automation & Data", sk_auto_2:"Generative AI", sk_excel:"Excel and Google Sheets",
     sk_cat2:"Restaurant Management", sk_fb:"Food & Beverage",
@@ -130,8 +129,6 @@ const T = {
     sk_cat4:"Languages", lang1:"Spanish (Native)", lang2:"English (B2 · First Certificate)",
     footer_label:"Contact",
     cta_chat:"Ask my CV", cta_pdf:"Download CV (PDF)",
-    filter_by:"Filtering by", filter_clear:"Clear filter ×", filter_n:"{n} experience(s)",
-    skills_hint:"Tap a skill to see where I've applied it ↑",
     fab:"Ask me", chat_title:"Ask my CV", chat_ph:"Type your question…",
     chat_foot:"Answers are generated from my CV and may contain mistakes.",
     chat_mode_ai:"AI assistant · Claude", chat_mode_local:"CV assistant · quick answers",
@@ -140,7 +137,12 @@ const T = {
     cmdk_ph:"Search a section, skill or action…", cmdk_empty:"No results",
     g_section:"Section", g_action:"Action", g_link:"Link",
     a_lang:"Cambiar a español", a_email:"Copy email", a_pdf:"Download CV as PDF", a_chat:"Ask the AI",
-    roles:["Data analysis for hospitality","Process automation with n8n and AI","Operations management and cost control","From the kitchen pass to the dashboard"],
+    ck_link:"Cookies", ck_title:"Cookies",
+    ck_text:"I use Google Analytics cookies to know how many people visit this site and which sections they find interesting. They are only enabled if you accept them.",
+    ck_more:"More information", ck_th_name:"Cookie", ck_th_purpose:"Purpose", ck_th_dur:"Duration",
+    ck_ga:"Distinguish visitors (Google Analytics)", ck_ga2:"Keep the session state (Google Analytics)", ck_2y:"2 years", ck_2y2:"2 years",
+    ck_extra:"Provider: Google Ireland Ltd. The data is statistical and is not used for advertising. Your choice is saved in this browser and you can change it at any time from “Cookies” at the bottom of the page.",
+    ck_reject:"Reject", ck_accept:"Accept", a_cookies:"Cookie settings",
     copied:"Email copied ✓"
   }
 };
@@ -153,6 +155,7 @@ const T = {
    ========================================================= */
 const CONFIG = {
   chatEndpoint: '',
+  gaId: 'G-E5335L0LJL',
   email: 'rociogarciadmgz@gmail.com'
 };
 
@@ -219,17 +222,15 @@ function setLang(lang) {
   }
   $('#btn-es').setAttribute('aria-pressed', lang === 'es');
   $('#btn-en').setAttribute('aria-pressed', lang === 'en');
-  updateFilterBar();
   renderChips();
   setChatMode();
-  if (typer.timer) restartTyper();
 }
 
 /* ---------- Animación de entrada ---------- */
 window.addEventListener('load', () => {
   setTimeout(() => {
     $$('.name-word').forEach(w => w.classList.add('animate'));
-    ['#hero-role', '#hero-divider', '#hero-cta'].forEach(s => $(s).classList.add('animate'));
+    ['#hero-divider', '#hero-cta'].forEach(s => $(s).classList.add('animate'));
   }, 120);
 });
 
@@ -254,45 +255,6 @@ function onScroll() {
 }
 window.addEventListener('scroll', onScroll, { passive: true });
 
-/* ---------- Filtro de experiencias por habilidad ---------- */
-let activeSkill = null;
-function filterBySkill(skill, label) {
-  if (activeSkill === skill) return clearSkillFilter();
-  activeSkill = skill;
-  $$('.skill-tag[data-skill]').forEach(tag => tag.classList.toggle('selected', tag.dataset.skill === skill));
-  $$('.exp-row').forEach(row => {
-    const match = (row.dataset.skills || '').split(',').includes(skill);
-    row.classList.toggle('match', match);
-    row.classList.toggle('dim', !match);
-  });
-  $('#filterName').textContent = label;
-  updateFilterBar();
-  $('#experiencia').scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth' });
-}
-function clearSkillFilter() {
-  activeSkill = null;
-  $$('.skill-tag').forEach(tag => tag.classList.remove('selected'));
-  $$('.exp-row').forEach(row => row.classList.remove('match', 'dim'));
-  updateFilterBar();
-}
-function updateFilterBar() {
-  const bar = $('#filterBar');
-  if (!bar) return;
-  bar.classList.toggle('show', !!activeSkill);
-  if (activeSkill) {
-    const tag = $(`.skill-tag[data-skill="${activeSkill}"]`);
-    $('#filterName').textContent = tag ? tag.textContent : '';
-    $('#filterCount').textContent = t('filter_n').replace('{n}', $$('.exp-row.match').length);
-  }
-}
-$$('.skill-tag[data-skill]').forEach(tag => {
-  tag.setAttribute('tabindex', '0');
-  tag.setAttribute('role', 'button');
-  const go = () => filterBySkill(tag.dataset.skill, tag.textContent);
-  tag.addEventListener('click', go);
-  tag.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
-});
-
 /* =========================================================
    CHAT "PREGÚNTALE A MI CV"
    ========================================================= */
@@ -310,9 +272,9 @@ const LOCAL_KB = [
   { k: ['herramient', 'tool', 'software', 'sql', 'n8n', 'supabase', 'habilidad', 'skill', 'odoo', 'gstock'],
     es: 'Automatización y datos: n8n, IA generativa, SQL, Supabase, Metabase, Looker, Graphext, Data Studio, Excel y Google Sheets. Softwares de gestión: Gstock, Ágora y Odoo. Además: control de costes, inventarios y gestión operativa.',
     en: 'Automation & data: n8n, generative AI, SQL, Supabase, Metabase, Looker, Graphext, Data Studio, Excel and Google Sheets. Management software: Gstock, Agora and Odoo. Plus cost control, inventory and operations management.' },
-  { k: ['proyect', 'project', 'grocery', 'menu', 'menú', 'app', 'tfg', 'thesis', 'prevision', 'forecast'],
-    es: 'Tres proyectos: «The Grocery Report», análisis de tickets de supermercado con Looker y Graphext; «Menu query», una web de ingeniería de menús que clasifica los platos por popularidad y margen; y su TFG sobre previsión de demanda en delivery con variables como el clima y los festivos.',
-    en: 'Three projects: “The Grocery Report”, a supermarket receipt analysis with Looker and Graphext; “Menu query”, a menu engineering web app based on dish popularity and margin; and her final thesis on food delivery demand forecasting using weather and holidays.' },
+  { k: ['proyect', 'project', 'grocery', 'menu', 'menú', 'app'],
+    es: 'Dos proyectos: «The Grocery Report», análisis de tickets de supermercado con Looker y Graphext, y «Menu query», una web de ingeniería de menús que clasifica los platos por popularidad y margen.',
+    en: 'Two projects: “The Grocery Report”, a supermarket receipt analysis with Looker and Graphext, and “Menu query”, a menu engineering web app based on dish popularity and margin.' },
   { k: ['michelin', 'cocina', 'kitchen', 'chef', 'restaurante', 'restaurant'],
     es: 'Tiene experiencia en alta cocina: Maruja Limón (★ Michelin, Vigo) como ayudante de cocina y Pepe Vieira (★★ Michelin, Poio) como auxiliar administrativa, gestionando facturación e inventario de una bodega de más de 400 referencias.',
     en: 'She has fine-dining experience: Maruja Limón (★ Michelin, Vigo) as a kitchen assistant and Pepe Vieira (★★ Michelin, Poio) as an administrative assistant, handling billing and inventory for a 400+ reference wine cellar.' },
@@ -433,15 +395,13 @@ function cmdkItems() {
     { label: t('a_chat'), grp: 'g_action', run: openChat },
     { label: t('a_lang'), grp: 'g_action', run: () => setLang(currentLang === 'es' ? 'en' : 'es') },
     { label: t('a_email'), grp: 'g_action', run: copyEmail },
+    { label: t('a_cookies'), grp: 'g_action', run: openCookieSettings },
     { label: t('a_pdf'), grp: 'g_action', run: () => $('#cvDownload').click() },
     { label: 'LinkedIn', grp: 'g_link', run: () => window.open('https://linkedin.com/in/rocio-garcia-dominguez', '_blank', 'noopener') },
     { label: 'GitHub', grp: 'g_link', run: () => window.open('https://github.com/rociogarciadmgz', '_blank', 'noopener') },
     { label: 'The Grocery Report', grp: 'g_link', run: () => window.open('https://rociogarciadmgz.github.io/the-grocery-report/#idea', '_blank', 'noopener') },
     { label: T[currentLang].tool_title, grp: 'g_link', run: () => window.open('https://rociogarciadmgz.github.io/menu-engineering/', '_blank', 'noopener') }
   ];
-  $$('.skill-tag[data-skill]').forEach(tag => items.push({
-    label: tag.textContent, grp: 'nav_skills', run: () => filterBySkill(tag.dataset.skill, tag.textContent)
-  }));
   return items;
 }
 const cmdk = { open: false, sel: 0, list: [] };
@@ -516,22 +476,6 @@ window.addEventListener('beforeprint', () => $$('.exp-row').forEach(r => r.class
   });
 })();
 
-/* ---------- Rol que se escribe solo ---------- */
-const typer = { i: 0, pos: 0, del: false, timer: null };
-function typeLoop() {
-  const roles = T[currentLang].roles, el = $('#typed');
-  if (!el) return;
-  if (reduceMotion) { el.textContent = roles[0]; return; }
-  const word = roles[typer.i % roles.length];
-  typer.pos += typer.del ? -1 : 1;
-  el.textContent = word.slice(0, typer.pos);
-  let wait = typer.del ? 28 : 55;
-  if (!typer.del && typer.pos >= word.length) { typer.del = true; wait = 1900; }
-  else if (typer.del && typer.pos <= 0) { typer.del = false; typer.i++; wait = 350; }
-  typer.timer = setTimeout(typeLoop, wait);
-}
-function restartTyper() { clearTimeout(typer.timer); typer.i = 0; typer.pos = 0; typer.del = false; typeLoop(); }
-
 /* ---------- Línea de tiempo que se rellena al hacer scroll ---------- */
 function updateTimeline() {
   const list = $('.exp-list'), fill = $('#timelineFill');
@@ -564,6 +508,51 @@ if (matchMedia('(hover: hover) and (pointer: fine)').matches && !reduceMotion) {
   });
 }
 
+/* =========================================================
+   COOKIES + GOOGLE ANALYTICS (solo con consentimiento)
+   ========================================================= */
+function loadAnalytics() {
+  if (window.__gaLoaded) return;
+  window.__gaLoaded = true;
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { dataLayer.push(arguments); };
+  gtag('js', new Date());
+  gtag('config', CONFIG.gaId);
+  const s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=' + CONFIG.gaId;
+  document.head.appendChild(s);
+}
+function deleteAnalyticsCookies() {
+  const host = location.hostname.split('.');
+  const domains = ['', location.hostname, '.' + location.hostname, '.' + host.slice(-2).join('.')];
+  document.cookie.split(';').map(c => c.split('=')[0].trim()).filter(n => n.startsWith('_ga')).forEach(name => {
+    domains.forEach(d => { document.cookie = `${name}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/` + (d ? `; domain=${d}` : ''); });
+  });
+}
+function showCookieBanner(show) {
+  const b = $('#cookieBanner');
+  b.hidden = !show;
+  document.body.classList.toggle('cookie-open', show);
+}
+function setConsent(value) {
+  try { localStorage.setItem('cookie-consent', value); } catch (e) {}
+  showCookieBanner(false);
+  if (value === 'granted') {
+    loadAnalytics();
+  } else {
+    window['ga-disable-' + CONFIG.gaId] = true;
+    deleteAnalyticsCookies();
+  }
+}
+function openCookieSettings() { showCookieBanner(true); }
+(function initConsent() {
+  let c = null;
+  try { c = localStorage.getItem('cookie-consent'); } catch (e) {}
+  if (c === 'granted') loadAnalytics();
+  else if (c !== 'denied') showCookieBanner(true);
+})();
+
 /* ---------- Inicio ---------- */
 (function init() {
   let lang = 'es';
@@ -571,5 +560,4 @@ if (matchMedia('(hover: hover) and (pointer: fine)').matches && !reduceMotion) {
   setLang(lang);
   onScroll();
   updateTimeline();
-  setTimeout(restartTyper, 700);
 })();
