@@ -15,7 +15,6 @@
 7. **Contenido actualizado con el CV en PDF**: Menu query, Looker, Graphext, Odoo, gestión de cuentas en TRDC y First Certificate.
 
 **Calidad**
-- **Aviso de cookies**: Google Analytics solo se carga si la persona pulsa «Aceptar». Si rechaza, no se carga y se borran las cookies `_ga`. La elección se puede cambiar desde «Cookies» en el pie de página o con Ctrl+K. (Es una implementación estándar; no sustituye a un asesoramiento legal.)
 - SEO: título descriptivo, meta description, Open Graph (buena vista previa al compartir en LinkedIn/WhatsApp), datos estructurados `Person` y favicon.
 - Accesibilidad: ya se puede hacer zoom en el móvil, las experiencias se abren con el teclado (Enter/Espacio), se respeta «reducir movimiento» y el cursor personalizado desaparece en los campos de texto.
 - El idioma se recuerda entre visitas y, la primera vez, se elige según el navegador.

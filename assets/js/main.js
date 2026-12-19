@@ -64,12 +64,6 @@ const T = {
     cmdk_ph:"Busca una sección, habilidad o acción…", cmdk_empty:"Sin resultados",
     g_section:"Sección", g_action:"Acción", g_link:"Enlace",
     a_lang:"Switch to English", a_email:"Copiar email", a_pdf:"Descargar CV en PDF", a_chat:"Preguntar a la IA",
-    ck_link:"Cookies", ck_title:"Cookies",
-    ck_text:"Uso cookies de Google Analytics para saber cuántas personas visitan la web y qué secciones les interesan. Solo se activan si las aceptas.",
-    ck_more:"Más información", ck_th_name:"Cookie", ck_th_purpose:"Finalidad", ck_th_dur:"Duración",
-    ck_ga:"Distinguir visitantes (Google Analytics)", ck_ga2:"Mantener el estado de la sesión (Google Analytics)", ck_2y:"2 años", ck_2y2:"2 años",
-    ck_extra:"Proveedor: Google Ireland Ltd. Los datos son estadísticos y no se usan para publicidad. Tu elección se guarda en este navegador y puedes cambiarla cuando quieras desde «Cookies», al final de la página.",
-    ck_reject:"Rechazar", ck_accept:"Aceptar", a_cookies:"Configurar cookies",
     copied:"Email copiado ✓"
   },
   en: {
@@ -137,12 +131,6 @@ const T = {
     cmdk_ph:"Search a section, skill or action…", cmdk_empty:"No results",
     g_section:"Section", g_action:"Action", g_link:"Link",
     a_lang:"Cambiar a español", a_email:"Copy email", a_pdf:"Download CV as PDF", a_chat:"Ask the AI",
-    ck_link:"Cookies", ck_title:"Cookies",
-    ck_text:"I use Google Analytics cookies to know how many people visit this site and which sections they find interesting. They are only enabled if you accept them.",
-    ck_more:"More information", ck_th_name:"Cookie", ck_th_purpose:"Purpose", ck_th_dur:"Duration",
-    ck_ga:"Distinguish visitors (Google Analytics)", ck_ga2:"Keep the session state (Google Analytics)", ck_2y:"2 years", ck_2y2:"2 years",
-    ck_extra:"Provider: Google Ireland Ltd. The data is statistical and is not used for advertising. Your choice is saved in this browser and you can change it at any time from “Cookies” at the bottom of the page.",
-    ck_reject:"Reject", ck_accept:"Accept", a_cookies:"Cookie settings",
     copied:"Email copied ✓"
   }
 };
@@ -155,7 +143,6 @@ const T = {
    ========================================================= */
 const CONFIG = {
   chatEndpoint: '',
-  gaId: 'G-E5335L0LJL',
   email: 'rociogarciadmgz@gmail.com'
 };
 
@@ -395,7 +382,6 @@ function cmdkItems() {
     { label: t('a_chat'), grp: 'g_action', run: openChat },
     { label: t('a_lang'), grp: 'g_action', run: () => setLang(currentLang === 'es' ? 'en' : 'es') },
     { label: t('a_email'), grp: 'g_action', run: copyEmail },
-    { label: t('a_cookies'), grp: 'g_action', run: openCookieSettings },
     { label: t('a_pdf'), grp: 'g_action', run: () => $('#cvDownload').click() },
     { label: 'LinkedIn', grp: 'g_link', run: () => window.open('https://linkedin.com/in/rocio-garcia-dominguez', '_blank', 'noopener') },
     { label: 'GitHub', grp: 'g_link', run: () => window.open('https://github.com/rociogarciadmgz', '_blank', 'noopener') },
@@ -507,51 +493,6 @@ if (matchMedia('(hover: hover) and (pointer: fine)').matches && !reduceMotion) {
     btn.addEventListener('mouseleave', () => { btn.style.transform = ''; });
   });
 }
-
-/* =========================================================
-   COOKIES + GOOGLE ANALYTICS (solo con consentimiento)
-   ========================================================= */
-function loadAnalytics() {
-  if (window.__gaLoaded) return;
-  window.__gaLoaded = true;
-  window.dataLayer = window.dataLayer || [];
-  window.gtag = function () { dataLayer.push(arguments); };
-  gtag('js', new Date());
-  gtag('config', CONFIG.gaId);
-  const s = document.createElement('script');
-  s.async = true;
-  s.src = 'https://www.googletagmanager.com/gtag/js?id=' + CONFIG.gaId;
-  document.head.appendChild(s);
-}
-function deleteAnalyticsCookies() {
-  const host = location.hostname.split('.');
-  const domains = ['', location.hostname, '.' + location.hostname, '.' + host.slice(-2).join('.')];
-  document.cookie.split(';').map(c => c.split('=')[0].trim()).filter(n => n.startsWith('_ga')).forEach(name => {
-    domains.forEach(d => { document.cookie = `${name}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/` + (d ? `; domain=${d}` : ''); });
-  });
-}
-function showCookieBanner(show) {
-  const b = $('#cookieBanner');
-  b.hidden = !show;
-  document.body.classList.toggle('cookie-open', show);
-}
-function setConsent(value) {
-  try { localStorage.setItem('cookie-consent', value); } catch (e) {}
-  showCookieBanner(false);
-  if (value === 'granted') {
-    loadAnalytics();
-  } else {
-    window['ga-disable-' + CONFIG.gaId] = true;
-    deleteAnalyticsCookies();
-  }
-}
-function openCookieSettings() { showCookieBanner(true); }
-(function initConsent() {
-  let c = null;
-  try { c = localStorage.getItem('cookie-consent'); } catch (e) {}
-  if (c === 'granted') loadAnalytics();
-  else if (c !== 'denied') showCookieBanner(true);
-})();
 
 /* ---------- Inicio ---------- */
 (function init() {

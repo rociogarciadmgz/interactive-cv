@@ -30,7 +30,15 @@
 }
 </script>
 
-<!-- Google Analytics: solo se carga si se aceptan las cookies (ver assets/js/main.js) -->
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-E5335L0LJL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-E5335L0LJL');
+</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -408,7 +416,6 @@
         <a href="https://github.com/rociogarciadmgz" target="_blank" rel="noopener" class="social-btn" aria-label="GitHub">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 00-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 016 0C17.3 4.6 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0012 .3"/></svg>
         </a>
-        <button class="footer-cookies" onclick="openCookieSettings()" data-key="ck_link">Cookies</button>
         <span class="footer-copy"><span class="r">R</span>G. © 2026</span>
       </div>
     </div>
@@ -443,27 +450,6 @@
   <div class="cmdk">
     <input id="cmdkInput" type="text" autocomplete="off" data-key-placeholder="cmdk_ph" placeholder="Busca una sección, habilidad o acción…">
     <ul id="cmdkList" role="listbox"></ul>
-  </div>
-</div>
-
-<!-- AVISO DE COOKIES -->
-<div class="cookie-banner" id="cookieBanner" role="dialog" aria-live="polite" aria-labelledby="ckTitle" hidden>
-  <p class="cookie-title" id="ckTitle" data-key="ck_title">Cookies</p>
-  <p class="cookie-text" data-key="ck_text">Uso cookies de Google Analytics para saber cuántas personas visitan la web y qué secciones les interesan. Solo se activan si las aceptas.</p>
-  <details class="cookie-details">
-    <summary data-key="ck_more">Más información</summary>
-    <table>
-      <thead><tr><th data-key="ck_th_name">Cookie</th><th data-key="ck_th_purpose">Finalidad</th><th data-key="ck_th_dur">Duración</th></tr></thead>
-      <tbody>
-        <tr><td>_ga</td><td data-key="ck_ga">Distinguir visitantes (Google Analytics)</td><td data-key="ck_2y">2 años</td></tr>
-        <tr><td>_ga_E5335L0LJL</td><td data-key="ck_ga2">Mantener el estado de la sesión (Google Analytics)</td><td data-key="ck_2y2">2 años</td></tr>
-      </tbody>
-    </table>
-    <p data-key="ck_extra">Proveedor: Google Ireland Ltd. Los datos son estadísticos y no se usan para publicidad. Tu elección se guarda en este navegador y puedes cambiarla cuando quieras desde «Cookies», al final de la página.</p>
-  </details>
-  <div class="cookie-actions">
-    <button class="btn-ghost" onclick="setConsent('denied')" data-key="ck_reject">Rechazar</button>
-    <button class="btn-primary" onclick="setConsent('granted')" data-key="ck_accept">Aceptar</button>
   </div>
 </div>
 
