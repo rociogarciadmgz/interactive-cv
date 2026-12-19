@@ -1,6 +1,8 @@
 const T = {
   es: {
     nav_exp:"Experiencia", nav_edu:"Formación", nav_projects:"Proyectos", nav_skills:"Habilidades", nav_contact:"Contacto",
+    hero_tag:"Datos y automatización para delivery y restauración, con la mirada de quien viene de la cocina.",
+    q_star:"Estrellas", q_horse:"Caballos de batalla", q_puzzle:"Rompecabezas", q_dog:"Perros", axis_pop:"Popularidad →", axis_mar:"Margen →",
     tk_data:"Análisis de Datos", tk_op:"Gestión Operativa", tk_n8n:"n8n", tk_sql:"SQL · Supabase",
     tk_fb:"F&B Management", tk_ds:"Data Studio", tk_menu:"Ingeniería de Menús", tk_cost:"Control de Costes", tk_ai:"Inteligencia Artificial",
     sec_exp:"02 — Experiencia",
@@ -68,6 +70,8 @@ const T = {
   },
   en: {
     nav_exp:"Experience", nav_edu:"Education", nav_projects:"Projects", nav_skills:"Skills", nav_contact:"Contact",
+    hero_tag:"Data and automation for food delivery and restaurants, through the eyes of someone who comes from the kitchen.",
+    q_star:"Stars", q_horse:"Plowhorses", q_puzzle:"Puzzles", q_dog:"Dogs", axis_pop:"Popularity →", axis_mar:"Margin →",
     tk_data:"Data Analysis", tk_op:"Operations Management", tk_n8n:"n8n", tk_sql:"SQL · Supabase",
     tk_fb:"F&B Management", tk_ds:"Data Studio", tk_menu:"Menu Engineering", tk_cost:"Cost Control", tk_ai:"Artificial Intelligence",
     sec_exp:"02 — Experience",
@@ -217,7 +221,7 @@ function setLang(lang) {
 window.addEventListener('load', () => {
   setTimeout(() => {
     $$('.name-word').forEach(w => w.classList.add('animate'));
-    ['#hero-divider', '#hero-cta'].forEach(s => $(s).classList.add('animate'));
+    ['#hero-tagline', '#hero-divider', '#hero-cta'].forEach(s => $(s).classList.add('animate'));
   }, 120);
 });
 
