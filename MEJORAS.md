@@ -6,13 +6,12 @@
 - El CSS y el JS ya no están dentro del HTML: `assets/css/styles.css` y `assets/js/main.js`. Es más fácil de mantener.
 
 **Interactividad nueva**
-1. **Chat «Pregúntale a mi CV»** (botón flotante y botón del hero). Funciona ya con respuestas locales; si despliegas `chat-worker/`, responde Claude (ver `chat-worker/README.md`).
-2. **Proyectos primero**: la sección de Proyectos va antes que Experiencia y Formación.
-3. **Buscador con Ctrl/⌘ + K**: ir a secciones, cambiar idioma, copiar email, descargar el CV, abrir proyectos.
-4. **Descargar CV (PDF)**: descarga tu CV real en el idioma de la web (`assets/cv/`).
-5. **Barra de progreso de lectura** arriba.
-6. **Línea de tiempo** en Experiencia, **tarjetas de proyecto con inclinación 3D** y **botones magnéticos**.
-7. **Contenido actualizado con el CV en PDF**: Menu query, Looker, Graphext, Odoo, gestión de cuentas en TRDC y First Certificate.
+1. **Proyectos primero**: la sección de Proyectos va antes que Experiencia y Formación.
+2. **Buscador con Ctrl/⌘ + K**: ir a secciones, cambiar idioma, copiar email, descargar el CV, abrir proyectos.
+3. **Descargar CV (PDF)**: descarga tu CV real en el idioma de la web (`assets/cv/`).
+4. **Barra de progreso de lectura** arriba.
+5. **Línea de tiempo** en Experiencia, **tarjetas de proyecto con inclinación 3D** y **botones magnéticos**.
+6. **Contenido actualizado con el CV en PDF**: Menu query, Looker, Graphext, Odoo, gestión de cuentas en TRDC y First Certificate.
 
 **Calidad**
 - SEO: título descriptivo, meta description, Open Graph (buena vista previa al compartir en LinkedIn/WhatsApp), datos estructurados `Person` y favicon.
@@ -24,7 +23,7 @@
 - **Imagen para compartir**: crea una imagen de 1200×630 (`assets/og.png`) y añade `<meta property="og:image" ...>`.
 
 ## Ideas para más adelante
+- **Asistente «Pregúntale a mi CV»** con IA, cuando la web tenga más contenido.
 - **Dashboard en vivo** de *The Grocery Report* incrustado en la web (gráficos pequeños con tus datos reales).
 - **Sección «Casos»**: 2–3 tarjetas con problema → qué hice → resultado (con números: % de tiempo ahorrado con n8n, etc.). Es lo que más miran los reclutadores.
-- **Carta de presentación con IA**: un botón en el chat que, a partir de la oferta que pegue el reclutador, explique en qué encaja tu perfil (usa el mismo Worker).
-- **Analítica de eventos** en Google Analytics: clics en «Descargar CV», preguntas al chat y uso de la demo.
+- **Analítica de eventos** en Google Analytics: clics en «Descargar CV» y en «Ver proyecto».

@@ -56,15 +56,10 @@ const T = {
     sk_cat3:"Softwares de Gestión", sk_agora:"Ágora",
     sk_cat4:"Idiomas", lang1:"Español (Nativo)", lang2:"Inglés (B2 · First Certificate)",
     footer_label:"Contacto",
-    cta_chat:"Pregúntale a mi CV", cta_pdf:"Descargar CV (PDF)",
-    fab:"Pregúntame", chat_title:"Pregúntale a mi CV", chat_ph:"Escribe tu pregunta…",
-    chat_foot:"Las respuestas se generan a partir de mi CV y pueden contener errores.",
-    chat_mode_ai:"Asistente con IA · Claude", chat_mode_local:"Asistente del CV · respuestas rápidas",
-    chat_hello:"¡Hola! Soy el asistente del CV de Rocío. Pregúntame por su experiencia, formación, proyectos o habilidades.",
-    chat_err:"Ahora mismo no puedo conectar con la IA. Te respondo con la información básica del CV:",
+    cta_pdf:"Descargar CV (PDF)",
     cmdk_ph:"Busca una sección, habilidad o acción…", cmdk_empty:"Sin resultados",
     g_section:"Sección", g_action:"Acción", g_link:"Enlace",
-    a_lang:"Switch to English", a_email:"Copiar email", a_pdf:"Descargar CV en PDF", a_chat:"Preguntar a la IA",
+    a_lang:"Switch to English", a_email:"Copiar email", a_pdf:"Descargar CV en PDF",
     copied:"Email copiado ✓"
   },
   en: {
@@ -124,15 +119,10 @@ const T = {
     sk_cat3:"Management Software", sk_agora:"Agora",
     sk_cat4:"Languages", lang1:"Spanish (Native)", lang2:"English (B2 · First Certificate)",
     footer_label:"Contact",
-    cta_chat:"Ask my CV", cta_pdf:"Download CV (PDF)",
-    fab:"Ask me", chat_title:"Ask my CV", chat_ph:"Type your question…",
-    chat_foot:"Answers are generated from my CV and may contain mistakes.",
-    chat_mode_ai:"AI assistant · Claude", chat_mode_local:"CV assistant · quick answers",
-    chat_hello:"Hi! I'm Rocío's CV assistant. Ask me about her experience, education, projects or skills.",
-    chat_err:"I can't reach the AI right now. Here's the basic info from the CV:",
+    cta_pdf:"Download CV (PDF)",
     cmdk_ph:"Search a section, skill or action…", cmdk_empty:"No results",
     g_section:"Section", g_action:"Action", g_link:"Link",
-    a_lang:"Cambiar a español", a_email:"Copy email", a_pdf:"Download CV as PDF", a_chat:"Ask the AI",
+    a_lang:"Cambiar a español", a_email:"Copy email", a_pdf:"Download CV as PDF",
     copied:"Email copied ✓"
   }
 };
@@ -140,11 +130,8 @@ const T = {
 
 /* =========================================================
    CONFIGURACIÓN
-   chatEndpoint: URL de tu Cloudflare Worker (carpeta chat-worker/).
-   Si se deja vacío, el chat funciona con respuestas locales.
    ========================================================= */
 const CONFIG = {
-  chatEndpoint: '',
   email: 'rociogarciadmgz@gmail.com'
 };
 
@@ -211,8 +198,6 @@ function setLang(lang) {
   }
   $('#btn-es').setAttribute('aria-pressed', lang === 'es');
   $('#btn-en').setAttribute('aria-pressed', lang === 'en');
-  renderChips();
-  setChatMode();
 }
 
 /* ---------- Animación de entrada ---------- */
@@ -245,132 +230,6 @@ function onScroll() {
 window.addEventListener('scroll', onScroll, { passive: true });
 
 /* =========================================================
-   CHAT "PREGÚNTALE A MI CV"
-   ========================================================= */
-const chat = { open: false, history: [], busy: false };
-const CHIPS = {
-  es: ['¿Qué experiencia tiene en datos?', '¿Qué herramientas domina?', 'Háblame de sus proyectos', '¿Cómo puedo contactarla?'],
-  en: ['What data experience does she have?', 'Which tools does she know?', 'Tell me about her projects', 'How can I contact her?']
-};
-
-/* Respuestas locales (sin IA) — se usan si no hay endpoint o si falla */
-const LOCAL_KB = [
-  { k: ['dato', 'data', 'analis', 'analy', 'metabase', 'dashboard'],
-    es: 'Actualmente trabaja como Analista de Datos y Producto en The Restaurant Data Company (Madrid), analizando métricas de delivery con Metabase y creando dashboards para clientes. Antes, en Azotea Grupo, diseñó dashboards e informes de gestión y estructuró la base de datos de compras.',
-    en: 'She currently works as a Data & Product Analyst at The Restaurant Data Company (Madrid), analysing delivery metrics with Metabase and building client dashboards. Before that, at Azotea Grupo, she designed management dashboards and reports and structured the purchasing database.' },
-  { k: ['herramient', 'tool', 'software', 'sql', 'n8n', 'supabase', 'habilidad', 'skill', 'odoo', 'gstock'],
-    es: 'Automatización y datos: n8n, IA generativa, SQL, Supabase, Metabase, Looker, Graphext, Data Studio, Excel y Google Sheets. Softwares de gestión: Gstock, Ágora y Odoo. Además: control de costes, inventarios y gestión operativa.',
-    en: 'Automation & data: n8n, generative AI, SQL, Supabase, Metabase, Looker, Graphext, Data Studio, Excel and Google Sheets. Management software: Gstock, Agora and Odoo. Plus cost control, inventory and operations management.' },
-  { k: ['proyect', 'project', 'grocery', 'menu', 'menú', 'app'],
-    es: 'Dos proyectos: «The Grocery Report», análisis de tickets de supermercado con Looker y Graphext, y «Menu query», una web de ingeniería de menús que clasifica los platos por popularidad y margen.',
-    en: 'Two projects: “The Grocery Report”, a supermarket receipt analysis with Looker and Graphext, and “Menu query”, a menu engineering web app based on dish popularity and margin.' },
-  { k: ['michelin', 'cocina', 'kitchen', 'chef', 'restaurante', 'restaurant'],
-    es: 'Tiene experiencia en alta cocina: Maruja Limón (★ Michelin, Vigo) como ayudante de cocina y Pepe Vieira (★★ Michelin, Poio) como auxiliar administrativa, gestionando facturación e inventario de una bodega de más de 400 referencias.',
-    en: 'She has fine-dining experience: Maruja Limón (★ Michelin, Vigo) as a kitchen assistant and Pepe Vieira (★★ Michelin, Poio) as an administrative assistant, handling billing and inventory for a 400+ reference wine cellar.' },
-  { k: ['estudi', 'formaci', 'grado', 'degree', 'educa', 'universi', 'curso', 'certif'],
-    es: 'Estudia el Grado en Gastronomía e Innovación Culinaria en Madrid Culinary Campus (2023–2027). Certificaciones: Business Analytics (Comillas), n8n + Agentes IA, MySQL a Supabase (Udemy) y F&B Management (Coursera).',
-    en: 'She is studying a Bachelor\'s in Gastronomy and Culinary Innovation at Madrid Culinary Campus (2023–2027). Certifications: Business Analytics (Comillas), n8n + AI Agents, MySQL to Supabase (Udemy) and F&B Management (Coursera).' },
-  { k: ['idioma', 'language', 'ingl', 'english', 'españ', 'spanish'],
-    es: 'Español nativo e inglés B2 (First Certificate).', en: 'Native Spanish and B2 English (First Certificate).' },
-  { k: ['contact', 'email', 'correo', 'linkedin', 'hablar', 'reach'],
-    es: 'Puedes escribirle a rociogarciadmgz@gmail.com o encontrarla en LinkedIn (rocio-garcia-dominguez).',
-    en: 'You can email her at rociogarciadmgz@gmail.com or find her on LinkedIn (rocio-garcia-dominguez).' },
-  { k: ['automat', 'flujo', 'workflow', 'bite'],
-    es: 'En Bite House Burger implementó flujos en n8n para reducir tiempos operativos y auditó procesos de cocina. También tiene la certificación «n8n + Agentes IA».',
-    en: 'At Bite House Burger she built n8n workflows to cut operational time and audited kitchen processes. She also holds the “n8n + AI Agents” certification.' },
-  { k: ['objetivo', 'goal', 'busca', 'looking', 'perfil', 'profile', 'quién', 'who'],
-    es: 'Su perfil se orienta a la parte analítica y estratégica de la restauración: gestión de operaciones, análisis de datos y automatización de procesos para mejorar eficiencia y rentabilidad.',
-    en: 'Her profile focuses on the analytical and strategic side of hospitality: operations management, data analysis and process automation to improve efficiency and profitability.' }
-];
-function localAnswer(q) {
-  const n = q.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-  let best = null, score = 0;
-  LOCAL_KB.forEach(item => {
-    const s = item.k.filter(k => n.includes(k.normalize('NFD').replace(/[\u0300-\u036f]/g, ''))).length;
-    if (s > score) { score = s; best = item; }
-  });
-  if (best) return best[currentLang];
-  return currentLang === 'es'
-    ? 'No tengo ese dato en el CV. Puedo contarte sobre su experiencia, formación, proyectos, herramientas o cómo contactarla.'
-    : 'I don\'t have that in the CV. I can tell you about her experience, education, projects, tools or how to contact her.';
-}
-
-function setChatMode() {
-  const el = $('#chatMode');
-  if (el) el.textContent = t(CONFIG.chatEndpoint ? 'chat_mode_ai' : 'chat_mode_local');
-}
-function addMsg(role, text) {
-  const div = document.createElement('div');
-  div.className = 'msg ' + role;
-  div.textContent = text;
-  $('#chatBody').appendChild(div);
-  $('#chatBody').scrollTop = $('#chatBody').scrollHeight;
-  return div;
-}
-function renderChips() {
-  const box = $('#chatChips');
-  if (!box) return;
-  box.innerHTML = '';
-  if (chat.history.length > 0) return;
-  CHIPS[currentLang].forEach(q => {
-    const b = document.createElement('button');
-    b.type = 'button'; b.className = 'chip'; b.textContent = q;
-    b.addEventListener('click', () => ask(q));
-    box.appendChild(b);
-  });
-}
-function toggleChat(force) {
-  chat.open = typeof force === 'boolean' ? force : !chat.open;
-  $('#chatPanel').classList.toggle('open', chat.open);
-  $('#chatPanel').setAttribute('aria-hidden', !chat.open);
-  $('#chatFab').setAttribute('aria-expanded', chat.open);
-  if (chat.open) {
-    if (!$('#chatBody').children.length) addMsg('bot', t('chat_hello'));
-    setTimeout(() => $('#chatInput').focus(), 150);
-  }
-}
-function openChat() { toggleChat(true); }
-
-async function ask(question) {
-  question = question.trim();
-  if (!question || chat.busy) return;
-  chat.busy = true;
-  addMsg('user', question);
-  chat.history.push({ role: 'user', content: question });
-  renderChips();
-  const typing = addMsg('bot typing', '');
-  typing.innerHTML = '<span>●</span><span>●</span><span>●</span>';
-  let answer;
-  if (CONFIG.chatEndpoint) {
-    try {
-      const res = await fetch(CONFIG.chatEndpoint, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ messages: chat.history.slice(-10), lang: currentLang })
-      });
-      if (!res.ok) throw new Error('HTTP ' + res.status);
-      answer = (await res.json()).reply;
-      if (!answer) throw new Error('empty');
-    } catch (err) {
-      answer = t('chat_err') + '\n\n' + localAnswer(question);
-    }
-  } else {
-    await new Promise(r => setTimeout(r, 450));
-    answer = localAnswer(question);
-  }
-  typing.remove();
-  addMsg('bot', answer);
-  chat.history.push({ role: 'assistant', content: answer });
-  chat.busy = false;
-}
-$('#chatForm').addEventListener('submit', e => {
-  e.preventDefault();
-  const input = $('#chatInput');
-  ask(input.value);
-  input.value = '';
-});
-
-/* =========================================================
    PALETA DE COMANDOS (Ctrl/⌘ + K)
    ========================================================= */
 function cmdkItems() {
@@ -381,7 +240,6 @@ function cmdkItems() {
     { label: T[currentLang].nav_edu, grp: 'g_section', run: go('#formacion') },
     { label: T[currentLang].nav_skills, grp: 'g_section', run: go('#habilidades') },
     { label: T[currentLang].nav_contact, grp: 'g_section', run: go('#contacto') },
-    { label: t('a_chat'), grp: 'g_action', run: openChat },
     { label: t('a_lang'), grp: 'g_action', run: () => setLang(currentLang === 'es' ? 'en' : 'es') },
     { label: t('a_email'), grp: 'g_action', run: copyEmail },
     { label: t('a_pdf'), grp: 'g_action', run: () => $('#cvDownload').click() },
@@ -426,7 +284,7 @@ $('#cmdk').addEventListener('click', e => { if (e.target.id === 'cmdk') openCmdk
 $('#cmdkInput').addEventListener('input', () => { cmdk.sel = 0; renderCmdk(); });
 document.addEventListener('keydown', e => {
   if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); openCmdk(!cmdk.open); return; }
-  if (e.key === 'Escape') { if (cmdk.open) openCmdk(false); else if (chat.open) toggleChat(false); return; }
+  if (e.key === 'Escape') { if (cmdk.open) openCmdk(false); return; }
   if (!cmdk.open) return;
   if (e.key === 'ArrowDown') { e.preventDefault(); cmdk.sel = (cmdk.sel + 1) % Math.max(cmdk.list.length, 1); renderCmdk(); }
   if (e.key === 'ArrowUp') { e.preventDefault(); cmdk.sel = (cmdk.sel - 1 + cmdk.list.length) % Math.max(cmdk.list.length, 1); renderCmdk(); }
@@ -458,7 +316,7 @@ window.addEventListener('beforeprint', () => $$('.exp-row').forEach(r => r.class
     requestAnimationFrame(raf);
   })();
   document.addEventListener('mouseover', e => {
-    const hov = e.target.closest('a, button, .exp-row, .skill-tag, .chip, .cmdk li, input[type=range]');
+    const hov = e.target.closest('a, button, .exp-row, .skill-tag, .cmdk li, input[type=range]');
     bubble.classList.toggle('hover', !!hov);
     scale = hov ? 1.3 : 1;
   });
