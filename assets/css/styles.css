@@ -1,22 +1,22 @@
-/* Rocío García — Mosaico. Tokens del brand book (tokens.css) */
+/* Rocío García — formato Mosaico con los colores del primer diseño (papel, azul y rosa) */
 :root, [data-theme="light"] {
-  --fondo: #eef3ef;
+  --fondo: #f6f4f0;
   --tarjeta: #ffffff;
-  --linea: #d3ddd6;
-  --borde-control: #6f8680;
-  --tinta: #0f2b27;
-  --tinta-suave: #4a625c;
-  --verde: #12403a;
-  --on-verde: #f4f8ee;
-  --verde-suave: #d8e8df;
-  --mantequilla: #f3e27a;
-  --mantequilla-suave: #faf4cf;
-  --lila: #c9b6f2;
-  --lila-suave: #ece5fa;
-  --sobre-claro: #0f2b27;
-  --accion: #12403a;
-  --on-accion: #f4f8ee;
-  --foco: #6b46c1;
+  --linea: #e6e3dd;
+  --borde-control: #8a93a3;
+  --tinta: #121417;
+  --tinta-suave: #5c6370;
+  --verde: #3b82f6;
+  --on-verde: #ffffff;
+  --verde-suave: #e6eefd;
+  --mantequilla: #fde7ec;
+  --mantequilla-suave: #fde7ec;
+  --lila: #e6eefd;
+  --lila-suave: #e6eefd;
+  --sobre-claro: #121417;
+  --accion: #3b82f6;
+  --on-accion: #ffffff;
+  --foco: #3b82f6;
   --dato-1: #057c62;
   --dato-2: #8a63d2;
   --dato-3: #c28a00;
@@ -31,6 +31,7 @@
   --positivo: #17724a;
   --aviso: #855300;
   --negativo: #b0301c;
+  --rosa: #f0446c;
 }
 :root {
   --space-1: 4px;
@@ -107,7 +108,7 @@ img { display: block; max-width: 100%; height: auto; }
 .ic.s { width: 20px; height: 20px; }
 .ico { width: 36px; height: 36px; flex: none; fill: currentColor; margin-top: auto; align-self: flex-end; }
 .ill { display: block; height: auto; }
-.i-v { fill: var(--verde); } .i-m { fill: var(--mantequilla); } .i-l { fill: var(--lila); } .i-s { fill: var(--on-verde); }
+.i-v { fill: var(--verde); } .i-m { fill: var(--mantequilla); } .i-l { fill: var(--rosa); } .i-s { fill: var(--on-verde); }
 
 /* Reaccionar: solo las piezas con enlace */
 a.pieza { min-height: 200px; transition: border-color var(--dur-rapida), background-color var(--dur-rapida), border-radius var(--dur-forma) var(--curva); }
@@ -156,17 +157,20 @@ nav { position: sticky; top: 0; z-index: 50; background: var(--fondo); border-bo
 .ahora .t-sub { margin-top: var(--space-2); }
 
 /* ---------- Proyectos ---------- */
+.proj { gap: var(--space-3); }
 .proj .t-sm { opacity: .92; }
-.proj-pie { display: flex; align-items: flex-end; gap: var(--space-4); margin-top: auto; padding-top: var(--space-4); }
-.proj-pie .t-control { margin-right: auto; align-self: center; }
-.proj-pie .ill { width: 150px; }
-.proj-pie .ico { margin-top: 0; }
-.shot { padding: 0; overflow: hidden; position: relative; justify-content: center; background: var(--tarjeta); }
-.shot > img, .shot-slides img { width: 100%; height: 100%; object-fit: cover; }
-.shot-slides { display: grid; height: 100%; }
+.proj-shot { display: block; position: relative; margin-top: var(--space-2); border-radius: var(--radius-md); overflow: hidden; background: var(--tarjeta); }
+.proj-shot img { width: 100%; height: 220px; object-fit: cover; object-position: center; }
+.shot-slides { display: grid; }
 .shot-slides img { grid-area: 1 / 1; opacity: 0; transition: opacity var(--dur-forma) var(--curva); }
 .shot-slides img.is-on { opacity: 1; }
-.shot-tabs { position: absolute; left: var(--space-4); bottom: var(--space-4); }
+.shot-tabs { margin-top: calc(-1 * var(--space-1)); align-self: flex-start; }
+.proj-pie { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--space-4); margin-top: auto; padding-top: var(--space-3); }
+.proj-pie .ill { width: 120px; }
+.proj-pie .btn .ic { transition: transform var(--dur-forma) var(--curva); }
+.proj-pie .btn:hover .ic { transform: translate(4px, -4px); }
+.btn-1 { background: var(--accion); color: var(--on-accion); }
+.btn-1:hover, .btn-claro:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 /* ---------- Experiencia ---------- */
 .exp-list { display: flex; flex-direction: column; gap: var(--space-3); position: relative; padding-left: 32px; }
@@ -219,7 +223,7 @@ footer.section { padding-bottom: var(--space-20); }
 .footer-copy { margin-top: auto; }
 
 /* ---------- Buscador Ctrl+K ---------- */
-.cmdk-overlay { position: fixed; inset: 0; z-index: 200; display: none; align-items: flex-start; justify-content: center; padding-top: 14vh; background: rgba(15, 43, 39, .35); }
+.cmdk-overlay { position: fixed; inset: 0; z-index: 200; display: none; align-items: flex-start; justify-content: center; padding-top: 14vh; background: rgba(18, 20, 23, .35); }
 .cmdk-overlay.open { display: flex; }
 .cmdk { width: min(560px, calc(100% - 32px)); background: var(--tarjeta); border: 1px solid var(--linea); border-radius: var(--radius-lg); overflow: hidden; }
 .cmdk input { width: 100%; height: 56px; padding: 0 var(--space-6); border: 0; border-bottom: 1px solid var(--linea); background: none; color: var(--tinta); font: 400 16px/22px var(--font-texto); }
@@ -237,7 +241,10 @@ footer.section { padding-bottom: var(--space-20); }
 
 /* ---------- Móvil: una columna, la pieza verde primero ---------- */
 @media (max-width: 960px) {
-  .nav-links { display: none; }
+  .nav-inner { flex-wrap: wrap; }
+  .nav-links { order: 3; width: 100%; overflow-x: auto; scrollbar-width: none; margin: 0 calc(-1 * var(--space-2)); }
+  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-item { white-space: nowrap; padding: var(--space-2) var(--space-3); }
   .c3 { grid-column: span 6; }
 }
 @media (max-width: 720px) {
@@ -250,9 +257,7 @@ footer.section { padding-bottom: var(--space-20); }
   a.pieza { min-height: 0; }
   .sec-titulo { font-size: 32px; line-height: 38px; }
   .t-titulo { font-size: 26px; line-height: 32px; }
-  .shot { min-height: 0; }
-  .shot-tabs { position: static; margin: var(--space-3); }
-  .shot-slides, .shot > img, .shot-slides img { height: auto; }
+  .proj-shot img { height: 180px; }
   .exp-list { padding-left: 0; }
   .timeline-line, .exp-row::before { display: none; }
   .exp-hint { padding-left: 0; }
@@ -272,7 +277,7 @@ footer.section { padding-bottom: var(--space-20); }
 
 /* ---------- Impresión ---------- */
 @media print {
-  nav, .cmdk-overlay, .toast, .shot-tabs, .ill, .exp-hint, .timeline-line { display: none !important; }
+  nav, .cmdk-overlay, .toast, .shot-tabs, .proj-shot, .ill, .exp-hint, .timeline-line { display: none !important; }
   body, .pieza, .exp-row { background: #fff !important; color: #000 !important; }
   .pieza, .exp-row { border: 1px solid #ccc !important; break-inside: avoid; }
   .exp-bullets-wrap { grid-template-rows: 1fr !important; }
