@@ -151,7 +151,7 @@ nav { position: sticky; top: 0; z-index: 50; background: var(--fondo); border-bo
 
 /* ---------- Hero ---------- */
 .hero { padding-top: var(--space-8); }
-.hero-main { padding: var(--space-8); min-height: 360px; justify-content: space-between; gap: var(--space-6); }
+.hero-main { padding: var(--space-8); min-height: 300px; justify-content: space-between; gap: var(--space-6); }
 .hero-pie { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--space-6); flex-wrap: wrap; }
 .hero-pie .ill { width: 272px; }
 .ahora .t-sub { margin-top: var(--space-2); }
