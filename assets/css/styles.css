@@ -220,10 +220,20 @@ nav { position: sticky; top: 0; z-index: 50; background: var(--fondo); border-bo
 .exp-hint { color: var(--tinta-suave); margin-top: var(--space-4); padding-left: 32px; }
 
 /* ---------- Formación ---------- */
+.edu-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: "cab label" "cuerpo certs"; column-gap: var(--space-12); row-gap: var(--space-4); align-items: start; }
+.edu-cab-wrap { grid-area: cab; align-self: end; }
+.edu-certs-label { grid-area: label; align-self: end; margin: 0; }
+.edu-cuerpo { grid-area: cuerpo; display: flex; flex-direction: column; gap: var(--space-4); }
+.edu-cuerpo .t-sub { margin: 0; }
+.certs-grid { grid-area: certs; display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4); }
+.certs-grid > .pieza { grid-column: auto; }
 .edu-cab { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-2); }
-.edu .t-sm { max-width: 80ch; }
+@media (max-width: 960px) {
+  .edu-grid { grid-template-columns: 1fr; grid-template-areas: "cab" "cuerpo" "label" "certs"; }
+  .edu-certs-label { margin-top: var(--space-8); }
+}
 .cert .ico { width: 28px; height: 28px; }
-.cert { min-height: 180px; }
+.cert { min-height: 150px; }
 
 /* ---------- Habilidades ---------- */
 .skills-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-8); }
