@@ -165,7 +165,7 @@ nav { position: sticky; top: 0; z-index: 50; background: var(--fondo); border-bo
 .hero-name { font: 400 clamp(48px, 7vw, 88px)/1.02 var(--font-titular); letter-spacing: -.02em; margin-bottom: var(--space-6); }
 .hero-name .azul { color: var(--verde); }
 .hero-tagline { font-size: 20px; line-height: 30px; color: var(--tinta-suave); }
-.hero-datos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-6); margin: var(--space-8) 0; padding-top: var(--space-6); border-top: 1px solid var(--linea); }
+.hero-datos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 820px; gap: var(--space-6); margin: var(--space-8) 0; padding-top: var(--space-6); border-top: 1px solid var(--linea); }
 .hero-datos > div { display: flex; flex-direction: column; gap: 2px; }
 .hd-label { font: 600 12px/18px var(--font-texto); letter-spacing: .2em; text-transform: uppercase; color: var(--verde); margin-bottom: var(--space-1); }
 .hd-valor { font: 400 22px/28px var(--font-titular); letter-spacing: -.01em; }
@@ -207,6 +207,7 @@ nav { position: sticky; top: 0; z-index: 50; background: var(--fondo); border-bo
 .exp-chevron { transition: transform var(--dur-forma) var(--curva); }
 .exp-row.open .exp-chevron { transform: rotate(180deg); }
 .exp-company-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); }
+.michelin { display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: var(--radius-full); background: var(--rosa); color: #fff; font: 700 14px/20px var(--font-texto); letter-spacing: .02em; white-space: nowrap; }
 .exp-company { font: 400 26px/32px var(--font-titular); letter-spacing: -.01em; }
 .exp-location { font: 400 15px/22px var(--font-texto); color: var(--tinta-suave); margin-top: var(--space-1); }
 .exp-role { font: 600 15px/22px var(--font-texto); margin-top: var(--space-2); }
