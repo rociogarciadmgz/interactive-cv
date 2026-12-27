@@ -165,7 +165,11 @@ nav { position: sticky; top: 0; z-index: 50; background: var(--fondo); border-bo
 .hero-name { font: 400 clamp(48px, 7vw, 88px)/1.02 var(--font-titular); letter-spacing: -.02em; margin-bottom: var(--space-6); }
 .hero-name .azul { color: var(--verde); }
 .hero-tagline { font-size: 20px; line-height: 30px; color: var(--tinta-suave); }
-.hero-divider { height: 1px; background: var(--linea); margin: var(--space-8) 0; }
+.hero-datos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-6); margin: var(--space-8) 0; padding-top: var(--space-6); border-top: 1px solid var(--linea); }
+.hero-datos > div { display: flex; flex-direction: column; gap: 2px; }
+.hd-label { font: 600 12px/18px var(--font-texto); letter-spacing: .2em; text-transform: uppercase; color: var(--verde); margin-bottom: var(--space-1); }
+.hd-valor { font: 400 22px/28px var(--font-titular); letter-spacing: -.01em; }
+.hd-sub { font: 400 15px/22px var(--font-texto); color: var(--tinta-suave); }
 .entra-hero > * { animation: encaja var(--dur-entrada) var(--curva) backwards; }
 .entra-hero > :nth-child(2) { animation-delay: 60ms; } .entra-hero > :nth-child(3) { animation-delay: 120ms; } .entra-hero > :nth-child(4) { animation-delay: 180ms; }
 
@@ -307,6 +311,7 @@ footer.section { padding-bottom: var(--space-20); }
   .hero { padding: var(--space-12) var(--space-4) var(--space-8); }
   .hero-blob.b1 { width: 200px; height: 200px; } .hero-blob.b2 { width: 160px; height: 160px; }
   .hero-tagline { font-size: 17px; line-height: 27px; }
+  .hero-datos { grid-template-columns: 1fr; gap: var(--space-4); }
   a.pieza { min-height: 0; }
   .sec-titulo { font-size: 32px; line-height: 38px; }
   .t-titulo { font-size: 26px; line-height: 32px; }
