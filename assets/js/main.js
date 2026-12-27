@@ -4,8 +4,8 @@ const T = {
     hero_tag:"De la cocina a los datos: ayudo a los restaurantes a decidir mejor.", shot_red:"Red de productos", shot_cover:"Portada",
     tk_data:"Análisis de Datos", tk_op:"Gestión Operativa", tk_n8n:"n8n", tk_sql:"SQL · Supabase",
     tk_fb:"F&B Management", tk_ds:"Data Studio", tk_menu:"Ingeniería de Menús", tk_cost:"Control de Costes", tk_ai:"Inteligencia Artificial",
-    sec_exp:"02 — Experiencia",
-    exp_hint:"Toca cualquier experiencia para ver los detalles ↑",
+    sec_exp:"Experiencia",
+    exp_hint:"Toca una experiencia para ver los detalles.",
     exp0_role:"Analista de Datos y Producto", exp0_date:"Jul 2026 — Actualidad",
     exp0_b1:"Análisis de métricas en plataformas de delivery mediante Metabase.",
     exp0_b2:"Creación de dashboards para clientes e insights para propuestas comerciales.",
@@ -26,21 +26,21 @@ const T = {
     exp4_role:"Auxiliar Administrativa", exp4_date:"Jun — Jul 2025",
     exp4_b1:"Facturación y conciliación bancaria diaria en Odoo.",
     exp4_b2:"Actualización y control de inventario de una bodega con más de 400 referencias.",
-    exp4_michelin:"★★ Michelin",
+    exp4_michelin:"2 estrellas Michelin",
     badge_intern3:"Prácticas", badge_ft2:"Jornada Completa",
     exp5_role:"Ayudante de Cocina", exp5_date:"Jul — Ago 2024",
     exp5_b1:"Ejecución técnica de mise en place bajo estándares Michelin de alta cocina.",
     exp5_b2:"Responsable del acabado y emplatado final durante el pase.",
-    exp5_michelin:"★ Michelin",
+    exp5_michelin:"1 estrella Michelin",
     badge_intern4:"Prácticas", badge_ft3:"Jornada Completa",
-    sec_edu:"03 — Formación",
+    sec_edu:"Formación",
     edu_degree:"Grado en Gastronomía e Innovación Culinaria",
     edu_desc1:"Formación interdisciplinaria que integra la gestión y dirección de empresas del sector gastronómico y de la hostelería, combinando conocimientos teóricos con la práctica directa en cocina, la innovación y la sostenibilidad, con especialidad en análisis de datos.",
-    sec_certs:"Cursos y Certificaciones",
+    sec_certs:"Cursos y certificaciones", now_label:"Ahora", edu_years:"Años", footer_hint:"Pulsa para copiar el email.",
     cert1_t:"Business Analytics", cert2_t:"n8n + Agentes IA", cert3_t:"MySQL a Supabase", cert4_t:"F&B Management",
     cert1_date:"Mar 2026", cert2_date:"Feb 2026", cert3_date:"Ene 2026", cert4_date:"Oct 2025",
     btn_cert:"Ver →", btn_cert2:"Ver →", btn_cert3:"Ver →", btn_cert4:"Ver →",
-    sec_projects:"01 — Proyectos",
+    sec_projects:"Proyectos",
     proj_tag:"Proyecto de Datos · Looker · Graphext",
     proj_title:"The Grocery Report",
     proj_desc:"Mi primer proyecto de datos desarrollado desde cero con el objetivo de dominar el ciclo analítico completo: ingesta, limpieza, modelado y visualización final. Aplicado a un entorno real y cotidiano como el consumo de supermercado de una unidad familiar, el proyecto procesa y estructura el histórico de compras para desglosar la evolución de precios por unidad, la distribución del gasto por categoría y los patrones de reaprovisionamiento del hogar.",
@@ -49,7 +49,7 @@ const T = {
     tool_title:"Menu query",
     tool_desc:"Aplicación interactiva diseñada para analizar la rentabilidad y popularidad de los platos de una carta. Clasifica el menú en base a la matriz de ingeniería de menús (Estrellas, Caballos de batalla, Rompecabezas y Perros) para optimizar los márgenes de beneficio de forma estratégica de un negocio de restauración.",
     tool_btn:"Probar herramienta",
-    sec_skills:"04 — Habilidades",
+    sec_skills:"Habilidades",
     sk_cat1:"Automatización & Datos", sk_auto_2:"IA generativa", sk_excel:"Excel y Google Sheets",
     sk_cat2:"Gestión de Restaurantes", sk_fb:"Alimentación y bebidas",
     sk_inv:"Gestión de inventarios", sk_ops:"Gestión operativa", sk_cost:"Control de costes",
@@ -67,8 +67,8 @@ const T = {
     hero_tag:"From the kitchen to the data: I help restaurants make better decisions.", shot_red:"Product network", shot_cover:"Cover",
     tk_data:"Data Analysis", tk_op:"Operations Management", tk_n8n:"n8n", tk_sql:"SQL · Supabase",
     tk_fb:"F&B Management", tk_ds:"Data Studio", tk_menu:"Menu Engineering", tk_cost:"Cost Control", tk_ai:"Artificial Intelligence",
-    sec_exp:"02 — Experience",
-    exp_hint:"Tap any experience to see the details ↑",
+    sec_exp:"Experience",
+    exp_hint:"Tap an experience to see the details.",
     exp0_role:"Data & Product Analyst", exp0_date:"Jul 2026 — Present",
     exp0_b1:"Analysis of metrics on delivery platforms using Metabase.",
     exp0_b2:"Creation of dashboards for clients and insights for commercial proposals.",
@@ -89,21 +89,21 @@ const T = {
     exp4_role:"Administrative Assistant", exp4_date:"Jun — Jul 2025",
     exp4_b1:"Daily invoicing and bank reconciliation in Odoo.",
     exp4_b2:"Update and control of inventory for a cellar with more than 400 references.",
-    exp4_michelin:"★★ Michelin",
+    exp4_michelin:"2 Michelin stars",
     badge_intern3:"Internship", badge_ft2:"Full Time",
     exp5_role:"Kitchen Assistant", exp5_date:"Jul — Aug 2024",
     exp5_b1:"Technical execution of mise en place under Michelin standards for haute cuisine.",
     exp5_b2:"Responsible for final finishing and plating during service.",
-    exp5_michelin:"★ Michelin",
+    exp5_michelin:"1 Michelin star",
     badge_intern4:"Internship", badge_ft3:"Full Time",
-    sec_edu:"03 — Education",
+    sec_edu:"Education",
     edu_degree:"Bachelor's in Gastronomy and Culinary Innovation",
     edu_desc1:"Interdisciplinary training integrating the management of companies in the gastronomy and hospitality sector, combining theoretical knowledge with direct kitchen practice, innovation, and sustainability, with a specialisation in data analysis.",
-    sec_certs:"Courses & Certifications",
+    sec_certs:"Courses and certifications", now_label:"Now", edu_years:"Years", footer_hint:"Click to copy the email.",
     cert1_t:"Business Analytics", cert2_t:"n8n + AI Agents", cert3_t:"MySQL to Supabase", cert4_t:"F&B Management",
     cert1_date:"Mar 2026", cert2_date:"Feb 2026", cert3_date:"Jan 2026", cert4_date:"Oct 2025",
     btn_cert:"View →", btn_cert2:"View →", btn_cert3:"View →", btn_cert4:"View →",
-    sec_projects:"01 — Projects",
+    sec_projects:"Projects",
     proj_tag:"Data Project · Looker · Graphext",
     proj_title:"The Grocery Report",
     proj_desc:"My first data project built from scratch with the goal of mastering the full analytical cycle: ingestion, cleaning, modeling and final visualization. Applied to a real, everyday setting such as a household's supermarket spending, the project processes and structures the purchase history to break down unit price evolution, spending distribution by category and the household's restocking patterns.",
@@ -112,7 +112,7 @@ const T = {
     tool_title:"Menu query",
     tool_desc:"Interactive application designed to analyze the profitability and popularity of menu items. Classifies the menu using the menu engineering matrix (Stars, Plowhorses, Puzzles, and Dogs) to strategically optimize profit margins in a restaurant business.",
     tool_btn:"Try the tool",
-    sec_skills:"04 — Skills",
+    sec_skills:"Skills",
     sk_cat1:"Automation & Data", sk_auto_2:"Generative AI", sk_excel:"Excel and Google Sheets",
     sk_cat2:"Restaurant Management", sk_fb:"Food & Beverage",
     sk_inv:"Inventory management", sk_ops:"Operations management", sk_cost:"Cost control",
@@ -200,27 +200,10 @@ function setLang(lang) {
   $('#btn-en').setAttribute('aria-pressed', lang === 'en');
 }
 
-/* ---------- Animación de entrada ---------- */
-window.addEventListener('load', () => {
-  setTimeout(() => {
-    $$('.name-word').forEach(w => w.classList.add('animate'));
-    ['#hero-tagline', '#hero-divider', '#hero-cta'].forEach(s => $(s).classList.add('animate'));
-  }, 120);
-});
-
-/* ---------- Revelado al hacer scroll ---------- */
-const obs = new IntersectionObserver(entries => {
-  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
-}, { threshold: 0.08 });
-$$('.reveal').forEach(el => obs.observe(el));
-
 /* ---------- Nav activa + barra de progreso ---------- */
 const sections = $$('section[id], header, footer');
 const navItems = $$('.nav-item');
-const progress = $('#progressBar');
 function onScroll() {
-  const max = document.documentElement.scrollHeight - innerHeight;
-  progress.style.transform = `scaleX(${max > 0 ? scrollY / max : 0})`;
   let currentId = '';
   sections.forEach(s => { if (scrollY >= s.offsetTop - 140) currentId = s.id; });
   navItems.forEach(link => {
@@ -294,34 +277,6 @@ document.addEventListener('keydown', e => {
 /* ---------- Impresión: abre todas las experiencias ---------- */
 window.addEventListener('beforeprint', () => $$('.exp-row').forEach(r => r.classList.add('open')));
 
-/* ---------- Cursor personalizado ---------- */
-(function () {
-  if (!matchMedia('(hover: hover) and (pointer: fine)').matches || reduceMotion) {
-    return;
-  }
-  const bubble = $('#cursorBubble');
-  if (!bubble) return;
-  document.documentElement.classList.add('custom-cursor');
-  let mouseX = 0, mouseY = 0, scale = 1;
-  window.addEventListener('mousemove', e => {
-    mouseX = e.clientX; mouseY = e.clientY;
-    bubble.classList.add('show');
-    bubble.classList.toggle('hide', !!e.target.closest('input, textarea, .cmdk-overlay'));
-  });
-  document.addEventListener('mouseleave', () => bubble.classList.remove('show'));
-  window.addEventListener('mousedown', () => { scale = 0.8; });
-  window.addEventListener('mouseup', () => { scale = 1; });
-  (function raf() {
-    bubble.style.transform = `translate(${mouseX - 3}px, ${mouseY - 3}px) scale(${scale})`;
-    requestAnimationFrame(raf);
-  })();
-  document.addEventListener('mouseover', e => {
-    const hov = e.target.closest('a, button, .exp-row, .skill-tag, .cmdk li, input[type=range]');
-    bubble.classList.toggle('hover', !!hov);
-    scale = hov ? 1.3 : 1;
-  });
-})();
-
 /* ---------- Línea de tiempo que se rellena al hacer scroll ---------- */
 function updateTimeline() {
   const list = $('.exp-list'), fill = $('#timelineFill');
@@ -332,27 +287,6 @@ function updateTimeline() {
   $$('.exp-row').forEach(row => row.classList.toggle('passed', row.getBoundingClientRect().top + 34 < mark));
 }
 addEventListener('scroll', updateTimeline, { passive: true });
-
-/* ---------- Tarjetas con inclinación 3D y botones magnéticos ---------- */
-if (matchMedia('(hover: hover) and (pointer: fine)').matches && !reduceMotion) {
-  $$('.tilt').forEach(card => {
-    card.addEventListener('mousemove', e => {
-      const r = card.getBoundingClientRect(), px = (e.clientX - r.left) / r.width, py = (e.clientY - r.top) / r.height;
-      card.style.setProperty('--mx', px * 100 + '%');
-      card.style.setProperty('--my', py * 100 + '%');
-      card.style.setProperty('--ry', (px - 0.5) * 5 + 'deg');
-      card.style.setProperty('--rx', (0.5 - py) * 5 + 'deg');
-    });
-    card.addEventListener('mouseleave', () => { card.style.setProperty('--rx', '0deg'); card.style.setProperty('--ry', '0deg'); });
-  });
-  $$('.magnetic').forEach(btn => {
-    btn.addEventListener('mousemove', e => {
-      const r = btn.getBoundingClientRect();
-      btn.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * 0.18}px, ${(e.clientY - r.top - r.height / 2) * 0.3}px)`;
-    });
-    btn.addEventListener('mouseleave', () => { btn.style.transform = ''; });
-  });
-}
 
 /* ---------- Inicio ---------- */
 (function init() {
@@ -371,6 +305,6 @@ document.querySelectorAll('.shot-tabs').forEach(tabs => {
     const btn = e.target.closest('button[data-slide]'); if (!btn) return;
     const i = +btn.dataset.slide;
     slides.forEach((img, k) => img.classList.toggle('is-on', k === i));
-    tabs.querySelectorAll('button').forEach((b, k) => { b.classList.toggle('is-on', k === i); b.setAttribute('aria-selected', k === i); });
+    tabs.querySelectorAll('button').forEach((b, k) => { b.classList.toggle('is-on', k === i); b.setAttribute('aria-selected', k === i); b.setAttribute('aria-pressed', k === i); });
   });
 });

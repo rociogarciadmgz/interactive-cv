@@ -6,7 +6,7 @@
 <title>Rocío García · Datos, Operaciones y Automatización en Restauración</title>
 <meta name="description" content="CV interactivo de Rocío García: análisis de datos, gestión operativa y automatización (n8n, SQL, Supabase) aplicados a la restauración. Experiencia en restaurantes con estrella Michelin.">
 <meta name="author" content="Rocío García Domínguez">
-<meta name="theme-color" content="#3b82f6">
+<meta name="theme-color" content="#12403a">
 <link rel="canonical" href="https://rociogarciadmgz.github.io/interactive-cv/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Rocío García · Datos y Operaciones en Restauración">
@@ -15,7 +15,7 @@
 <meta property="og:locale" content="es_ES">
 <meta property="og:locale:alternate" content="en_GB">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233b82f6'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='monospace' font-weight='700' font-size='30' fill='white'%3ERG%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="assets/icons/rg-verde.svg" type="image/svg+xml">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -40,158 +40,101 @@
   gtag('config', 'G-E5335L0LJL');
 </script>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Roboto+Mono:wght@400&family=IBM+Plex+Mono:wght@600&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/YoungSerif-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/HankenGrotesk-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
 
-<div class="progress-bar" id="progressBar"></div>
-<div class="cursor-bubble" id="cursorBubble">
-  <svg viewBox="0 0 24 24" width="20" height="20"><path d="M4 2 L4 20 L9 15 L12 22 L15 21 L12 14 L18 14 Z" fill="currentColor"/></svg>
-</div>
-
 <!-- NAV -->
 <nav id="navbar">
   <div class="nav-inner">
-    <a href="#inicio" class="nav-logo" aria-label="RG. — Inicio"><span class="r">R</span>G<span class="dot">.</span></a>
-    <div class="nav-right">
-      <ul class="nav-links">
-        <li><a href="#proyectos" class="nav-item" data-key="nav_projects">Proyectos</a></li>
-        <li><a href="#experiencia" class="nav-item" data-key="nav_exp">Experiencia</a></li>
-        <li><a href="#formacion" class="nav-item" data-key="nav_edu">Formación</a></li>
-        <li><a href="#habilidades" class="nav-item" data-key="nav_skills">Habilidades</a></li>
-        <li><a href="#contacto" class="nav-item" data-key="nav_contact">Contacto</a></li>
-      </ul>
-      <div class="nav-actions">
-        <button class="icon-btn cmdk-trigger" id="cmdkBtn" aria-label="Buscar (Ctrl+K)" title="Buscar · Ctrl+K">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-        </button>
-        <div class="lang-pill">
-          <button class="active" onclick="setLang('es')" id="btn-es">ES</button>
-          <div class="lang-divider" aria-hidden="true"></div>
-          <button onclick="setLang('en')" id="btn-en">EN</button>
-        </div>
+    <a href="#inicio" class="rg" aria-label="RG. Inicio">RG<i>.</i></a>
+    <ul class="nav-links">
+      <li><a href="#proyectos" class="nav-item" data-key="nav_projects">Proyectos</a></li>
+      <li><a href="#experiencia" class="nav-item" data-key="nav_exp">Experiencia</a></li>
+      <li><a href="#formacion" class="nav-item" data-key="nav_edu">Formación</a></li>
+      <li><a href="#habilidades" class="nav-item" data-key="nav_skills">Habilidades</a></li>
+      <li><a href="#contacto" class="nav-item" data-key="nav_contact">Contacto</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="icb" id="cmdkBtn" aria-label="Buscar (Ctrl+K)" title="Buscar · Ctrl+K"><svg class="ic" viewBox="0 0 256 256" aria-hidden="true"><path d="M225 213Q223 208 220 205Q217 203 214 200Q211 198 208 196Q205 194 202 192Q200 189 197 187Q195 185 192 182Q190 180 187 177Q185 174 183 172Q181 169 178 166Q176 163 179 160Q182 157 185 154Q188 151 191 148Q194 145 196 142Q198 138 200 134Q201 130 203 127Q204 123 205 120Q206 116 206 113Q206 110 206 107Q205 103 204 100Q203 96 202 94Q201 91 200 88Q198 85 196 81Q194 78 192 74Q190 70 187 66Q185 61 182 57Q179 53 176 50Q173 46 169 43Q165 40 161 37Q157 35 153 33Q149 31 145 30Q140 28 136 27Q131 26 127 26Q122 25 117 25Q113 25 109 25Q104 25 100 25Q96 26 92 26Q88 26 84 27Q81 27 78 28Q74 29 72 30Q69 31 66 33Q63 35 60 38Q57 41 54 44Q52 47 49 50Q47 53 44 56Q42 59 40 63Q38 67 36 71Q33 75 32 78Q30 82 29 85Q28 88 28 92Q27 96 27 100Q27 105 27 109Q27 113 27 117Q27 120 28 124Q29 127 29 131Q30 135 30 139Q31 143 32 146Q32 150 34 153Q35 156 37 159Q39 163 42 167Q44 170 47 174Q49 178 52 182Q55 186 58 189Q61 193 64 195Q67 198 71 200Q75 201 79 202Q83 203 87 203Q91 204 95 203Q99 203 103 202Q108 201 112 200Q117 199 121 198Q125 197 129 196Q133 195 137 193Q141 191 144 189Q148 187 151 185Q154 182 157 180Q160 178 162 176Q165 174 166 177Q168 179 170 182Q172 185 174 188Q176 191 179 194Q181 197 184 200Q187 202 190 205Q192 207 195 209Q198 212 201 214Q204 216 207 219Q211 222 215 224Q220 226 224 222Q227 218 225 213ZM46 118Q46 115 46 111Q46 107 47 103Q47 99 48 96Q48 92 50 89Q51 86 53 82Q55 78 57 74Q59 70 61 67Q63 64 66 62Q69 59 71 57Q74 55 77 53Q80 51 83 50Q86 48 89 47Q92 47 96 46Q100 45 104 45Q107 45 112 45Q116 45 120 45Q124 45 129 46Q134 47 138 48Q142 49 147 51Q151 53 155 56Q158 59 162 63Q165 66 168 70Q172 74 174 78Q176 82 178 86Q180 90 181 93Q182 97 183 100Q184 104 185 107Q186 111 186 113Q187 116 186 119Q186 122 185 125Q184 128 183 132Q182 136 181 139Q179 143 176 145Q174 148 171 150Q167 153 164 155Q161 158 159 160Q156 163 153 164Q149 166 146 168Q142 169 139 171Q135 173 131 175Q127 177 124 179Q120 181 116 182Q112 183 108 184Q103 185 99 185Q95 185 91 184Q87 183 84 181Q80 180 76 177Q72 174 69 171Q66 168 63 165Q60 161 58 158Q56 155 54 151Q52 148 51 145Q50 141 49 138Q48 134 48 131Q47 128 46 125Q46 122 46 118Z"></svg></button>
+      <div class="seg lang-pill" role="group" aria-label="Idioma">
+        <button onclick="setLang('es')" id="btn-es" aria-pressed="true">ES</button>
+        <button onclick="setLang('en')" id="btn-en" aria-pressed="false">EN</button>
       </div>
     </div>
   </div>
 </nav>
 
+<main>
 <!-- HERO -->
-<header class="hero" id="inicio">
-  <div class="hero-blob b1"></div>
-  <div class="hero-blob b2"></div>
-  <div class="hero-inner">
-    <h1 class="hero-name">
-      <span class="name-word" id="name-first">Rocío</span><span class="name-word italic" id="name-last">García</span>
-    </h1>
-    <p class="hero-tagline" id="hero-tagline" data-key="hero_tag">De la cocina a los datos: ayudo a los restaurantes a decidir mejor.</p>
-    <div class="hero-divider" id="hero-divider"></div>
-    <div class="hero-cta" id="hero-cta">
-      <a class="btn-primary magnetic" id="cvDownload" href="assets/cv/CV_Rocio_Garcia_ES.pdf" download="CV_Rocio_Garcia_ES.pdf">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
-        <span data-key="cta_pdf">Descargar CV (PDF)</span>
-      </a>
-    </div>
+<header class="section hero" id="inicio">
+  <div class="mosaico entra">
+    <section class="pieza verde c8 hero-main">
+      <h1 class="t-display firma">Rocío <span>García</span></h1>
+      <p class="t-cuerpo hero-tagline" data-key="hero_tag">De la cocina a los datos: ayudo a los restaurantes a decidir mejor.</p>
+      <div class="hero-pie">
+        <a class="btn btn-claro" id="cvDownload" href="assets/cv/CV_Rocio_Garcia_ES.pdf" download="CV_Rocio_Garcia_ES.pdf">
+          <svg class="ic s" viewBox="0 0 256 256" aria-hidden="true"><path d="M213 143Q216 147 216 151Q216 156 217 160Q217 164 217 168Q218 172 218 175Q218 179 217 183Q217 187 217 190Q218 194 218 197Q218 201 218 204Q219 208 217 212Q216 215 213 217Q211 219 208 220Q205 220 202 221Q199 221 196 222Q193 222 189 222Q186 222 182 222Q179 222 175 221Q172 221 168 220Q164 219 159 218Q155 217 151 217Q147 216 143 215Q139 214 135 214Q130 213 126 213Q122 212 117 212Q113 212 109 211Q105 211 101 211Q97 211 92 211Q88 211 83 211Q78 212 74 211Q69 211 65 211Q61 210 56 210Q52 210 47 210Q42 209 38 210Q34 210 31 208Q28 207 27 204Q26 201 26 196Q26 192 27 188Q27 183 28 179Q29 175 29 172Q30 168 31 164Q32 160 33 157Q34 153 35 149Q36 145 37 141Q37 137 40 134Q42 130 46 130Q50 129 53 132Q55 135 55 139Q55 143 54 147Q54 151 53 155Q52 159 51 163Q51 167 50 171Q49 175 48 179Q47 183 46 187Q45 190 49 190Q54 190 59 190Q64 190 68 190Q73 190 78 190Q83 190 87 190Q92 190 96 190Q101 190 104 190Q108 191 112 191Q116 191 120 191Q124 190 128 191Q132 191 136 192Q140 193 144 195Q147 196 152 197Q156 198 160 200Q164 201 168 202Q172 203 176 203Q179 204 183 204Q186 204 190 203Q193 203 196 203Q199 202 202 202Q204 201 203 198Q203 195 202 191Q202 187 202 183Q202 180 202 176Q201 172 201 168Q200 164 200 160Q199 156 199 152Q198 147 200 143Q202 139 207 139Q211 139 213 143ZM124 144Q127 148 130 150Q134 153 138 152Q142 151 145 149Q148 147 150 144Q153 142 155 139Q157 137 158 134Q160 131 162 129Q163 126 165 123Q166 121 167 117Q169 114 169 109Q169 105 167 101Q164 97 160 99Q157 100 155 103Q154 106 152 108Q151 110 150 112Q148 114 147 117Q145 119 145 121Q145 123 145 121Q146 118 145 115Q145 111 144 108Q143 104 142 101Q141 97 139 94Q138 90 137 87Q136 84 135 80Q134 77 133 73Q132 70 132 66Q131 62 131 59Q131 55 132 52Q132 48 132 44Q133 41 131 37Q130 33 126 33Q122 33 120 37Q117 40 117 44Q117 48 117 52Q118 56 118 59Q119 63 119 66Q120 70 121 73Q121 76 122 79Q123 82 123 86Q124 89 124 92Q124 96 124 99Q124 102 124 106Q124 109 124 112Q124 115 125 117Q126 118 125 116Q124 113 122 111Q119 108 116 105Q113 103 110 100Q107 98 104 95Q101 92 96 91Q91 89 87 93Q83 96 84 100Q85 104 88 107Q91 110 94 113Q97 116 100 119Q103 122 107 125Q110 128 113 131Q116 134 118 137Q121 140 124 144Z"></svg><span data-key="cta_pdf">Descargar CV (PDF)</span>
+        </a>
+        <svg class="ill" viewBox="64 64 592 352" aria-hidden="true"><path class="f i-m" d="M184 176V64a112 112 0 0 1 112 112z"></path><path class="f i-l" d="M424 64h56.0a56.0 56.0 0 0 1 56.0 56.0v56.0h-56.0a56.0 56.0 0 0 1 -56.0 -56.0z"></path><circle class="f d i-m" cx="600.0" cy="120.0" r="56.0"></circle><path class="f i-l" d="M176 296h-112a112 112 0 0 1 112 -112z"></path><rect class="f i-m" x="304" y="184" width="112" height="112" rx="22"></rect><path class="f i-m" d="M544 184h112a112 112 0 0 1 -112 112z"></path><circle class="f d i-m" cx="240.0" cy="360.0" r="56.0"></circle><path class="f i-l" d="M304 416V304a112 112 0 0 1 112 112z"></path><path class="f i-m" d="M536 304v112a112 112 0 0 1 -112 -112z"></path></svg>
+      </div>
+    </section>
+    <a class="pieza c4 ahora" href="#experiencia">
+      <span class="t-etiqueta suave" data-key="now_label">Ahora</span>
+      <h2 class="t-sub" data-key="exp0_role">Analista de Datos y Producto</h2>
+      <p class="t-sm suave">The Restaurant Data Company · Madrid</p>
+      <svg class="ico" viewBox="0 0 256 256" aria-hidden="true"><path d="M194 60Q195 63 195 67Q196 71 196 75Q196 79 197 83Q197 87 198 91Q198 94 199 98Q200 102 201 106Q201 109 202 113Q203 117 203 121Q203 125 203 128Q203 131 203 135Q203 138 203 142Q203 145 203 149Q203 153 203 157Q203 161 201 165Q199 170 193 170Q188 170 185 166Q182 162 182 158Q182 154 182 151Q181 147 181 144Q181 141 181 138Q180 135 180 131Q180 128 180 124Q179 121 179 117Q179 113 178 110Q178 106 178 102Q178 99 178 95Q178 91 179 87Q179 84 177 87Q175 91 172 94Q170 98 167 101Q165 104 162 107Q160 110 157 114Q154 117 151 119Q148 122 145 125Q142 128 139 131Q136 134 134 137Q131 140 129 143Q126 146 124 150Q121 153 119 156Q116 159 114 162Q112 164 109 167Q106 170 103 172Q100 175 98 177Q95 179 92 181Q90 183 87 185Q85 188 82 191Q80 194 77 197Q74 200 69 201Q64 202 60 199Q56 195 57 191Q58 186 61 184Q64 182 67 180Q70 178 73 175Q76 173 79 170Q82 167 84 165Q87 162 90 159Q92 157 95 154Q98 151 100 148Q103 145 106 143Q108 140 111 138Q114 135 117 133Q120 130 122 127Q125 124 127 120Q129 117 131 114Q134 110 136 107Q138 103 141 100Q143 96 146 93Q148 89 151 86Q153 83 156 81Q159 78 162 76Q165 73 162 74Q158 75 154 75Q151 75 147 76Q144 77 140 77Q137 78 133 78Q130 79 126 79Q123 78 119 78Q116 78 113 79Q109 79 106 79Q103 80 100 80Q96 80 92 80Q89 81 84 78Q80 76 80 71Q79 65 83 63Q87 61 91 62Q95 62 98 62Q102 62 105 61Q109 61 112 60Q116 60 120 59Q123 59 127 59Q131 58 134 58Q138 57 142 57Q145 57 149 57Q153 57 157 57Q161 57 165 56Q169 56 173 55Q177 55 181 54Q185 54 189 55Q192 57 194 60Z"></svg>
+    </a>
   </div>
 </header>
 
-<!-- TICKER -->
-<div class="ticker-wrap">
-  <div class="ticker-track">
-    <span data-key="tk_data">Análisis de Datos</span><span class="sep">★</span>
-    <span data-key="tk_op">Gestión Operativa</span><span class="sep">★</span>
-    <span data-key="tk_n8n">n8n</span><span class="sep">★</span>
-    <span data-key="tk_sql">SQL · Supabase</span><span class="sep">★</span>
-    <span data-key="tk_fb">F&amp;B Management</span><span class="sep">★</span>
-    <span data-key="tk_ds">Data Studio</span><span class="sep">★</span>
-    <span data-key="tk_menu">Ingeniería de Menús</span><span class="sep">★</span>
-    <span data-key="tk_cost">Control de Costes</span><span class="sep">★</span>
-    <span data-key="tk_ai">Inteligencia Artificial</span><span class="sep">★</span>
-    <span data-key="tk_data">Análisis de Datos</span><span class="sep">★</span>
-    <span data-key="tk_op">Gestión Operativa</span><span class="sep">★</span>
-    <span data-key="tk_n8n">n8n</span><span class="sep">★</span>
-    <span data-key="tk_sql">SQL · Supabase</span><span class="sep">★</span>
-    <span data-key="tk_fb">F&amp;B Management</span><span class="sep">★</span>
-    <span data-key="tk_ds">Data Studio</span><span class="sep">★</span>
-    <span data-key="tk_menu">Ingeniería de Menús</span><span class="sep">★</span>
-    <span data-key="tk_cost">Control de Costes</span><span class="sep">★</span>
-    <span data-key="tk_ai">Inteligencia Artificial</span><span class="sep">★</span>
-  </div>
-</div>
-
 <!-- PROYECTOS -->
-<div class="wrap-papel">
 <section id="proyectos" class="section">
-  <div class="reveal">
-    <span class="section-label etiqueta" data-key="sec_projects">01 — Proyectos</span>
-  </div>
-  <div class="project-list">
-
-    <div class="tool-card reveal tilt">
-      <div>
-        <span class="tool-tag" data-key="proj_tag">Proyecto de Datos · Looker · Graphext</span>
-        <h3 class="tool-title" data-key="proj_title">The Grocery Report</h3>
-        <p class="tool-desc" data-key="proj_desc">Mi primer proyecto de datos desarrollado desde cero con el objetivo de dominar el ciclo analítico completo: ingesta, limpieza, modelado y visualización final. Aplicado a un entorno real y cotidiano como el consumo de supermercado de una unidad familiar, el proyecto procesa y estructura el histórico de compras para desglosar la evolución de precios por unidad, la distribución del gasto por categoría y los patrones de reaprovisionamiento del hogar.</p>
+  <h2 class="sec-titulo" data-key="sec_projects">Proyectos</h2>
+  <div class="mosaico">
+    <a class="pieza verde c4 proj" href="https://rociogarciadmgz.github.io/the-grocery-report/#idea" target="_blank" rel="noopener">
+      <span class="t-etiqueta" data-key="proj_tag">Proyecto de Datos · Looker · Graphext</span>
+      <h3 class="t-sub" data-key="proj_title">The Grocery Report</h3>
+      <p class="t-sm" data-key="proj_desc">Mi primer proyecto de datos desarrollado desde cero con el objetivo de dominar el ciclo analítico completo: ingesta, limpieza, modelado y visualización final. Aplicado a un entorno real y cotidiano como el consumo de supermercado de una unidad familiar, el proyecto procesa y estructura el histórico de compras para desglosar la evolución de precios por unidad, la distribución del gasto por categoría y los patrones de reaprovisionamiento del hogar.</p>
+      <span class="proj-pie"><span class="t-control" data-key="proj_btn">Ver proyecto</span><svg class="ill" viewBox="64 64 592 352" aria-hidden="true"><path class="f i-m" d="M64 176V64a112 112 0 0 1 112 112z"></path><path class="f i-m" d="M424 64h112a112 112 0 0 1 -112 112z"></path><circle class="f d i-m" cx="600.0" cy="120.0" r="56.0"></circle><path class="f i-m" d="M184 184h56.0a56.0 56.0 0 0 1 56.0 56.0v56.0h-56.0a56.0 56.0 0 0 1 -56.0 -56.0z"></path><path class="f i-m" d="M304 184h56.0a56.0 56.0 0 0 1 56.0 56.0v56.0h-56.0a56.0 56.0 0 0 1 -56.0 -56.0z"></path><circle class="f d i-l" cx="120.0" cy="360.0" r="56.0"></circle><path class="f i-m" d="M416 416h-112a112 112 0 0 1 112 -112z"></path><path class="f i-m" d="M536 304v112a112 112 0 0 1 -112 -112z"></path></svg><svg class="ico" viewBox="0 0 256 256" aria-hidden="true"><path d="M194 60Q195 63 195 67Q196 71 196 75Q196 79 197 83Q197 87 198 91Q198 94 199 98Q200 102 201 106Q201 109 202 113Q203 117 203 121Q203 125 203 128Q203 131 203 135Q203 138 203 142Q203 145 203 149Q203 153 203 157Q203 161 201 165Q199 170 193 170Q188 170 185 166Q182 162 182 158Q182 154 182 151Q181 147 181 144Q181 141 181 138Q180 135 180 131Q180 128 180 124Q179 121 179 117Q179 113 178 110Q178 106 178 102Q178 99 178 95Q178 91 179 87Q179 84 177 87Q175 91 172 94Q170 98 167 101Q165 104 162 107Q160 110 157 114Q154 117 151 119Q148 122 145 125Q142 128 139 131Q136 134 134 137Q131 140 129 143Q126 146 124 150Q121 153 119 156Q116 159 114 162Q112 164 109 167Q106 170 103 172Q100 175 98 177Q95 179 92 181Q90 183 87 185Q85 188 82 191Q80 194 77 197Q74 200 69 201Q64 202 60 199Q56 195 57 191Q58 186 61 184Q64 182 67 180Q70 178 73 175Q76 173 79 170Q82 167 84 165Q87 162 90 159Q92 157 95 154Q98 151 100 148Q103 145 106 143Q108 140 111 138Q114 135 117 133Q120 130 122 127Q125 124 127 120Q129 117 131 114Q134 110 136 107Q138 103 141 100Q143 96 146 93Q148 89 151 86Q153 83 156 81Q159 78 162 76Q165 73 162 74Q158 75 154 75Q151 75 147 76Q144 77 140 77Q137 78 133 78Q130 79 126 79Q123 78 119 78Q116 78 113 79Q109 79 106 79Q103 80 100 80Q96 80 92 80Q89 81 84 78Q80 76 80 71Q79 65 83 63Q87 61 91 62Q95 62 98 62Q102 62 105 61Q109 61 112 60Q116 60 120 59Q123 59 127 59Q131 58 134 58Q138 57 142 57Q145 57 149 57Q153 57 157 57Q161 57 165 56Q169 56 173 55Q177 55 181 54Q185 54 189 55Q192 57 194 60Z"></svg></span>
+    </a>
+    <div class="pieza c8 shot">
+      <div class="shot-slides">
+        <img class="is-on" src="assets/img/grocery-red.webp" width="1000" height="625" loading="lazy" decoding="async" alt="Red de productos que se compran juntos, de The Grocery Report">
+        <img src="assets/img/grocery.webp" width="1000" height="625" loading="lazy" decoding="async" alt="Portada de The Grocery Report">
       </div>
-      <div class="proj-side">
-        <a class="proj-shot" href="https://rociogarciadmgz.github.io/the-grocery-report/#idea" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-          <span class="shot-bar"><i></i><i></i><i></i><span class="shot-url">rociogarciadmgz.github.io/the-grocery-report</span></span>
-          <span class="shot-slides">
-            <img class="is-on" src="assets/img/grocery-red.webp" width="1000" height="625" loading="lazy" decoding="async" alt="Red de productos que se compran juntos, de The Grocery Report">
-            <img src="assets/img/grocery.webp" width="1000" height="625" loading="lazy" decoding="async" alt="Portada de The Grocery Report">
-          </span>
-        </a>
-        <div class="shot-tabs" role="tablist">
-          <button type="button" class="is-on" role="tab" aria-selected="true" data-slide="0" data-key="shot_red">Red de productos</button>
-          <button type="button" role="tab" aria-selected="false" data-slide="1" data-key="shot_cover">Portada</button>
-        </div>
-        <a href="https://rociogarciadmgz.github.io/the-grocery-report/#idea" target="_blank" rel="noopener" class="btn-primary">
-          <span data-key="proj_btn">Ver proyecto</span>
-          <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 10L10 2M10 2H4M10 2v6"/></svg>
-        </a>
+      <div class="seg shot-tabs" role="tablist">
+        <button type="button" class="is-on" role="tab" aria-selected="true" aria-pressed="true" data-slide="0" data-key="shot_red">Red de productos</button>
+        <button type="button" role="tab" aria-selected="false" aria-pressed="false" data-slide="1" data-key="shot_cover">Portada</button>
       </div>
     </div>
-
-    <div class="tool-card reveal tilt" id="herramientas">
-      <div>
-        <span class="tool-tag" data-key="tool_tag">Desarrollo Propio · Web App · 2026 · Activo</span>
-        <h3 class="tool-title" data-key="tool_title">Menu query</h3>
-        <p class="tool-desc" data-key="tool_desc">Aplicación interactiva diseñada para analizar la rentabilidad y popularidad de los platos de una carta. Clasifica el menú en base a la matriz de ingeniería de menús (Estrellas, Caballos de batalla, Rompecabezas y Perros) para optimizar los márgenes de beneficio de forma estratégica de un negocio de restauración.</p>
-      </div>
-      <div class="proj-side">
-        <a class="proj-shot" href="https://rociogarciadmgz.github.io/menu-engineering/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-          <span class="shot-bar"><i></i><i></i><i></i><span class="shot-url">rociogarciadmgz.github.io/menu-engineering</span></span>
-          <img src="assets/img/menu.webp" width="1000" height="625" loading="lazy" decoding="async" alt="Captura del dashboard de Menu query">
-        </a>
-        <a href="https://rociogarciadmgz.github.io/menu-engineering/" target="_blank" rel="noopener" class="btn-primary">
-          <span data-key="tool_btn">Probar herramienta</span>
-          <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 10L10 2M10 2H4M10 2v6"/></svg>
-        </a>
-      </div>
+    <div class="pieza c8 shot" id="herramientas">
+      <img src="assets/img/menu.webp" width="1000" height="625" loading="lazy" decoding="async" alt="Captura del dashboard de Menu query">
     </div>
-
+    <a class="pieza mantequilla c4 proj" href="https://rociogarciadmgz.github.io/menu-engineering/" target="_blank" rel="noopener">
+      <span class="t-etiqueta" data-key="tool_tag">Desarrollo Propio · Web App · 2026 · Activo</span>
+      <h3 class="t-sub" data-key="tool_title">Menu query</h3>
+      <p class="t-sm" data-key="tool_desc">Aplicación interactiva diseñada para analizar la rentabilidad y popularidad de los platos de una carta. Clasifica el menú en base a la matriz de ingeniería de menús (Estrellas, Caballos de batalla, Rompecabezas y Perros) para optimizar los márgenes de beneficio de forma estratégica de un negocio de restauración.</p>
+      <span class="proj-pie"><span class="t-control" data-key="tool_btn">Probar herramienta</span><svg class="ill" viewBox="64 64 592 352" aria-hidden="true"><path class="f i-v" d="M184 176V64a112 112 0 0 1 112 112z"></path><circle class="f d i-v" cx="360.0" cy="120.0" r="56.0"></circle><path class="f i-v" d="M656 176h-112a112 112 0 0 1 112 -112z"></path><rect class="f i-v" x="64" y="184" width="112" height="112" rx="22"></rect><path class="f i-v" d="M416 184v112a112 112 0 0 1 -112 -112z"></path><path class="f i-s" d="M424 184h56.0a56.0 56.0 0 0 1 56.0 56.0v56.0h-56.0a56.0 56.0 0 0 1 -56.0 -56.0z"></path><path class="f i-v" d="M296 304v56.0a56.0 56.0 0 0 1 -56.0 56.0h-56.0v-56.0a56.0 56.0 0 0 1 56.0 -56.0z"></path><circle class="f d i-v" cx="480.0" cy="360.0" r="56.0"></circle><path class="f i-v" d="M544 304h112a112 112 0 0 1 -112 112z"></path></svg><svg class="ico" viewBox="0 0 256 256" aria-hidden="true"><path d="M194 60Q195 63 195 67Q196 71 196 75Q196 79 197 83Q197 87 198 91Q198 94 199 98Q200 102 201 106Q201 109 202 113Q203 117 203 121Q203 125 203 128Q203 131 203 135Q203 138 203 142Q203 145 203 149Q203 153 203 157Q203 161 201 165Q199 170 193 170Q188 170 185 166Q182 162 182 158Q182 154 182 151Q181 147 181 144Q181 141 181 138Q180 135 180 131Q180 128 180 124Q179 121 179 117Q179 113 178 110Q178 106 178 102Q178 99 178 95Q178 91 179 87Q179 84 177 87Q175 91 172 94Q170 98 167 101Q165 104 162 107Q160 110 157 114Q154 117 151 119Q148 122 145 125Q142 128 139 131Q136 134 134 137Q131 140 129 143Q126 146 124 150Q121 153 119 156Q116 159 114 162Q112 164 109 167Q106 170 103 172Q100 175 98 177Q95 179 92 181Q90 183 87 185Q85 188 82 191Q80 194 77 197Q74 200 69 201Q64 202 60 199Q56 195 57 191Q58 186 61 184Q64 182 67 180Q70 178 73 175Q76 173 79 170Q82 167 84 165Q87 162 90 159Q92 157 95 154Q98 151 100 148Q103 145 106 143Q108 140 111 138Q114 135 117 133Q120 130 122 127Q125 124 127 120Q129 117 131 114Q134 110 136 107Q138 103 141 100Q143 96 146 93Q148 89 151 86Q153 83 156 81Q159 78 162 76Q165 73 162 74Q158 75 154 75Q151 75 147 76Q144 77 140 77Q137 78 133 78Q130 79 126 79Q123 78 119 78Q116 78 113 79Q109 79 106 79Q103 80 100 80Q96 80 92 80Q89 81 84 78Q80 76 80 71Q79 65 83 63Q87 61 91 62Q95 62 98 62Q102 62 105 61Q109 61 112 60Q116 60 120 59Q123 59 127 59Q131 58 134 58Q138 57 142 57Q145 57 149 57Q153 57 157 57Q161 57 165 56Q169 56 173 55Q177 55 181 54Q185 54 189 55Q192 57 194 60Z"></svg></span>
+    </a>
   </div>
 </section>
-</div>
 
 <!-- EXPERIENCIA -->
-<div class="wrap-superficie">
 <section id="experiencia" class="section">
-  <div class="reveal">
-    <span class="section-label etiqueta pink" data-key="sec_exp">02 — Experiencia</span>
-  </div>
+  <h2 class="sec-titulo" data-key="sec_exp">Experiencia</h2>
   <div class="exp-list">
     <div class="timeline-line" aria-hidden="true"><div class="timeline-fill" id="timelineFill"></div></div>
 
-    <div class="exp-row reveal open" onclick="toggleExp(this)">
+    <div class="exp-row open" onclick="toggleExp(this)">
       <div class="exp-top">
         <div class="exp-badges">
-          <span class="badge badge-blue" data-key="badge_intern0">Prácticas</span>
-          <span class="badge badge-gray" data-key="badge_pt0">Jornada Parcial</span>
+          <span class="chip ver-s" data-key="badge_intern0">Prácticas</span>
+          <span class="chip" data-key="badge_pt0">Jornada Parcial</span>
         </div>
-        <div class="exp-date-wrap"><span class="exp-date" data-key="exp0_date">Jul 2026 — Actualidad</span><svg class="exp-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 7.5l5 5 5-5"/></svg></div>
+        <div class="exp-date-wrap"><span class="exp-date" data-key="exp0_date">Jul 2026 — Actualidad</span><svg class="ic exp-chevron" viewBox="0 0 256 256" aria-hidden="true"><path d="M205 93Q204 97 201 100Q198 103 195 106Q193 110 191 113Q189 117 188 120Q186 123 184 126Q183 129 181 132Q178 135 176 138Q173 141 171 144Q168 147 165 150Q162 152 159 155Q156 158 153 161Q150 164 148 167Q146 170 143 174Q141 177 138 180Q136 183 132 184Q128 185 124 184Q121 182 118 180Q115 177 112 175Q110 173 107 170Q105 168 102 165Q99 163 97 160Q94 157 92 154Q89 152 87 149Q84 146 81 143Q79 140 76 137Q74 134 71 131Q69 129 66 126Q64 123 61 120Q58 118 56 115Q53 112 50 110Q47 107 45 104Q44 100 47 97Q50 94 54 95Q58 96 61 99Q64 101 66 104Q69 107 72 109Q75 112 77 114Q80 116 83 118Q86 121 88 123Q91 126 93 129Q96 132 98 135Q101 137 103 140Q106 142 108 145Q111 147 114 150Q116 152 119 155Q122 157 124 159Q126 161 127 158Q129 156 132 153Q135 150 138 147Q142 144 145 141Q148 138 151 135Q154 132 156 129Q159 127 161 123Q163 120 165 117Q167 114 170 111Q172 108 174 105Q176 102 179 100Q181 97 184 94Q186 91 189 88Q192 85 195 84Q199 83 203 86Q206 89 205 93Z"></svg></div>
       </div>
       <div class="exp-company-row">
         <span class="exp-company">The Restaurant Data Company</span>
@@ -207,13 +150,13 @@
       </div></div>
     </div>
 
-    <div class="exp-row reveal" onclick="toggleExp(this)">
+    <div class="exp-row" onclick="toggleExp(this)">
       <div class="exp-top">
         <div class="exp-badges">
-          <span class="badge badge-blue" data-key="badge_intern">Prácticas</span>
-          <span class="badge badge-gray" data-key="badge_ft">Jornada Completa</span>
+          <span class="chip ver-s" data-key="badge_intern">Prácticas</span>
+          <span class="chip" data-key="badge_ft">Jornada Completa</span>
         </div>
-        <div class="exp-date-wrap"><span class="exp-date" data-key="exp1_date">May — Jul 2026</span><svg class="exp-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 7.5l5 5 5-5"/></svg></div>
+        <div class="exp-date-wrap"><span class="exp-date" data-key="exp1_date">May — Jul 2026</span><svg class="ic exp-chevron" viewBox="0 0 256 256" aria-hidden="true"><path d="M205 93Q204 97 201 100Q198 103 195 106Q193 110 191 113Q189 117 188 120Q186 123 184 126Q183 129 181 132Q178 135 176 138Q173 141 171 144Q168 147 165 150Q162 152 159 155Q156 158 153 161Q150 164 148 167Q146 170 143 174Q141 177 138 180Q136 183 132 184Q128 185 124 184Q121 182 118 180Q115 177 112 175Q110 173 107 170Q105 168 102 165Q99 163 97 160Q94 157 92 154Q89 152 87 149Q84 146 81 143Q79 140 76 137Q74 134 71 131Q69 129 66 126Q64 123 61 120Q58 118 56 115Q53 112 50 110Q47 107 45 104Q44 100 47 97Q50 94 54 95Q58 96 61 99Q64 101 66 104Q69 107 72 109Q75 112 77 114Q80 116 83 118Q86 121 88 123Q91 126 93 129Q96 132 98 135Q101 137 103 140Q106 142 108 145Q111 147 114 150Q116 152 119 155Q122 157 124 159Q126 161 127 158Q129 156 132 153Q135 150 138 147Q142 144 145 141Q148 138 151 135Q154 132 156 129Q159 127 161 123Q163 120 165 117Q167 114 170 111Q172 108 174 105Q176 102 179 100Q181 97 184 94Q186 91 189 88Q192 85 195 84Q199 83 203 86Q206 89 205 93Z"></svg></div>
       </div>
       <div class="exp-company-row">
         <span class="exp-company">Azotea Grupo</span>
@@ -229,13 +172,13 @@
       </div></div>
     </div>
 
-    <div class="exp-row reveal" onclick="toggleExp(this)">
+    <div class="exp-row" onclick="toggleExp(this)">
       <div class="exp-top">
         <div class="exp-badges">
-          <span class="badge badge-blue" data-key="badge_intern2">Prácticas</span>
-          <span class="badge badge-gray" data-key="badge_pt">Jornada Parcial</span>
+          <span class="chip ver-s" data-key="badge_intern2">Prácticas</span>
+          <span class="chip" data-key="badge_pt">Jornada Parcial</span>
         </div>
-        <div class="exp-date-wrap"><span class="exp-date" data-key="exp2_date">Ene — Abr 2026</span><svg class="exp-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 7.5l5 5 5-5"/></svg></div>
+        <div class="exp-date-wrap"><span class="exp-date" data-key="exp2_date">Ene — Abr 2026</span><svg class="ic exp-chevron" viewBox="0 0 256 256" aria-hidden="true"><path d="M205 93Q204 97 201 100Q198 103 195 106Q193 110 191 113Q189 117 188 120Q186 123 184 126Q183 129 181 132Q178 135 176 138Q173 141 171 144Q168 147 165 150Q162 152 159 155Q156 158 153 161Q150 164 148 167Q146 170 143 174Q141 177 138 180Q136 183 132 184Q128 185 124 184Q121 182 118 180Q115 177 112 175Q110 173 107 170Q105 168 102 165Q99 163 97 160Q94 157 92 154Q89 152 87 149Q84 146 81 143Q79 140 76 137Q74 134 71 131Q69 129 66 126Q64 123 61 120Q58 118 56 115Q53 112 50 110Q47 107 45 104Q44 100 47 97Q50 94 54 95Q58 96 61 99Q64 101 66 104Q69 107 72 109Q75 112 77 114Q80 116 83 118Q86 121 88 123Q91 126 93 129Q96 132 98 135Q101 137 103 140Q106 142 108 145Q111 147 114 150Q116 152 119 155Q122 157 124 159Q126 161 127 158Q129 156 132 153Q135 150 138 147Q142 144 145 141Q148 138 151 135Q154 132 156 129Q159 127 161 123Q163 120 165 117Q167 114 170 111Q172 108 174 105Q176 102 179 100Q181 97 184 94Q186 91 189 88Q192 85 195 84Q199 83 203 86Q206 89 205 93Z"></svg></div>
       </div>
       <div class="exp-company-row">
         <span class="exp-company">Bite House Burger</span>
@@ -250,12 +193,12 @@
       </div></div>
     </div>
 
-    <div class="exp-row reveal" onclick="toggleExp(this)">
+    <div class="exp-row" onclick="toggleExp(this)">
       <div class="exp-top">
         <div class="exp-badges">
-          <span class="badge badge-gray" data-key="badge_pt2">Jornada Parcial</span>
+          <span class="chip" data-key="badge_pt2">Jornada Parcial</span>
         </div>
-        <div class="exp-date-wrap"><span class="exp-date" data-key="exp3_date">Dic 2025 — Ene 2026</span><svg class="exp-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 7.5l5 5 5-5"/></svg></div>
+        <div class="exp-date-wrap"><span class="exp-date" data-key="exp3_date">Dic 2025 — Ene 2026</span><svg class="ic exp-chevron" viewBox="0 0 256 256" aria-hidden="true"><path d="M205 93Q204 97 201 100Q198 103 195 106Q193 110 191 113Q189 117 188 120Q186 123 184 126Q183 129 181 132Q178 135 176 138Q173 141 171 144Q168 147 165 150Q162 152 159 155Q156 158 153 161Q150 164 148 167Q146 170 143 174Q141 177 138 180Q136 183 132 184Q128 185 124 184Q121 182 118 180Q115 177 112 175Q110 173 107 170Q105 168 102 165Q99 163 97 160Q94 157 92 154Q89 152 87 149Q84 146 81 143Q79 140 76 137Q74 134 71 131Q69 129 66 126Q64 123 61 120Q58 118 56 115Q53 112 50 110Q47 107 45 104Q44 100 47 97Q50 94 54 95Q58 96 61 99Q64 101 66 104Q69 107 72 109Q75 112 77 114Q80 116 83 118Q86 121 88 123Q91 126 93 129Q96 132 98 135Q101 137 103 140Q106 142 108 145Q111 147 114 150Q116 152 119 155Q122 157 124 159Q126 161 127 158Q129 156 132 153Q135 150 138 147Q142 144 145 141Q148 138 151 135Q154 132 156 129Q159 127 161 123Q163 120 165 117Q167 114 170 111Q172 108 174 105Q176 102 179 100Q181 97 184 94Q186 91 189 88Q192 85 195 84Q199 83 203 86Q206 89 205 93Z"></svg></div>
       </div>
       <div class="exp-company-row">
         <span class="exp-company">El Corte Inglés</span>
@@ -269,16 +212,16 @@
       </div></div>
     </div>
 
-    <div class="exp-row reveal" onclick="toggleExp(this)">
+    <div class="exp-row" onclick="toggleExp(this)">
       <div class="exp-top">
         <div class="exp-badges">
-          <span class="badge badge-blue" data-key="badge_intern3">Prácticas</span>
-          <span class="badge badge-gray" data-key="badge_ft2">Jornada Completa</span>
+          <span class="chip ver-s" data-key="badge_intern3">Prácticas</span>
+          <span class="chip" data-key="badge_ft2">Jornada Completa</span>
         </div>
-        <div class="exp-date-wrap"><span class="exp-date" data-key="exp4_date">Jun — Jul 2025</span><svg class="exp-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 7.5l5 5 5-5"/></svg></div>
+        <div class="exp-date-wrap"><span class="exp-date" data-key="exp4_date">Jun — Jul 2025</span><svg class="ic exp-chevron" viewBox="0 0 256 256" aria-hidden="true"><path d="M205 93Q204 97 201 100Q198 103 195 106Q193 110 191 113Q189 117 188 120Q186 123 184 126Q183 129 181 132Q178 135 176 138Q173 141 171 144Q168 147 165 150Q162 152 159 155Q156 158 153 161Q150 164 148 167Q146 170 143 174Q141 177 138 180Q136 183 132 184Q128 185 124 184Q121 182 118 180Q115 177 112 175Q110 173 107 170Q105 168 102 165Q99 163 97 160Q94 157 92 154Q89 152 87 149Q84 146 81 143Q79 140 76 137Q74 134 71 131Q69 129 66 126Q64 123 61 120Q58 118 56 115Q53 112 50 110Q47 107 45 104Q44 100 47 97Q50 94 54 95Q58 96 61 99Q64 101 66 104Q69 107 72 109Q75 112 77 114Q80 116 83 118Q86 121 88 123Q91 126 93 129Q96 132 98 135Q101 137 103 140Q106 142 108 145Q111 147 114 150Q116 152 119 155Q122 157 124 159Q126 161 127 158Q129 156 132 153Q135 150 138 147Q142 144 145 141Q148 138 151 135Q154 132 156 129Q159 127 161 123Q163 120 165 117Q167 114 170 111Q172 108 174 105Q176 102 179 100Q181 97 184 94Q186 91 189 88Q192 85 195 84Q199 83 203 86Q206 89 205 93Z"></svg></div>
       </div>
       <div class="exp-company-row">
-        <span class="exp-company">Pepe Vieira</span><span class="exp-company-michelin" data-key="exp4_michelin">★★ Michelin</span>
+        <span class="exp-company">Pepe Vieira</span><span class="chip lila-s exp-company-michelin" data-key="exp4_michelin">★★ Michelin</span>
       </div>
       <p class="exp-location">Poio, Pontevedra</p>
       <p class="exp-role" data-key="exp4_role">Auxiliar Administrativa</p>
@@ -290,16 +233,16 @@
       </div></div>
     </div>
 
-    <div class="exp-row reveal" onclick="toggleExp(this)">
+    <div class="exp-row" onclick="toggleExp(this)">
       <div class="exp-top">
         <div class="exp-badges">
-          <span class="badge badge-blue" data-key="badge_intern4">Prácticas</span>
-          <span class="badge badge-gray" data-key="badge_ft3">Jornada Completa</span>
+          <span class="chip ver-s" data-key="badge_intern4">Prácticas</span>
+          <span class="chip" data-key="badge_ft3">Jornada Completa</span>
         </div>
-        <div class="exp-date-wrap"><span class="exp-date" data-key="exp5_date">Jul — Ago 2024</span><svg class="exp-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 7.5l5 5 5-5"/></svg></div>
+        <div class="exp-date-wrap"><span class="exp-date" data-key="exp5_date">Jul — Ago 2024</span><svg class="ic exp-chevron" viewBox="0 0 256 256" aria-hidden="true"><path d="M205 93Q204 97 201 100Q198 103 195 106Q193 110 191 113Q189 117 188 120Q186 123 184 126Q183 129 181 132Q178 135 176 138Q173 141 171 144Q168 147 165 150Q162 152 159 155Q156 158 153 161Q150 164 148 167Q146 170 143 174Q141 177 138 180Q136 183 132 184Q128 185 124 184Q121 182 118 180Q115 177 112 175Q110 173 107 170Q105 168 102 165Q99 163 97 160Q94 157 92 154Q89 152 87 149Q84 146 81 143Q79 140 76 137Q74 134 71 131Q69 129 66 126Q64 123 61 120Q58 118 56 115Q53 112 50 110Q47 107 45 104Q44 100 47 97Q50 94 54 95Q58 96 61 99Q64 101 66 104Q69 107 72 109Q75 112 77 114Q80 116 83 118Q86 121 88 123Q91 126 93 129Q96 132 98 135Q101 137 103 140Q106 142 108 145Q111 147 114 150Q116 152 119 155Q122 157 124 159Q126 161 127 158Q129 156 132 153Q135 150 138 147Q142 144 145 141Q148 138 151 135Q154 132 156 129Q159 127 161 123Q163 120 165 117Q167 114 170 111Q172 108 174 105Q176 102 179 100Q181 97 184 94Q186 91 189 88Q192 85 195 84Q199 83 203 86Q206 89 205 93Z"></svg></div>
       </div>
       <div class="exp-company-row">
-        <span class="exp-company">Maruja Limón</span><span class="exp-company-michelin" data-key="exp5_michelin">★ Michelin</span>
+        <span class="exp-company">Maruja Limón</span><span class="chip lila-s exp-company-michelin" data-key="exp5_michelin">★ Michelin</span>
       </div>
       <p class="exp-location">Vigo, Pontevedra</p>
       <p class="exp-role" data-key="exp5_role">Ayudante de Cocina</p>
@@ -312,135 +255,119 @@
     </div>
 
   </div>
-  <p class="exp-hint reveal" data-key="exp_hint">Toca cualquier experiencia para ver los detalles ↑</p>
+  <p class="exp-hint t-dato" data-key="exp_hint">Toca cualquier experiencia para ver los detalles ↑</p>
 </section>
-</div>
 
 <!-- FORMACIÓN -->
-<div class="wrap-papel">
 <section id="formacion" class="section">
-  <div class="reveal">
-    <span class="section-label etiqueta" data-key="sec_edu">03 — Formación</span>
+  <h2 class="sec-titulo" data-key="sec_edu">Formación</h2>
+  <div class="mosaico">
+    <div class="pieza c8 edu">
+      <span class="t-etiqueta suave">Madrid Culinary Campus · Universidad Pontificia Comillas</span>
+      <h3 class="t-sub" data-key="edu_degree">Grado en Gastronomía e Innovación Culinaria</h3>
+      <p class="t-sm suave" data-key="edu_desc1">Formación interdisciplinaria que integra la gestión y dirección de empresas del sector gastronómico y de la hostelería, combinando conocimientos teóricos con la práctica directa en cocina, la innovación y la sostenibilidad, con especialidad en análisis de datos.</p>
+    </div>
+    <div class="pieza lila c4 edu-year">
+      <span class="t-etiqueta" data-key="edu_years">Años</span>
+      <span class="t-cifra">2023–2027</span>
+    </div>
   </div>
-  <div class="edu-grid reveal">
-    <div>
-      <div class="edu-year-big">2023—2027</div>
-      <p class="edu-school etiqueta">Madrid Culinary Campus · Universidad Pontificia Comillas</p>
-      <h3 class="edu-degree" data-key="edu_degree">Grado en Gastronomía e Innovación Culinaria</h3>
-      <p class="edu-desc" data-key="edu_desc1">Formación interdisciplinaria que integra la gestión y dirección de empresas del sector gastronómico y de la hostelería, combinando conocimientos teóricos con la práctica directa en cocina, la innovación y la sostenibilidad, con especialidad en análisis de datos.</p>
-    </div>
-    <div>
-      <span class="certs-label etiqueta" data-key="sec_certs">Cursos y Certificaciones</span>
-      <div class="certs-grid">
-        <a href="https://moocs.comillas.edu/certificates/c6cdf74350864d7d93140281cf395970" target="_blank" rel="noopener" class="cert-card">
-          <div>
-            <div class="cert-name" data-key="cert1_t">Business Analytics</div>
-            <div class="cert-org">Univ. Pontificia Comillas</div>
-            <div class="cert-date" data-key="cert1_date">Mar 2026</div>
-          </div>
-          <span class="cert-link" data-key="btn_cert">Ver →</span>
-        </a>
-        <a href="https://www.udemy.com/certificate/UC-c610dfac-7a0f-48b3-b60c-9b3d9fe32afe/" target="_blank" rel="noopener" class="cert-card">
-          <div>
-            <div class="cert-name" data-key="cert2_t">n8n + Agentes IA</div>
-            <div class="cert-org">Udemy</div>
-            <div class="cert-date" data-key="cert2_date">Feb 2026</div>
-          </div>
-          <span class="cert-link" data-key="btn_cert2">Ver →</span>
-        </a>
-        <a href="https://www.udemy.com/certificate/UC-ab7d152e-166a-4748-83c0-9468c911617d/" target="_blank" rel="noopener" class="cert-card">
-          <div>
-            <div class="cert-name" data-key="cert3_t">MySQL a Supabase</div>
-            <div class="cert-org">Udemy</div>
-            <div class="cert-date" data-key="cert3_date">Ene 2026</div>
-          </div>
-          <span class="cert-link" data-key="btn_cert3">Ver →</span>
-        </a>
-        <a href="https://www.coursera.org/account/accomplishments/verify/RVHJKPA22W47" target="_blank" rel="noopener" class="cert-card">
-          <div>
-            <div class="cert-name" data-key="cert4_t">F&amp;B Management</div>
-            <div class="cert-org">Coursera</div>
-            <div class="cert-date" data-key="cert4_date">Oct 2025</div>
-          </div>
-          <span class="cert-link" data-key="btn_cert4">Ver →</span>
-        </a>
-      </div>
-    </div>
+  <h3 class="sub-titulo t-etiqueta suave" data-key="sec_certs">Cursos y Certificaciones</h3>
+  <div class="mosaico">
+      <a class="pieza c3 cert" href="https://moocs.comillas.edu/certificates/c6cdf74350864d7d93140281cf395970" target="_blank" rel="noopener">
+        <span class="t-dato suave" data-key="cert1_date">Mar 2026</span>
+        <h3 class="t-sub-sm" data-key="cert1_t">Business Analytics</h3>
+        <span class="t-sm suave">Univ. Pontificia Comillas</span>
+        <svg class="ico" viewBox="0 0 256 256" aria-hidden="true"><path d="M194 60Q195 63 195 67Q196 71 196 75Q196 79 197 83Q197 87 198 91Q198 94 199 98Q200 102 201 106Q201 109 202 113Q203 117 203 121Q203 125 203 128Q203 131 203 135Q203 138 203 142Q203 145 203 149Q203 153 203 157Q203 161 201 165Q199 170 193 170Q188 170 185 166Q182 162 182 158Q182 154 182 151Q181 147 181 144Q181 141 181 138Q180 135 180 131Q180 128 180 124Q179 121 179 117Q179 113 178 110Q178 106 178 102Q178 99 178 95Q178 91 179 87Q179 84 177 87Q175 91 172 94Q170 98 167 101Q165 104 162 107Q160 110 157 114Q154 117 151 119Q148 122 145 125Q142 128 139 131Q136 134 134 137Q131 140 129 143Q126 146 124 150Q121 153 119 156Q116 159 114 162Q112 164 109 167Q106 170 103 172Q100 175 98 177Q95 179 92 181Q90 183 87 185Q85 188 82 191Q80 194 77 197Q74 200 69 201Q64 202 60 199Q56 195 57 191Q58 186 61 184Q64 182 67 180Q70 178 73 175Q76 173 79 170Q82 167 84 165Q87 162 90 159Q92 157 95 154Q98 151 100 148Q103 145 106 143Q108 140 111 138Q114 135 117 133Q120 130 122 127Q125 124 127 120Q129 117 131 114Q134 110 136 107Q138 103 141 100Q143 96 146 93Q148 89 151 86Q153 83 156 81Q159 78 162 76Q165 73 162 74Q158 75 154 75Q151 75 147 76Q144 77 140 77Q137 78 133 78Q130 79 126 79Q123 78 119 78Q116 78 113 79Q109 79 106 79Q103 80 100 80Q96 80 92 80Q89 81 84 78Q80 76 80 71Q79 65 83 63Q87 61 91 62Q95 62 98 62Q102 62 105 61Q109 61 112 60Q116 60 120 59Q123 59 127 59Q131 58 134 58Q138 57 142 57Q145 57 149 57Q153 57 157 57Q161 57 165 56Q169 56 173 55Q177 55 181 54Q185 54 189 55Q192 57 194 60Z"></svg>
+      </a>
+      <a class="pieza c3 cert" href="https://www.udemy.com/certificate/UC-c610dfac-7a0f-48b3-b60c-9b3d9fe32afe/" target="_blank" rel="noopener">
+        <span class="t-dato suave" data-key="cert2_date">Feb 2026</span>
+        <h3 class="t-sub-sm" data-key="cert2_t">n8n + Agentes IA</h3>
+        <span class="t-sm suave">Udemy</span>
+        <svg class="ico" viewBox="0 0 256 256" aria-hidden="true"><path d="M194 60Q195 63 195 67Q196 71 196 75Q196 79 197 83Q197 87 198 91Q198 94 199 98Q200 102 201 106Q201 109 202 113Q203 117 203 121Q203 125 203 128Q203 131 203 135Q203 138 203 142Q203 145 203 149Q203 153 203 157Q203 161 201 165Q199 170 193 170Q188 170 185 166Q182 162 182 158Q182 154 182 151Q181 147 181 144Q181 141 181 138Q180 135 180 131Q180 128 180 124Q179 121 179 117Q179 113 178 110Q178 106 178 102Q178 99 178 95Q178 91 179 87Q179 84 177 87Q175 91 172 94Q170 98 167 101Q165 104 162 107Q160 110 157 114Q154 117 151 119Q148 122 145 125Q142 128 139 131Q136 134 134 137Q131 140 129 143Q126 146 124 150Q121 153 119 156Q116 159 114 162Q112 164 109 167Q106 170 103 172Q100 175 98 177Q95 179 92 181Q90 183 87 185Q85 188 82 191Q80 194 77 197Q74 200 69 201Q64 202 60 199Q56 195 57 191Q58 186 61 184Q64 182 67 180Q70 178 73 175Q76 173 79 170Q82 167 84 165Q87 162 90 159Q92 157 95 154Q98 151 100 148Q103 145 106 143Q108 140 111 138Q114 135 117 133Q120 130 122 127Q125 124 127 120Q129 117 131 114Q134 110 136 107Q138 103 141 100Q143 96 146 93Q148 89 151 86Q153 83 156 81Q159 78 162 76Q165 73 162 74Q158 75 154 75Q151 75 147 76Q144 77 140 77Q137 78 133 78Q130 79 126 79Q123 78 119 78Q116 78 113 79Q109 79 106 79Q103 80 100 80Q96 80 92 80Q89 81 84 78Q80 76 80 71Q79 65 83 63Q87 61 91 62Q95 62 98 62Q102 62 105 61Q109 61 112 60Q116 60 120 59Q123 59 127 59Q131 58 134 58Q138 57 142 57Q145 57 149 57Q153 57 157 57Q161 57 165 56Q169 56 173 55Q177 55 181 54Q185 54 189 55Q192 57 194 60Z"></svg>
+      </a>
+      <a class="pieza c3 cert" href="https://www.udemy.com/certificate/UC-ab7d152e-166a-4748-83c0-9468c911617d/" target="_blank" rel="noopener">
+        <span class="t-dato suave" data-key="cert3_date">Ene 2026</span>
+        <h3 class="t-sub-sm" data-key="cert3_t">MySQL a Supabase</h3>
+        <span class="t-sm suave">Udemy</span>
+        <svg class="ico" viewBox="0 0 256 256" aria-hidden="true"><path d="M194 60Q195 63 195 67Q196 71 196 75Q196 79 197 83Q197 87 198 91Q198 94 199 98Q200 102 201 106Q201 109 202 113Q203 117 203 121Q203 125 203 128Q203 131 203 135Q203 138 203 142Q203 145 203 149Q203 153 203 157Q203 161 201 165Q199 170 193 170Q188 170 185 166Q182 162 182 158Q182 154 182 151Q181 147 181 144Q181 141 181 138Q180 135 180 131Q180 128 180 124Q179 121 179 117Q179 113 178 110Q178 106 178 102Q178 99 178 95Q178 91 179 87Q179 84 177 87Q175 91 172 94Q170 98 167 101Q165 104 162 107Q160 110 157 114Q154 117 151 119Q148 122 145 125Q142 128 139 131Q136 134 134 137Q131 140 129 143Q126 146 124 150Q121 153 119 156Q116 159 114 162Q112 164 109 167Q106 170 103 172Q100 175 98 177Q95 179 92 181Q90 183 87 185Q85 188 82 191Q80 194 77 197Q74 200 69 201Q64 202 60 199Q56 195 57 191Q58 186 61 184Q64 182 67 180Q70 178 73 175Q76 173 79 170Q82 167 84 165Q87 162 90 159Q92 157 95 154Q98 151 100 148Q103 145 106 143Q108 140 111 138Q114 135 117 133Q120 130 122 127Q125 124 127 120Q129 117 131 114Q134 110 136 107Q138 103 141 100Q143 96 146 93Q148 89 151 86Q153 83 156 81Q159 78 162 76Q165 73 162 74Q158 75 154 75Q151 75 147 76Q144 77 140 77Q137 78 133 78Q130 79 126 79Q123 78 119 78Q116 78 113 79Q109 79 106 79Q103 80 100 80Q96 80 92 80Q89 81 84 78Q80 76 80 71Q79 65 83 63Q87 61 91 62Q95 62 98 62Q102 62 105 61Q109 61 112 60Q116 60 120 59Q123 59 127 59Q131 58 134 58Q138 57 142 57Q145 57 149 57Q153 57 157 57Q161 57 165 56Q169 56 173 55Q177 55 181 54Q185 54 189 55Q192 57 194 60Z"></svg>
+      </a>
+      <a class="pieza c3 cert" href="https://www.coursera.org/account/accomplishments/verify/RVHJKPA22W47" target="_blank" rel="noopener">
+        <span class="t-dato suave" data-key="cert4_date">Oct 2025</span>
+        <h3 class="t-sub-sm" data-key="cert4_t">F&amp;B Management</h3>
+        <span class="t-sm suave">Coursera</span>
+        <svg class="ico" viewBox="0 0 256 256" aria-hidden="true"><path d="M194 60Q195 63 195 67Q196 71 196 75Q196 79 197 83Q197 87 198 91Q198 94 199 98Q200 102 201 106Q201 109 202 113Q203 117 203 121Q203 125 203 128Q203 131 203 135Q203 138 203 142Q203 145 203 149Q203 153 203 157Q203 161 201 165Q199 170 193 170Q188 170 185 166Q182 162 182 158Q182 154 182 151Q181 147 181 144Q181 141 181 138Q180 135 180 131Q180 128 180 124Q179 121 179 117Q179 113 178 110Q178 106 178 102Q178 99 178 95Q178 91 179 87Q179 84 177 87Q175 91 172 94Q170 98 167 101Q165 104 162 107Q160 110 157 114Q154 117 151 119Q148 122 145 125Q142 128 139 131Q136 134 134 137Q131 140 129 143Q126 146 124 150Q121 153 119 156Q116 159 114 162Q112 164 109 167Q106 170 103 172Q100 175 98 177Q95 179 92 181Q90 183 87 185Q85 188 82 191Q80 194 77 197Q74 200 69 201Q64 202 60 199Q56 195 57 191Q58 186 61 184Q64 182 67 180Q70 178 73 175Q76 173 79 170Q82 167 84 165Q87 162 90 159Q92 157 95 154Q98 151 100 148Q103 145 106 143Q108 140 111 138Q114 135 117 133Q120 130 122 127Q125 124 127 120Q129 117 131 114Q134 110 136 107Q138 103 141 100Q143 96 146 93Q148 89 151 86Q153 83 156 81Q159 78 162 76Q165 73 162 74Q158 75 154 75Q151 75 147 76Q144 77 140 77Q137 78 133 78Q130 79 126 79Q123 78 119 78Q116 78 113 79Q109 79 106 79Q103 80 100 80Q96 80 92 80Q89 81 84 78Q80 76 80 71Q79 65 83 63Q87 61 91 62Q95 62 98 62Q102 62 105 61Q109 61 112 60Q116 60 120 59Q123 59 127 59Q131 58 134 58Q138 57 142 57Q145 57 149 57Q153 57 157 57Q161 57 165 56Q169 56 173 55Q177 55 181 54Q185 54 189 55Q192 57 194 60Z"></svg>
+      </a>
   </div>
 </section>
-</div>
 
 <!-- HABILIDADES -->
-<div class="wrap-superficie">
 <section id="habilidades" class="section">
-  <div class="reveal">
-    <span class="section-label etiqueta pink" data-key="sec_skills">04 — Habilidades</span>
-  </div>
-  <div class="skills-grid">
-    <div class="reveal">
-      <span class="skill-cat-label" data-key="sk_cat1">Automatización & Datos</span>
+  <h2 class="sec-titulo" data-key="sec_skills">Habilidades</h2>
+  <div class="mosaico">
+    <div class="pieza c8">
+      <span class="t-etiqueta" data-key="sk_cat1">Automatización & Datos</span>
       <div class="skill-tags">
-        <span class="skill-tag">n8n</span>
-        <span class="skill-tag" data-key="sk_auto_2">IA generativa</span>
-        <span class="skill-tag">Data Studio</span>
-        <span class="skill-tag">SQL</span>
-        <span class="skill-tag">Supabase</span>
-        <span class="skill-tag">Metabase</span>
-        <span class="skill-tag">Looker</span>
-        <span class="skill-tag">Graphext</span>
-        <span class="skill-tag" data-key="sk_excel">Excel y Google Sheets</span>
+        <span class="chip">n8n</span>
+        <span class="chip" data-key="sk_auto_2">IA generativa</span>
+        <span class="chip">Data Studio</span>
+        <span class="chip">SQL</span>
+        <span class="chip">Supabase</span>
+        <span class="chip">Metabase</span>
+        <span class="chip">Looker</span>
+        <span class="chip">Graphext</span>
+        <span class="chip" data-key="sk_excel">Excel y Google Sheets</span>
       </div>
     </div>
-    <div class="reveal" style="transition-delay:0.07s">
-      <span class="skill-cat-label" data-key="sk_cat2">Gestión de Restaurantes</span>
+    <div class="pieza c4">
+      <span class="t-etiqueta" data-key="sk_cat2">Gestión de Restaurantes</span>
       <div class="skill-tags">
-        <span class="skill-tag" data-key="sk_fb">Alimentación y bebidas</span>
-        <span class="skill-tag" data-key="sk_inv">Gestión de inventarios</span>
-        <span class="skill-tag" data-key="sk_ops">Gestión operativa</span>
-        <span class="skill-tag" data-key="sk_cost">Control de costes</span>
+        <span class="chip" data-key="sk_fb">Alimentación y bebidas</span>
+        <span class="chip" data-key="sk_inv">Gestión de inventarios</span>
+        <span class="chip" data-key="sk_ops">Gestión operativa</span>
+        <span class="chip" data-key="sk_cost">Control de costes</span>
       </div>
     </div>
-    <div class="reveal" style="transition-delay:0.13s">
-      <span class="skill-cat-label" data-key="sk_cat3">Softwares de Gestión</span>
+    <div class="pieza c6">
+      <span class="t-etiqueta" data-key="sk_cat3">Softwares de Gestión</span>
       <div class="skill-tags">
-        <span class="skill-tag">Gstock</span>
-        <span class="skill-tag" data-key="sk_agora">Ágora</span>
-        <span class="skill-tag">Odoo</span>
+        <span class="chip">Gstock</span>
+        <span class="chip" data-key="sk_agora">Ágora</span>
+        <span class="chip">Odoo</span>
       </div>
     </div>
-    <div class="reveal" style="transition-delay:0.19s">
-      <span class="skill-cat-label" data-key="sk_cat4">Idiomas</span>
+    <div class="pieza c6">
+      <span class="t-etiqueta" data-key="sk_cat4">Idiomas</span>
       <div class="skill-tags">
-        <span class="skill-tag" data-key="lang1">Español (Nativo)</span>
-        <span class="skill-tag" data-key="lang2">Inglés (B2 · First Certificate)</span>
+        <span class="chip" data-key="lang1">Español (Nativo)</span>
+        <span class="chip" data-key="lang2">Inglés (B2 · First Certificate)</span>
       </div>
     </div>
   </div>
 </section>
-</div>
+</main>
 
 <!-- FOOTER -->
-<footer id="contacto">
-  <div class="footer-inner">
-    <span class="footer-contact-label etiqueta" data-key="footer_label">Contacto</span>
-    <div class="footer-row">
-      <a href="mailto:rociogarciadmgz@gmail.com" class="footer-email" id="footer-email" onclick="copyEmail(event)">rociogarciadmgz@gmail.com</a>
-      <div class="footer-right">
-        <a href="https://linkedin.com/in/rocio-garcia-dominguez" target="_blank" rel="noopener" class="social-btn" aria-label="LinkedIn">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-        </a>
-        <a href="https://github.com/rociogarciadmgz" target="_blank" rel="noopener" class="social-btn" aria-label="GitHub">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 00-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 016 0C17.3 4.6 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0012 .3"/></svg>
-        </a>
-        <span class="footer-copy"><span class="r">R</span>G. © 2026</span>
-      </div>
+<footer id="contacto" class="section">
+  <div class="mosaico">
+    <div class="pieza verde c8 contacto">
+      <span class="t-etiqueta" data-key="footer_label">Contacto</span>
+      <a href="mailto:rociogarciadmgz@gmail.com" class="t-titulo footer-email" id="footer-email" onclick="copyEmail(event)">rociogarciadmgz@gmail.com</a>
+      <span class="t-sm" data-key="footer_hint">Pulsa para copiar el email.</span>
+    </div>
+    <div class="pieza c4">
+      <ul class="lista">
+        <li><a class="item" href="https://linkedin.com/in/rocio-garcia-dominguez" target="_blank" rel="noopener"><span class="cua"><svg class="ic" viewBox="0 0 256 256" aria-hidden="true"><path d="M206 60Q202 60 199 61Q195 62 192 62Q189 63 187 63Q184 63 181 64Q178 64 175 65Q172 65 173 62Q173 58 172 53Q172 49 170 45Q169 41 166 38Q164 34 160 33Q156 31 152 30Q148 30 144 30Q141 30 137 30Q134 30 130 29Q126 29 123 28Q120 27 117 26Q114 25 110 24Q107 23 104 23Q100 23 96 25Q93 27 89 30Q86 33 84 38Q82 42 81 47Q81 51 82 55Q82 59 79 59Q76 59 72 60Q68 60 63 60Q59 60 55 60Q51 59 47 59Q43 59 40 60Q36 61 32 64Q29 68 28 72Q27 77 27 81Q27 85 27 90Q27 94 27 98Q27 103 27 107Q27 111 27 115Q27 120 26 123Q26 127 26 131Q26 134 26 138Q26 142 26 145Q26 148 26 151Q26 154 26 157Q27 160 27 164Q27 167 28 171Q28 174 29 178Q30 181 31 185Q32 189 32 193Q33 197 34 201Q35 205 38 208Q41 211 45 212Q49 213 52 214Q55 214 59 214Q62 214 66 214Q70 214 74 213Q78 212 82 211Q86 210 91 209Q95 208 99 207Q103 206 108 206Q112 205 116 205Q120 205 123 205Q126 205 130 205Q133 206 136 206Q139 207 143 207Q147 207 151 208Q155 208 158 208Q162 209 166 209Q170 209 174 210Q178 210 182 211Q186 211 191 211Q195 212 199 212Q202 212 206 212Q209 213 212 213Q216 213 219 211Q223 210 225 206Q228 203 230 198Q231 193 232 189Q232 184 232 180Q232 175 232 171Q232 168 233 164Q233 160 233 157Q234 153 234 150Q234 147 233 144Q233 141 233 138Q232 135 232 132Q232 129 231 125Q231 122 231 118Q230 115 229 111Q229 107 228 103Q227 99 226 95Q225 91 224 87Q223 82 222 78Q221 74 219 70Q217 66 214 63Q210 61 206 60ZM102 56Q103 53 104 51Q105 49 107 49Q108 48 111 49Q114 49 117 50Q119 50 122 51Q125 52 129 52Q132 52 136 52Q140 53 144 53Q147 53 150 54Q152 55 153 57Q154 60 154 64Q154 67 150 67Q147 67 143 67Q139 67 136 67Q132 67 128 66Q125 65 122 64Q118 63 115 61Q112 60 108 60Q105 59 103 59Q100 59 102 56ZM199 80Q202 79 202 82Q202 85 203 90Q204 94 204 98Q205 102 205 106Q206 110 207 113Q208 116 205 117Q202 118 199 120Q195 121 192 122Q188 123 184 124Q181 125 177 126Q173 128 169 129Q165 131 162 132Q158 133 154 134Q150 135 146 136Q141 137 137 137Q133 137 129 136Q126 135 122 134Q119 133 115 132Q111 131 107 130Q103 129 99 128Q95 127 91 127Q87 126 83 125Q79 125 75 125Q72 124 68 124Q64 123 61 122Q57 121 54 120Q50 119 48 119Q45 118 46 115Q46 112 46 108Q46 104 46 99Q46 95 46 91Q46 86 46 83Q46 79 49 80Q52 80 55 81Q59 81 63 81Q66 81 71 81Q75 81 79 81Q83 81 87 81Q91 82 94 83Q98 83 101 83Q104 84 108 84Q111 84 114 85Q117 85 121 86Q124 86 128 87Q131 87 135 86Q139 86 143 86Q147 86 151 86Q155 86 158 86Q162 86 166 85Q170 85 173 84Q177 84 181 83Q184 83 187 82Q191 82 193 81Q196 81 199 80ZM216 187Q215 191 212 191Q209 190 205 190Q202 190 198 190Q194 190 191 190Q187 190 182 190Q178 190 174 190Q169 190 165 190Q161 190 158 189Q154 188 150 187Q147 186 143 185Q140 184 136 183Q132 183 128 182Q125 182 121 181Q117 181 113 182Q110 182 105 183Q101 184 97 185Q93 186 89 187Q85 188 81 190Q77 191 73 192Q69 193 65 194Q61 194 57 195Q54 195 51 196Q48 197 47 193Q47 190 46 186Q46 182 46 179Q45 175 45 171Q45 168 45 164Q45 161 45 157Q45 154 44 151Q44 148 44 145Q44 142 44 140Q43 137 46 138Q48 139 52 140Q55 140 59 140Q63 141 67 140Q71 140 76 140Q80 140 84 140Q88 141 92 142Q96 142 100 143Q104 144 108 145Q112 146 116 148Q120 149 124 150Q128 151 132 152Q135 152 139 152Q143 152 147 152Q151 151 155 151Q159 150 163 149Q168 148 172 147Q176 146 181 145Q185 143 189 142Q192 141 196 140Q200 139 203 138Q207 137 209 136Q212 134 212 136Q212 138 212 141Q212 143 213 146Q213 148 213 151Q213 154 214 158Q214 161 215 164Q215 167 215 171Q216 175 216 179Q216 183 216 187ZM102 119Q101 116 102 113Q103 110 106 109Q109 109 113 109Q117 110 121 111Q124 111 128 112Q132 112 135 112Q139 112 142 113Q145 115 145 117Q146 120 143 122Q140 124 136 125Q133 125 129 125Q125 125 121 125Q118 125 114 125Q110 124 107 123Q104 122 102 119Z"></svg></span><span><b>LinkedIn</b><small>rocio-garcia-dominguez</small></span><span class="fin"><svg class="ic s" viewBox="0 0 256 256" aria-hidden="true"><path d="M194 60Q195 63 195 67Q196 71 196 75Q196 79 197 83Q197 87 198 91Q198 94 199 98Q200 102 201 106Q201 109 202 113Q203 117 203 121Q203 125 203 128Q203 131 203 135Q203 138 203 142Q203 145 203 149Q203 153 203 157Q203 161 201 165Q199 170 193 170Q188 170 185 166Q182 162 182 158Q182 154 182 151Q181 147 181 144Q181 141 181 138Q180 135 180 131Q180 128 180 124Q179 121 179 117Q179 113 178 110Q178 106 178 102Q178 99 178 95Q178 91 179 87Q179 84 177 87Q175 91 172 94Q170 98 167 101Q165 104 162 107Q160 110 157 114Q154 117 151 119Q148 122 145 125Q142 128 139 131Q136 134 134 137Q131 140 129 143Q126 146 124 150Q121 153 119 156Q116 159 114 162Q112 164 109 167Q106 170 103 172Q100 175 98 177Q95 179 92 181Q90 183 87 185Q85 188 82 191Q80 194 77 197Q74 200 69 201Q64 202 60 199Q56 195 57 191Q58 186 61 184Q64 182 67 180Q70 178 73 175Q76 173 79 170Q82 167 84 165Q87 162 90 159Q92 157 95 154Q98 151 100 148Q103 145 106 143Q108 140 111 138Q114 135 117 133Q120 130 122 127Q125 124 127 120Q129 117 131 114Q134 110 136 107Q138 103 141 100Q143 96 146 93Q148 89 151 86Q153 83 156 81Q159 78 162 76Q165 73 162 74Q158 75 154 75Q151 75 147 76Q144 77 140 77Q137 78 133 78Q130 79 126 79Q123 78 119 78Q116 78 113 79Q109 79 106 79Q103 80 100 80Q96 80 92 80Q89 81 84 78Q80 76 80 71Q79 65 83 63Q87 61 91 62Q95 62 98 62Q102 62 105 61Q109 61 112 60Q116 60 120 59Q123 59 127 59Q131 58 134 58Q138 57 142 57Q145 57 149 57Q153 57 157 57Q161 57 165 56Q169 56 173 55Q177 55 181 54Q185 54 189 55Q192 57 194 60Z"></svg></span></a></li>
+        <li><a class="item" href="https://github.com/rociogarciadmgz" target="_blank" rel="noopener"><span class="cua"><svg class="ic" viewBox="0 0 256 256" aria-hidden="true"><path d="M176 162Q173 162 170 163Q167 163 164 164Q161 164 158 166Q155 167 153 169Q151 170 150 168Q148 165 145 163Q142 160 140 158Q137 156 134 153Q131 151 127 149Q124 147 121 145Q117 144 114 143Q110 142 111 139Q111 136 112 133Q112 130 111 126Q111 122 110 119Q108 116 112 115Q115 114 118 113Q121 111 124 109Q128 107 131 105Q134 104 137 102Q140 100 143 98Q146 96 148 94Q149 92 151 94Q153 95 156 97Q159 98 162 99Q165 100 169 101Q172 101 176 101Q180 101 184 99Q187 98 191 96Q194 94 197 91Q200 88 203 84Q205 81 207 77Q209 73 210 68Q211 64 211 60Q211 56 210 52Q210 48 208 44Q207 41 205 38Q203 34 201 32Q199 29 197 27Q195 26 193 24Q191 23 188 22Q185 21 182 21Q178 20 174 21Q171 21 166 23Q162 24 158 27Q155 29 152 32Q148 35 146 39Q144 43 142 47Q140 51 139 55Q139 60 139 64Q139 68 139 72Q140 75 138 76Q135 77 132 78Q129 80 125 82Q122 83 118 85Q115 87 111 88Q108 90 104 92Q101 94 98 96Q96 98 93 96Q90 94 85 92Q81 90 76 88Q72 87 67 88Q63 88 58 90Q54 91 50 94Q46 96 43 98Q39 100 37 103Q34 105 31 107Q29 110 28 112Q27 115 26 118Q25 121 25 124Q25 128 26 131Q26 134 27 137Q28 140 30 144Q31 147 34 150Q37 153 40 156Q43 158 47 160Q51 161 55 163Q59 164 64 164Q69 165 74 164Q79 164 83 162Q87 161 91 159Q95 157 98 155Q101 153 104 155Q108 157 111 159Q115 160 118 162Q121 164 124 166Q128 168 130 171Q133 173 136 176Q138 178 140 180Q142 183 141 185Q140 188 139 191Q139 195 139 198Q138 202 139 206Q139 209 141 213Q142 217 144 221Q147 225 150 227Q153 230 156 232Q159 234 162 234Q166 235 170 236Q173 236 177 236Q181 235 185 234Q189 233 192 231Q196 228 198 226Q201 223 203 220Q204 216 206 213Q207 209 207 205Q207 202 207 198Q206 194 205 190Q203 186 201 183Q199 180 197 177Q195 175 193 172Q190 170 188 168Q186 165 183 164Q180 163 176 162ZM177 36Q180 35 183 35Q186 35 188 37Q190 39 192 42Q193 45 194 49Q194 53 194 57Q193 61 192 65Q191 68 188 72Q186 75 183 77Q180 79 178 80Q175 81 172 80Q170 80 167 79Q165 77 163 75Q162 73 161 71Q160 68 160 65Q160 61 161 58Q162 54 163 51Q164 47 166 44Q169 41 171 39Q174 37 177 36ZM72 147Q68 147 64 146Q60 146 56 144Q53 142 50 140Q47 138 45 135Q43 132 43 129Q43 126 43 123Q44 120 46 117Q48 115 51 113Q54 111 58 109Q62 108 66 108Q70 108 74 110Q78 111 81 113Q85 115 88 118Q91 121 92 125Q93 128 93 131Q93 135 91 138Q89 141 86 143Q83 145 80 146Q76 147 72 147ZM174 215Q171 215 168 215Q166 215 163 214Q161 212 159 210Q157 207 156 204Q156 201 156 198Q156 195 157 193Q158 190 159 188Q161 186 164 184Q166 183 168 182Q171 181 174 181Q176 181 179 182Q181 183 183 185Q186 187 187 190Q189 193 190 196Q190 200 189 203Q189 206 187 208Q186 211 184 212Q181 214 179 214Q176 215 174 215Z"></svg></span><span><b>GitHub</b><small>rociogarciadmgz</small></span><span class="fin"><svg class="ic s" viewBox="0 0 256 256" aria-hidden="true"><path d="M194 60Q195 63 195 67Q196 71 196 75Q196 79 197 83Q197 87 198 91Q198 94 199 98Q200 102 201 106Q201 109 202 113Q203 117 203 121Q203 125 203 128Q203 131 203 135Q203 138 203 142Q203 145 203 149Q203 153 203 157Q203 161 201 165Q199 170 193 170Q188 170 185 166Q182 162 182 158Q182 154 182 151Q181 147 181 144Q181 141 181 138Q180 135 180 131Q180 128 180 124Q179 121 179 117Q179 113 178 110Q178 106 178 102Q178 99 178 95Q178 91 179 87Q179 84 177 87Q175 91 172 94Q170 98 167 101Q165 104 162 107Q160 110 157 114Q154 117 151 119Q148 122 145 125Q142 128 139 131Q136 134 134 137Q131 140 129 143Q126 146 124 150Q121 153 119 156Q116 159 114 162Q112 164 109 167Q106 170 103 172Q100 175 98 177Q95 179 92 181Q90 183 87 185Q85 188 82 191Q80 194 77 197Q74 200 69 201Q64 202 60 199Q56 195 57 191Q58 186 61 184Q64 182 67 180Q70 178 73 175Q76 173 79 170Q82 167 84 165Q87 162 90 159Q92 157 95 154Q98 151 100 148Q103 145 106 143Q108 140 111 138Q114 135 117 133Q120 130 122 127Q125 124 127 120Q129 117 131 114Q134 110 136 107Q138 103 141 100Q143 96 146 93Q148 89 151 86Q153 83 156 81Q159 78 162 76Q165 73 162 74Q158 75 154 75Q151 75 147 76Q144 77 140 77Q137 78 133 78Q130 79 126 79Q123 78 119 78Q116 78 113 79Q109 79 106 79Q103 80 100 80Q96 80 92 80Q89 81 84 78Q80 76 80 71Q79 65 83 63Q87 61 91 62Q95 62 98 62Q102 62 105 61Q109 61 112 60Q116 60 120 59Q123 59 127 59Q131 58 134 58Q138 57 142 57Q145 57 149 57Q153 57 157 57Q161 57 165 56Q169 56 173 55Q177 55 181 54Q185 54 189 55Q192 57 194 60Z"></svg></span></a></li>
+      </ul>
+      <span class="t-dato suave footer-copy">RG. © 2026</span>
     </div>
   </div>
 </footer>
 
 <!-- PALETA DE COMANDOS -->
 <div class="cmdk-overlay" id="cmdk" role="dialog" aria-label="Buscador">
-  <div class="cmdk">
+  <div class="cmdk dialogo">
     <input id="cmdkInput" type="text" autocomplete="off" data-key-placeholder="cmdk_ph" placeholder="Busca una sección, habilidad o acción…">
     <ul id="cmdkList" role="listbox"></ul>
   </div>
