@@ -144,9 +144,12 @@ a.pieza:hover .ico { transform: translate(4px, -4px); }
 nav { position: sticky; top: 0; z-index: 50; background: var(--fondo); border-bottom: 1px solid var(--linea); }
 .nav-inner { max-width: calc(1200px + 2 * var(--space-8)); margin: 0 auto; padding: var(--space-3) var(--space-8); display: flex; align-items: center; gap: var(--space-2); }
 .nav-inner .logo-r { margin-right: auto; }
-.logo-r { display: inline-grid; place-content: center; width: 44px; height: 44px; border-radius: 50%; background: var(--tinta); text-decoration: none; transition: background-color var(--dur-rapida); }
-.logo-r span { display: grid; place-content: center; width: 34px; height: 34px; border: 3px solid #fff; border-radius: 50%; color: #fff; font: 800 italic 21px/1 var(--font-texto); transform: skewX(-8deg); }
-.logo-r:hover { background: var(--verde); }
+.logo-r { position: relative; display: inline-grid; place-content: center; width: 44px; height: 44px; border-radius: 50%; background: var(--verde); text-decoration: none; transition: transform var(--dur-forma) var(--curva); }
+.logo-r span { display: grid; place-content: center; width: 34px; height: 34px; border: 2.5px solid #fff; border-radius: 50%; color: #fff; font: 800 italic 20px/1 var(--font-texto); }
+.logo-r span::first-letter { letter-spacing: 0; }
+.logo-r::after { content: ''; position: absolute; right: 1px; bottom: 3px; width: 13px; height: 13px; border-radius: 50%; background: var(--rosa); border: 2px solid var(--fondo); transition: transform var(--dur-forma) var(--curva); }
+.logo-r:hover { transform: rotate(-8deg); }
+.logo-r:hover::after { transform: scale(1.25); }
 .nav-links { display: flex; gap: var(--space-1); list-style: none; }
 .nav-item { display: block; padding: var(--space-3) var(--space-4); border-radius: var(--radius-md); font: 600 15px/20px var(--font-texto); text-decoration: none; transition: background-color var(--dur-rapida); }
 .nav-item:hover, .nav-item.active { background: var(--verde-suave); }
