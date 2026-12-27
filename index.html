@@ -46,6 +46,11 @@
 </head>
 <body>
 
+<div class="progress-bar" id="progressBar"></div>
+<div class="cursor-bubble" id="cursorBubble">
+  <svg viewBox="0 0 24 24" width="20" height="20"><path d="M4 2 L4 20 L9 15 L12 22 L15 21 L12 14 L18 14 Z" fill="currentColor"/></svg>
+</div>
+
 <!-- NAV -->
 <nav id="navbar">
   <div class="nav-inner">
@@ -75,7 +80,7 @@
       <h1 class="t-display firma">Rocío <span>García</span></h1>
       <p class="t-cuerpo hero-tagline" data-key="hero_tag">De la cocina a los datos: ayudo a los restaurantes a decidir mejor.</p>
       <div class="hero-pie">
-        <a class="btn btn-claro" id="cvDownload" href="assets/cv/CV_Rocio_Garcia_ES.pdf" download="CV_Rocio_Garcia_ES.pdf">
+        <a class="btn btn-claro magnetic" id="cvDownload" href="assets/cv/CV_Rocio_Garcia_ES.pdf" download="CV_Rocio_Garcia_ES.pdf">
           <svg class="ic s" viewBox="0 0 256 256" aria-hidden="true"><path d="M213 143Q216 147 216 151Q216 156 217 160Q217 164 217 168Q218 172 218 175Q218 179 217 183Q217 187 217 190Q218 194 218 197Q218 201 218 204Q219 208 217 212Q216 215 213 217Q211 219 208 220Q205 220 202 221Q199 221 196 222Q193 222 189 222Q186 222 182 222Q179 222 175 221Q172 221 168 220Q164 219 159 218Q155 217 151 217Q147 216 143 215Q139 214 135 214Q130 213 126 213Q122 212 117 212Q113 212 109 211Q105 211 101 211Q97 211 92 211Q88 211 83 211Q78 212 74 211Q69 211 65 211Q61 210 56 210Q52 210 47 210Q42 209 38 210Q34 210 31 208Q28 207 27 204Q26 201 26 196Q26 192 27 188Q27 183 28 179Q29 175 29 172Q30 168 31 164Q32 160 33 157Q34 153 35 149Q36 145 37 141Q37 137 40 134Q42 130 46 130Q50 129 53 132Q55 135 55 139Q55 143 54 147Q54 151 53 155Q52 159 51 163Q51 167 50 171Q49 175 48 179Q47 183 46 187Q45 190 49 190Q54 190 59 190Q64 190 68 190Q73 190 78 190Q83 190 87 190Q92 190 96 190Q101 190 104 190Q108 191 112 191Q116 191 120 191Q124 190 128 191Q132 191 136 192Q140 193 144 195Q147 196 152 197Q156 198 160 200Q164 201 168 202Q172 203 176 203Q179 204 183 204Q186 204 190 203Q193 203 196 203Q199 202 202 202Q204 201 203 198Q203 195 202 191Q202 187 202 183Q202 180 202 176Q201 172 201 168Q200 164 200 160Q199 156 199 152Q198 147 200 143Q202 139 207 139Q211 139 213 143ZM124 144Q127 148 130 150Q134 153 138 152Q142 151 145 149Q148 147 150 144Q153 142 155 139Q157 137 158 134Q160 131 162 129Q163 126 165 123Q166 121 167 117Q169 114 169 109Q169 105 167 101Q164 97 160 99Q157 100 155 103Q154 106 152 108Q151 110 150 112Q148 114 147 117Q145 119 145 121Q145 123 145 121Q146 118 145 115Q145 111 144 108Q143 104 142 101Q141 97 139 94Q138 90 137 87Q136 84 135 80Q134 77 133 73Q132 70 132 66Q131 62 131 59Q131 55 132 52Q132 48 132 44Q133 41 131 37Q130 33 126 33Q122 33 120 37Q117 40 117 44Q117 48 117 52Q118 56 118 59Q119 63 119 66Q120 70 121 73Q121 76 122 79Q123 82 123 86Q124 89 124 92Q124 96 124 99Q124 102 124 106Q124 109 124 112Q124 115 125 117Q126 118 125 116Q124 113 122 111Q119 108 116 105Q113 103 110 100Q107 98 104 95Q101 92 96 91Q91 89 87 93Q83 96 84 100Q85 104 88 107Q91 110 94 113Q97 116 100 119Q103 122 107 125Q110 128 113 131Q116 134 118 137Q121 140 124 144Z"></svg><span data-key="cta_pdf">Descargar CV (PDF)</span>
         </a>
         <svg class="ill" viewBox="64 64 592 352" aria-hidden="true"><path class="f i-m" d="M184 176V64a112 112 0 0 1 112 112z"></path><path class="f i-l" d="M424 64h56.0a56.0 56.0 0 0 1 56.0 56.0v56.0h-56.0a56.0 56.0 0 0 1 -56.0 -56.0z"></path><circle class="f d i-m" cx="600.0" cy="120.0" r="56.0"></circle><path class="f i-l" d="M176 296h-112a112 112 0 0 1 112 -112z"></path><rect class="f i-m" x="304" y="184" width="112" height="112" rx="22"></rect><path class="f i-m" d="M544 184h112a112 112 0 0 1 -112 112z"></path><circle class="f d i-m" cx="240.0" cy="360.0" r="56.0"></circle><path class="f i-l" d="M304 416V304a112 112 0 0 1 112 112z"></path><path class="f i-m" d="M536 304v112a112 112 0 0 1 -112 -112z"></path></svg>
@@ -90,11 +95,35 @@
   </div>
 </header>
 
+<!-- TICKER -->
+<div class="ticker-wrap">
+  <div class="ticker-track">
+    <span data-key="tk_data">Análisis de Datos</span><span class="sep">★</span>
+    <span data-key="tk_op">Gestión Operativa</span><span class="sep">★</span>
+    <span data-key="tk_n8n">n8n</span><span class="sep">★</span>
+    <span data-key="tk_sql">SQL · Supabase</span><span class="sep">★</span>
+    <span data-key="tk_fb">F&amp;B Management</span><span class="sep">★</span>
+    <span data-key="tk_ds">Data Studio</span><span class="sep">★</span>
+    <span data-key="tk_menu">Ingeniería de Menús</span><span class="sep">★</span>
+    <span data-key="tk_cost">Control de Costes</span><span class="sep">★</span>
+    <span data-key="tk_ai">Inteligencia Artificial</span><span class="sep">★</span>
+    <span data-key="tk_data">Análisis de Datos</span><span class="sep">★</span>
+    <span data-key="tk_op">Gestión Operativa</span><span class="sep">★</span>
+    <span data-key="tk_n8n">n8n</span><span class="sep">★</span>
+    <span data-key="tk_sql">SQL · Supabase</span><span class="sep">★</span>
+    <span data-key="tk_fb">F&amp;B Management</span><span class="sep">★</span>
+    <span data-key="tk_ds">Data Studio</span><span class="sep">★</span>
+    <span data-key="tk_menu">Ingeniería de Menús</span><span class="sep">★</span>
+    <span data-key="tk_cost">Control de Costes</span><span class="sep">★</span>
+    <span data-key="tk_ai">Inteligencia Artificial</span><span class="sep">★</span>
+  </div>
+</div>
+
 <!-- PROYECTOS -->
 <section id="proyectos" class="section">
-  <h2 class="sec-titulo" data-key="sec_projects">Proyectos</h2>
+  <h2 class="sec-label" data-key="sec_projects">01 — Proyectos</h2>
   <div class="mosaico">
-    <article class="pieza verde c6 proj">
+    <article class="pieza verde c6 proj tilt">
       <span class="t-etiqueta" data-key="proj_tag">Proyecto de Datos · Looker · Graphext</span>
       <h3 class="t-sub" data-key="proj_title">The Grocery Report</h3>
       <p class="t-sm" data-key="proj_desc">Mi primer proyecto de datos desarrollado desde cero con el objetivo de dominar el ciclo analítico completo: ingesta, limpieza, modelado y visualización final. Aplicado a un entorno real y cotidiano como el consumo de supermercado de una unidad familiar, el proyecto procesa y estructura el histórico de compras para desglosar la evolución de precios por unidad, la distribución del gasto por categoría y los patrones de reaprovisionamiento del hogar.</p>
@@ -113,7 +142,7 @@
         <svg class="ill" viewBox="64 64 592 352" aria-hidden="true"><path class="f i-m" d="M64 176V64a112 112 0 0 1 112 112z"></path><path class="f i-m" d="M424 64h112a112 112 0 0 1 -112 112z"></path><circle class="f d i-m" cx="600.0" cy="120.0" r="56.0"></circle><path class="f i-m" d="M184 184h56.0a56.0 56.0 0 0 1 56.0 56.0v56.0h-56.0a56.0 56.0 0 0 1 -56.0 -56.0z"></path><path class="f i-m" d="M304 184h56.0a56.0 56.0 0 0 1 56.0 56.0v56.0h-56.0a56.0 56.0 0 0 1 -56.0 -56.0z"></path><circle class="f d i-l" cx="120.0" cy="360.0" r="56.0"></circle><path class="f i-m" d="M416 416h-112a112 112 0 0 1 112 -112z"></path><path class="f i-m" d="M536 304v112a112 112 0 0 1 -112 -112z"></path></svg>
       </div>
     </article>
-    <article class="pieza mantequilla c6 proj" id="herramientas">
+    <article class="pieza mantequilla c6 proj tilt" id="herramientas">
       <span class="t-etiqueta" data-key="tool_tag">Desarrollo Propio · Web App · 2026 · Activo</span>
       <h3 class="t-sub" data-key="tool_title">Menu query</h3>
       <p class="t-sm" data-key="tool_desc">Aplicación interactiva diseñada para analizar la rentabilidad y popularidad de los platos de una carta. Clasifica el menú en base a la matriz de ingeniería de menús (Estrellas, Caballos de batalla, Rompecabezas y Perros) para optimizar los márgenes de beneficio de forma estratégica de un negocio de restauración.</p>
@@ -130,7 +159,7 @@
 
 <!-- EXPERIENCIA -->
 <section id="experiencia" class="section">
-  <h2 class="sec-titulo" data-key="sec_exp">Experiencia</h2>
+  <h2 class="sec-label" data-key="sec_exp">02 — Experiencia</h2>
   <div class="exp-list">
     <div class="timeline-line" aria-hidden="true"><div class="timeline-fill" id="timelineFill"></div></div>
 
@@ -266,7 +295,7 @@
 
 <!-- FORMACIÓN -->
 <section id="formacion" class="section">
-  <h2 class="sec-titulo" data-key="sec_edu">Formación</h2>
+  <h2 class="sec-label" data-key="sec_edu">03 — Formación</h2>
   <div class="mosaico">
     <div class="pieza c8 edu">
       <span class="t-etiqueta suave">Madrid Culinary Campus · Universidad Pontificia Comillas</span>
@@ -309,7 +338,7 @@
 
 <!-- HABILIDADES -->
 <section id="habilidades" class="section">
-  <h2 class="sec-titulo" data-key="sec_skills">Habilidades</h2>
+  <h2 class="sec-label" data-key="sec_skills">04 — Habilidades</h2>
   <div class="mosaico">
     <div class="pieza c8">
       <span class="t-etiqueta" data-key="sk_cat1">Automatización & Datos</span>

@@ -239,6 +239,38 @@ footer.section { padding-bottom: var(--space-20); }
 .toast { position: fixed; left: 50%; bottom: 24px; z-index: 300; transform: translate(-50%, 16px); opacity: 0; pointer-events: none; padding: var(--space-3) var(--space-4); background: var(--verde); color: var(--on-verde); border-radius: var(--radius-md); font: 600 15px/20px var(--font-texto); transition: opacity var(--dur-rapida), transform var(--dur-forma) var(--curva); }
 .toast.show { opacity: 1; transform: translate(-50%, 0); }
 
+
+/* ---------- Recuperado del diseño anterior ---------- */
+/* Etiquetas de sección numeradas */
+.sec-label { display: block; margin-bottom: var(--space-6); font: 600 13px/20px var(--font-texto); letter-spacing: .2em; text-transform: uppercase; color: var(--verde); }
+#experiencia .sec-label, #habilidades .sec-label { color: var(--rosa); }
+/* Cinta de palabras clave */
+.ticker-wrap { margin-top: var(--space-4); border-top: 1px solid var(--linea); border-bottom: 1px solid var(--linea); padding: var(--space-3) 0; background: var(--tarjeta); overflow: hidden; }
+.ticker-track { display: flex; width: max-content; animation: ticker-scroll 34s linear infinite; }
+.ticker-track span { font: 600 12px/20px var(--font-texto); letter-spacing: .2em; text-transform: uppercase; color: var(--verde); padding: 0 2rem; white-space: nowrap; }
+.ticker-track span.sep { color: var(--rosa); padding: 0 var(--space-4); }
+@keyframes ticker-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+/* Barra de progreso */
+.progress-bar { position: fixed; top: 0; left: 0; height: 3px; width: 100%; background: linear-gradient(90deg, var(--verde), var(--rosa)); transform-origin: 0 50%; transform: scaleX(0); z-index: 300; pointer-events: none; }
+/* Cursor propio */
+.cursor-bubble { position: fixed; top: 0; left: 0; width: 20px; height: 20px; color: var(--verde); pointer-events: none; z-index: 9999; transform: translate(-3px, -3px); transition: color .2s ease; opacity: 0; }
+.cursor-bubble svg { display: block; }
+.cursor-bubble.show { opacity: 1; }
+.cursor-bubble.hover { color: var(--rosa); }
+.cursor-bubble.hide { opacity: 0 !important; }
+@media (hover: hover) and (pointer: fine) {
+  .custom-cursor body, .custom-cursor a, .custom-cursor button, .custom-cursor .exp-row, .custom-cursor .chip, .custom-cursor .cmdk li { cursor: none; }
+}
+/* Tarjetas con inclinación 3D */
+.tilt { position: relative; overflow: hidden; transform: perspective(1000px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform .25s ease; }
+.tilt::after { content: ''; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .3s; background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgba(255, 255, 255, .22), transparent 65%); }
+.tilt:hover::after { opacity: 1; }
+.tilt > * { position: relative; z-index: 1; }
+/* Botones magnéticos */
+.magnetic { transition: transform .2s ease; }
+@media (prefers-reduced-motion: reduce) { .ticker-track { animation: none; } .progress-bar { display: none; } }
+@media print { .ticker-wrap, .progress-bar, .cursor-bubble { display: none !important; } }
+
 /* ---------- Móvil: una columna, la pieza verde primero ---------- */
 @media (max-width: 960px) {
   .nav-inner { flex-wrap: wrap; }
