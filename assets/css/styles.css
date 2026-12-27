@@ -215,7 +215,10 @@ nav { position: sticky; top: 0; z-index: 50; background: var(--fondo); border-bo
 .cert { min-height: 180px; }
 
 /* ---------- Habilidades ---------- */
+.skills-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-8); }
+.skill-grupo { display: flex; flex-direction: column; gap: var(--space-3); }
 .skill-tags { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.skill-tags .chip { background: var(--tarjeta); }
 
 /* ---------- Contacto ---------- */
 footer.section { padding-bottom: var(--space-20); }
@@ -283,6 +286,7 @@ footer.section { padding-bottom: var(--space-20); }
 
 /* ---------- Móvil: una columna, la pieza verde primero ---------- */
 @media (max-width: 960px) {
+  .skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .nav-inner { flex-wrap: wrap; }
   .nav-links { order: 3; width: 100%; overflow-x: auto; scrollbar-width: none; margin: 0 calc(-1 * var(--space-2)); }
   .nav-links::-webkit-scrollbar { display: none; }
@@ -301,6 +305,7 @@ footer.section { padding-bottom: var(--space-20); }
   .sec-titulo { font-size: 32px; line-height: 38px; }
   .t-titulo { font-size: 26px; line-height: 32px; }
   .proj-shot img { height: 180px; }
+  .skills-grid { grid-template-columns: 1fr; gap: var(--space-6); }
   .exp-list { padding-left: 0; }
   .timeline-line, .exp-row::before { display: none; }
   .exp-hint { padding-left: 0; }
