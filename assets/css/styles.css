@@ -145,7 +145,7 @@ nav { position: sticky; top: 0; z-index: 50; background: var(--fondo); border-bo
 .nav-inner { max-width: calc(1200px + 2 * var(--space-8)); margin: 0 auto; padding: var(--space-3) var(--space-8); display: flex; align-items: center; gap: var(--space-2); }
 .nav-inner .logo-r { margin-right: auto; }
 .logo-r { position: relative; display: inline-grid; place-content: center; width: 44px; height: 44px; border-radius: 50%; background: var(--verde); text-decoration: none; transition: transform var(--dur-forma) var(--curva); }
-.logo-r span { display: grid; place-content: center; width: 34px; height: 34px; border: 2.5px solid #fff; border-radius: 50%; color: #fff; font: 800 italic 20px/1 var(--font-texto); }
+.logo-r span { display: grid; place-content: center; width: 34px; height: 34px; border: 2.5px solid #fff; border-radius: 50%; color: #fff; font: 400 21px/1 var(--font-titular); padding-top: 1px; }
 .logo-r span::first-letter { letter-spacing: 0; }
 .logo-r::after { content: ''; position: absolute; right: 1px; bottom: 3px; width: 13px; height: 13px; border-radius: 50%; background: var(--rosa); border: 2px solid var(--fondo); transition: transform var(--dur-forma) var(--curva); }
 .logo-r:hover { transform: rotate(-8deg); }
