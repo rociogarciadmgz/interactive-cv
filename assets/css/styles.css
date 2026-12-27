@@ -159,6 +159,8 @@ nav { position: sticky; top: 0; z-index: 50; background: var(--fondo); border-bo
 /* ---------- Proyectos ---------- */
 .proj { gap: var(--space-3); }
 .proj .t-sm { opacity: .92; }
+.proj:not(.verde) .i-s { fill: var(--rosa); }
+.proj:not(.verde) .t-etiqueta, .proj:not(.verde) .t-sm { color: var(--tinta-suave); }
 .proj-shot { display: block; position: relative; margin-top: var(--space-2); border-radius: var(--radius-md); overflow: hidden; background: var(--tarjeta); }
 .proj-shot img { width: 100%; height: 220px; object-fit: cover; object-position: center; }
 .shot-slides { display: grid; }
@@ -200,7 +202,8 @@ nav { position: sticky; top: 0; z-index: 50; background: var(--fondo); border-bo
 .exp-hint { color: var(--tinta-suave); margin-top: var(--space-4); padding-left: 32px; }
 
 /* ---------- Formación ---------- */
-.edu-year { justify-content: space-between; }
+.edu-cab { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-2); }
+.edu .t-sm { max-width: 80ch; }
 .cert .ico { width: 28px; height: 28px; }
 .cert { min-height: 180px; }
 
