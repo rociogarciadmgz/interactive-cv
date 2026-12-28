@@ -1,7 +1,7 @@
 const T = {
   es: {
     nav_about:"Sobre mí", sec_about:"Sobre mí", about_t:"De emplatar en una cocina a entender los datos del sector",
-    about_p1:"Trabajo entre producto y datos en el sector tech de la restauración. Vengo de la cocina y de las operaciones, y lo que más me gusta es la parte analítica: usar la estadística para entender el día a día y crear mis propias herramientas con IA.",
+    about_p1:"He pasado por el pase de dos restaurantes con estrella Michelin, por la facturación y la bodega de más de 400 referencias de Pepe Vieira y por las operaciones de una hamburguesería y de un grupo de restauración. En The Restaurant Data Company he trabajado entre producto y datos: métricas de delivery, dashboards para clientes y el día a día de sus cuentas.", about_p2:"Por eso, cuando miro los datos de un restaurante, sé lo que hay detrás de cada cifra. Disfruto la parte analítica, usar la estadística para decidir mejor, y construyo mis propias herramientas cuando no existen: una web app de ingeniería de menús y un análisis del gasto del súper de casa, por ejemplo.",
     sec_found:"Mis bases", found_t:"La base sobre la que trabajo",
     f1_t:"Cocina", f1_d:"Sé lo que hay detrás de los datos de un restaurante.",
     f2_t:"Operaciones", f2_d:"Facturación, compras, inventario y calidad.",
@@ -71,7 +71,7 @@ const T = {
   },
   en: {
     nav_about:"About me", sec_about:"About me", about_t:"From plating dishes in a kitchen to understanding the industry's data",
-    about_p1:"I work across product and data in restaurant tech. I come from the kitchen and operations, and what I enjoy most is the analytical side: using statistics to understand the day to day and building my own tools with AI.",
+    about_p1:"I've worked the pass at two Michelin-starred restaurants, handled invoicing and a 400-plus-reference wine cellar at Pepe Vieira, and run operations for a burger restaurant and a restaurant group. At The Restaurant Data Company I've worked across product and data: delivery metrics, client dashboards and the day-to-day of their accounts.", about_p2:"That's why, when I look at a restaurant's data, I know what's behind every number. I enjoy the analytical side, using statistics to make better decisions, and I build my own tools when they don't exist yet: a menu engineering web app and an analysis of my household's grocery spending, for example.",
     sec_found:"Foundations", found_t:"The base I work from",
     f1_t:"Kitchen", f1_d:"I know what's behind a restaurant's data.",
     f2_t:"Operations", f2_d:"Invoicing, purchasing, inventory and quality.",
