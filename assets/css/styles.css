@@ -490,6 +490,22 @@ a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var
 @media (max-width: 560px) { .hero-areas { font-size: 12px; letter-spacing: .06em; } .hero-areas span:not(:last-child)::after { margin: 0 .5em; } }
 .captura img[src*="menu-matriz"] { object-fit: contain; }
 .sk-img { border-radius: 50%; object-fit: contain; }
+/* ===== Más corta y visual ===== */
+#sobre-mi .found-grid { margin-top: var(--space-8); }
+.found { border-top: 3px solid var(--verde); padding: 16px 0 0; gap: var(--space-2); background: none; }
+.found-ic { width: 32px; height: 32px; color: var(--verde); margin-bottom: var(--space-1); }
+.found-titulo { font-size: 18px; line-height: 24px; }
+.found-texto { font-size: 14px; line-height: 21px; }
+.skills-grid { display: flex; flex-direction: column; gap: 0; }
+.skill-grupo { display: grid; grid-template-columns: 240px 1fr; align-items: center; gap: var(--space-4); padding: 14px 0; border-top: 1px solid var(--linea); }
+.skill-grupo .skill-lista { flex-direction: row; flex-wrap: wrap; gap: 10px 28px; margin-top: 0; }
+@media (max-width: 760px) { .skill-grupo { grid-template-columns: 1fr; gap: var(--space-2); } }
+/* Experiencia en dos columnas en pantallas anchas */
+@media (min-width: 961px) {
+  .exp-list { display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--space-8); row-gap: 0; padding-left: 0; align-items: start; }
+  .exp-list .timeline-line, .exp-list .exp-row::before { display: none; }
+  .exp-list .exp-hint { grid-column: 1 / -1; }
+}
 @media print { .captura { display: none; } }
 @media print { .ticker-wrap, .progress-bar, .cursor-bubble { display: none !important; } }
 
