@@ -720,6 +720,9 @@ a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var
 @media (max-width: 760px) { .pc-img img { height: 170px; } }
 .pcard.coral .pc-img img { object-fit: contain; background: #fff; }
 .hero-dos .hl-inner { grid-template-columns: 1fr; }
+.pc-meta { display: inline-block; align-self: flex-start; font: 600 12px/1 var(--font-etiqueta); letter-spacing: .1em; text-transform: uppercase; padding: 7px 10px; border-radius: 6px; margin: -4px 0 16px; background: rgba(255,255,255,.18); }
+.pcard.coral .pc-meta { background: rgba(10,37,64,.12); }
+.pc-desc { font-size: 16px; line-height: 1.65; }
 @media print { .captura { display: none; } }
 @media print { .ticker-wrap, .progress-bar, .cursor-bubble { display: none !important; } }
 
