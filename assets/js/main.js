@@ -378,7 +378,7 @@ document.querySelectorAll('.shot-tabs').forEach(tabs => {
 /* ---------- Border draw: el borde se dibuja al pasar el ratón por lo que se puede pulsar ---------- */
 (function borderDraw() {
   if (!window.matchMedia('(hover: hover)').matches) return;
-  const SEL = '.btn, .pcard, .cert, .lista .item, .nav-item, .lang-pill button, .footer-email, .logo-rg';
+  const SEL = '.btn, .pcard, .cert, .lista .item, .nav-item, .lang-pill button';
   const NS = 'http://www.w3.org/2000/svg';
   document.querySelectorAll(SEL).forEach(el => {
     if (el.querySelector(':scope > .bd-svg')) return;

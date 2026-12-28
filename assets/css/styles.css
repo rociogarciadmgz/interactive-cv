@@ -831,6 +831,13 @@ a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var
 .exp-row:not(.open) .exp-jornada { display: none; }
 .exp-row.open .exp-jornada { animation: expAparece .35s ease both; }
 @media (max-width: 760px) { .exp-rol-fila .exp-jornada::before { display: none; } }
+/* Border draw por fuera del elemento */
+.bd-svg, .btn > .bd-svg { inset: -6px !important; width: calc(100% + 12px) !important; height: calc(100% + 12px) !important; }
+.bd-svg rect { stroke-width: 1.5; stroke-linecap: round; stroke-dasharray: 101; stroke-dashoffset: 101; }
+.btn, .btn-1, .nav-item, .lang-pill button, .cert, .lista .item { --bd-color: var(--verde); }
+.pcard.azul { --bd-color: var(--verde); }
+.pcard.coral { --bd-color: var(--coral); }
+.nav-item > .bd-svg, .lang-pill button > .bd-svg { inset: -3px !important; width: calc(100% + 6px) !important; height: calc(100% + 6px) !important; }
 @media print { .bd-svg { display: none; } }
 @media print { .captura { display: none; } }
 @media print { .ticker-wrap, .progress-bar, .cursor-bubble { display: none !important; } }
