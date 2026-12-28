@@ -723,6 +723,7 @@ a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var
 .pc-meta { display: inline-block; align-self: flex-start; font: 600 12px/1 var(--font-etiqueta); letter-spacing: .1em; text-transform: uppercase; padding: 7px 10px; border-radius: 6px; margin: -4px 0 16px; background: rgba(255,255,255,.18); }
 .pcard.coral .pc-meta { background: rgba(10,37,64,.12); }
 .pc-desc { font-size: 16px; line-height: 1.65; }
+.hero-dos .hero-name { margin-bottom: 28px; }
 @media print { .captura { display: none; } }
 @media print { .ticker-wrap, .progress-bar, .cursor-bubble { display: none !important; } }
 
