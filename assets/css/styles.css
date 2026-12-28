@@ -586,6 +586,18 @@ a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var
 .exp-row { padding-left: 56px !important; }
 .exp-logo { position: absolute; left: 0; top: 16px; width: 42px; height: 42px; border-radius: 10px; border: 1px solid var(--linea); background: #fff; object-fit: contain; }
 .exp-logo.ini { display: grid; place-items: center; font: 600 10px/1 var(--font-etiqueta); letter-spacing: 0; color: var(--verde); background: #eef4ff; border-color: transparent; }
+/* ===== Habilidades en recuadros ===== */
+.skills-grid { display: grid !important; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px !important; }
+.skill-grupo { display: flex !important; flex-direction: column; gap: 14px !important; padding: 20px !important; border: 1px solid var(--linea) !important; border-radius: 20px; background: #fff; }
+.skill-grupo .t-etiqueta { color: var(--verde); text-align: left; align-self: flex-start; }
+.skill-grupo .skill-lista { display: flex; flex-direction: row !important; flex-wrap: wrap; gap: 8px !important; margin: 0 !important; }
+.skill-grupo .skill { gap: 8px; padding: 7px 12px; border: 1px solid var(--linea); border-radius: 999px; font-size: 13px; line-height: 18px; background: #fff; transition: border-color .2s, background-color .2s; }
+.skill-grupo .skill:hover { border-color: var(--verde); background: #f3f7ff; }
+.skill-grupo .sk-ic { width: 18px; height: 18px; }
+.skill-grupo .sk-flag { width: 20px; height: 14px; }
+.skill-grupo .sk-wordmark { height: 13px; }
+@media (max-width: 1100px) { .skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .skills-grid { grid-template-columns: 1fr; } }
 @media print { .captura { display: none; } }
 @media print { .ticker-wrap, .progress-bar, .cursor-bubble { display: none !important; } }
 
