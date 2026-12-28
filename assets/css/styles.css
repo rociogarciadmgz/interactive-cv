@@ -724,6 +724,27 @@ a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var
 .pcard.coral .pc-meta { background: rgba(10,37,64,.12); }
 .pc-desc { font-size: 16px; line-height: 1.65; }
 .hero-dos .hero-name { margin-bottom: 28px; }
+/* Proyectos más compactos */
+.pcard { min-height: 0; padding: 26px 28px 22px; border-radius: 22px; }
+.pc-tag { font-size: 11px; margin-bottom: 10px; }
+.pc-titulo { font-size: clamp(24px, 2.4vw, 30px); margin-bottom: 10px; }
+.pc-meta { font-size: 10px; padding: 5px 8px; margin: 0 0 12px; }
+.pc-desc { font-size: 14px; line-height: 1.6; margin-bottom: 16px; }
+.pc-img { padding: 6px; border-radius: 12px; margin-bottom: 14px; }
+.pc-img img { height: 170px; border-radius: 8px; }
+.pc-cta { font-size: 12px; }
+.pc-cta svg { width: 18px; height: 18px; }
+@media (max-width: 760px) {
+  .pcard { padding: 22px 20px 18px; }
+  .pc-desc { font-size: 14px; }
+  .pc-img img { height: 140px; }
+}
+.pcard { position: relative; }
+.pc-pie { position: absolute; top: 24px; right: 28px; margin: 0; }
+.pc-img { margin-bottom: 0; }
+.pc-img img { height: 140px; }
+.pc-desc { margin-bottom: 14px; }
+@media (max-width: 760px) { .pc-pie { position: static; margin-top: 14px; } .pc-img img { height: 130px; } }
 @media print { .captura { display: none; } }
 @media print { .ticker-wrap, .progress-bar, .cursor-bubble { display: none !important; } }
 
