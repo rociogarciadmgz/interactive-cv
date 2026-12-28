@@ -1,7 +1,7 @@
 const T = {
   es: {
     nav_about:"Sobre mí", sec_about:"Sobre mí", about_t:"De emplatar en una cocina a entender los datos del sector",
-    about_p1:"Estudiante de último curso de Gastronomía e Innovación Culinaria con mucho interés en la digitalización de la hostelería. Tengo experiencia en gestión de restaurantes, operaciones y automatización de procesos con IA, y ahora trabajo entre producto y datos en el sector tecnológico de la restauración.", about_p2:"Lo que más disfruto es la parte analítica: la estadística aplicada y usarla para entender lo que pasa en el día a día. También me encanta crear mis propios proyectos con IA, como una web app de ingeniería de menús que clasifica los platos por popularidad y rentabilidad, o un análisis del gasto en el súper de mi casa.", about_p3:"Aprendo rápido y quiero seguir creciendo en puestos donde se juntan los datos, la tecnología y el producto, ganando experiencia práctica en la toma de decisiones basada en datos.",
+    about_p1:"Estudiante de último curso de Gastronomía e Innovación Culinaria. Trabajo entre producto y datos en el sector tech de la restauración, y lo que más me gusta es la parte analítica: usar la estadística para entender el día a día y crear mis propias herramientas con IA.",
     sec_found:"Foundations", found_t:"La base sobre la que trabajo",
     f1_t:"Cocina", f1_d:"He estado en el pase y en la mise en place. Cuando miro los datos de un restaurante, sé qué está pasando detrás.",
     f2_t:"Operaciones", f2_d:"Facturación, compras, inventario y control de calidad. Sé cómo se mueve un negocio de hostelería en el día a día.",
@@ -10,7 +10,7 @@ const T = {
     nav_exp:"Experiencia", nav_edu:"Formación", nav_projects:"Proyectos", nav_skills:"Habilidades", nav_contact:"Contacto",
     hero_tag:"Empecé en la cocina y acabé enganchada a los datos.", area1:"Datos", area2:"Tecnología", area3:"Producto", area5:"Operaciones", area4:"Restaurantes", shot_red:"Red de productos", shot_cover:"Portada",
     tk_data:"Análisis de Datos", tk_op:"Gestión Operativa", tk_n8n:"n8n", tk_sql:"SQL · Supabase",
-    tk_fb:"F&B Management", tk_ds:"Data Studio", tk_menu:"Ingeniería de Menús", tk_cost:"Control de Costes", tk_ai:"Inteligencia Artificial",
+    tk_fb:"F&B Management", tk_ds:"Looker Studio", tk_menu:"Ingeniería de Menús", tk_cost:"Control de Costes", tk_ai:"Inteligencia Artificial",
     sec_exp:"Experiencia",
     exp_hint:"Toca una experiencia para ver los detalles.",
     exp0_role:"Analista de Datos y Producto", exp0_date:"Jul 2026 — Actualidad",
@@ -71,7 +71,7 @@ const T = {
   },
   en: {
     nav_about:"About me", sec_about:"About me", about_t:"From plating dishes in a kitchen to understanding the industry's data",
-    about_p1:"Final-year student of Gastronomy and Culinary Innovation with a strong interest in the digitalization of the hospitality industry. I have experience in restaurant management, operations and AI-driven process automation, and I currently work across product and data in the restaurant tech sector.", about_p2:"What I enjoy most is the analytical side. I enjoy the practical side of statistics and using it to understand what happens day to day. I also love building my own projects with AI, such as a menu engineering web app that classifies dishes by popularity and profitability, and an analysis of my household's grocery spending.", about_p3:"As a fast learner, I am looking to keep growing in roles where data, technology and product come together, gaining hands-on experience in data-driven decision-making.",
+    about_p1:"Final-year Gastronomy and Culinary Innovation student. I work across product and data in restaurant tech, and what I enjoy most is the analytical side: using statistics to understand the day to day and building my own tools with AI.",
     sec_found:"Foundations", found_t:"The base I work from",
     f1_t:"Kitchen", f1_d:"I've worked the pass and the mise en place. When I look at a restaurant's data, I know what's happening behind it.",
     f2_t:"Operations", f2_d:"Invoicing, purchasing, inventory and quality control. I know how a hospitality business runs day to day.",
@@ -80,7 +80,7 @@ const T = {
     nav_exp:"Experience", nav_edu:"Education", nav_projects:"Projects", nav_skills:"Skills", nav_contact:"Contact",
     hero_tag:"I started in the kitchen and ended up hooked on data.", area1:"Data", area2:"Technology", area3:"Product", area5:"Operations", area4:"Restaurants", shot_red:"Product network", shot_cover:"Cover",
     tk_data:"Data Analysis", tk_op:"Operations Management", tk_n8n:"n8n", tk_sql:"SQL · Supabase",
-    tk_fb:"F&B Management", tk_ds:"Data Studio", tk_menu:"Menu Engineering", tk_cost:"Cost Control", tk_ai:"Artificial Intelligence",
+    tk_fb:"F&B Management", tk_ds:"Looker Studio", tk_menu:"Menu Engineering", tk_cost:"Cost Control", tk_ai:"Artificial Intelligence",
     sec_exp:"Experience",
     exp_hint:"Tap an experience to see the details.",
     exp0_role:"Data & Product Analyst", exp0_date:"Jul 2026 — Present",
