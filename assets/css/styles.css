@@ -456,6 +456,8 @@ a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var
 .exp-role { margin-top: 2px; }
 .edu-cuerpo .t-sub { font-size: clamp(24px, 2.6vw, 32px); line-height: 1.15; }
 .edu-cuerpo p { font-size: 14px; line-height: 23px; }
+/* Michelin sin caja: texto en coral */
+.michelin { padding: 0; border-radius: 0; background: none; color: var(--coral); font: 600 13px/20px var(--font-mono); letter-spacing: .06em; text-transform: uppercase; }
 @media print { .ticker-wrap, .progress-bar, .cursor-bubble { display: none !important; } }
 
 /* ---------- Móvil: una columna, la pieza verde primero ---------- */
