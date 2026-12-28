@@ -598,6 +598,10 @@ a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var
 .skill-grupo .sk-wordmark { height: 13px; }
 @media (max-width: 1100px) { .skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .skills-grid { grid-template-columns: 1fr; } }
+/* Logos de empresa apaisados */
+.exp-row { padding-left: 92px !important; }
+.exp-logo { width: 76px; height: 46px; padding: 4px; }
+@media (max-width: 560px) { .exp-row { padding-left: 80px !important; } .exp-logo { width: 66px; height: 40px; } }
 @media print { .captura { display: none; } }
 @media print { .ticker-wrap, .progress-bar, .cursor-bubble { display: none !important; } }
 
