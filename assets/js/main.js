@@ -1,7 +1,7 @@
 const T = {
   es: {
     nav_about:"Sobre mí", sec_about:"Sobre mí", about_t:"De emplatar en una cocina a entender los datos del sector",
-    about_p1:"Vengo de la cocina y de las operaciones de restaurantes, desde el pase de un estrella Michelin hasta automatizar procesos con n8n, y hoy trabajo con sus datos. Lo que más me engancha es la parte analítica: usar la estadística para entender qué pasa en un negocio y construir con IA las herramientas que le faltan. Quiero seguir creciendo donde se juntan los datos, el producto y la hostelería.",
+    about_p1:"Vengo de la cocina y de las operaciones de restaurantes, desde el pase de un estrella Michelin hasta automatizar procesos con n8n, y hoy trabajo con sus datos. Lo que más me interesa es la parte analítica: usar la estadística para entender qué pasa en un negocio y construir con IA las herramientas que le faltan. Quiero seguir creciendo donde se juntan los datos, el producto y la hostelería.",
     sec_found:"Mis bases", found_t:"La base sobre la que trabajo",
     f1_t:"Cocina", f1_d:"Sé lo que hay detrás de los datos de un restaurante.",
     f2_t:"Operaciones", f2_d:"Facturación, compras, inventario y calidad.",
@@ -71,7 +71,7 @@ const T = {
   },
   en: {
     nav_about:"About me", sec_about:"About me", about_t:"From plating dishes in a kitchen to understanding the industry's data",
-    about_p1:"I come from restaurant kitchens and operations, from the pass at a Michelin-starred restaurant to automating processes with n8n, and today I work with their data. What hooks me most is the analytical side: using statistics to understand what's happening in a business and building with AI the tools it's missing. I want to keep growing where data, product and hospitality meet.",
+    about_p1:"I come from restaurant kitchens and operations, from the pass at a Michelin-starred restaurant to automating processes with n8n, and today I work with their data. What interests me most is the analytical side: using statistics to understand what's happening in a business and building with AI the tools it's missing. I want to keep growing where data, product and hospitality meet.",
     sec_found:"Foundations", found_t:"The base I work from",
     f1_t:"Kitchen", f1_d:"I know what's behind a restaurant's data.",
     f2_t:"Operations", f2_d:"Invoicing, purchasing, inventory and quality.",
