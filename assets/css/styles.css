@@ -633,6 +633,7 @@ a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var
 @media (max-width: 560px) { #habilidades .skills-grid { grid-template-columns: 1fr; } }
 .skill-grupo > .sk-sub { align-self: stretch; text-align: left; letter-spacing: .1em; font-size: 11px; margin: 18px 0 0; padding-top: 16px; }
 .skill-grupo > .skill-lista { align-self: stretch; justify-content: flex-start; }
+.sec-label.found-sec { margin-top: 48px; }
 @media print { .captura { display: none; } }
 @media print { .ticker-wrap, .progress-bar, .cursor-bubble { display: none !important; } }
 
