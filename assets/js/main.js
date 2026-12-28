@@ -2,7 +2,7 @@ const T = {
   es: {
     nav_about:"Sobre mí", sec_about:"Sobre mí", about_t:"De emplatar en una cocina a entender los datos del sector",
     about_p1:"Trabajo entre producto y datos en el sector tech de la restauración. Vengo de la cocina y de las operaciones, y lo que más me gusta es la parte analítica: usar la estadística para entender el día a día y crear mis propias herramientas con IA.",
-    sec_found:"Foundations", found_t:"La base sobre la que trabajo",
+    sec_found:"Mis bases", found_t:"La base sobre la que trabajo",
     f1_t:"Cocina", f1_d:"Sé lo que hay detrás de los datos de un restaurante.",
     f2_t:"Operaciones", f2_d:"Facturación, compras, inventario y calidad.",
     f3_t:"Datos y estadística", f3_d:"Limpio datos, busco patrones y los explico claro.",
