@@ -781,6 +781,11 @@ a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var
 .found-min .found-texto { grid-column: 1 / -1; font-size: 13px; line-height: 1.6; color: var(--tinta-suave); margin: 0; }
 @media (max-width: 960px) { #sobre-mi .found-grid.found-min { grid-template-columns: 1fr 1fr; gap: 24px; } }
 @media (max-width: 560px) { #sobre-mi .found-grid.found-min { grid-template-columns: 1fr; gap: 18px; } .found-min .found-ic { grid-row: auto; } }
+/* Foundations sin iconos: barra fina de color sobre cada título */
+.found-min .found-ic { display: none !important; }
+.found-min .found { grid-template-columns: 1fr; }
+.found-min .found::before { content: ''; display: block; width: 28px; height: 3px; border-radius: 2px; background: var(--verde); margin-bottom: 8px; }
+.found-min .found:last-child::before { background: var(--coral); }
 @media print { .captura { display: none; } }
 @media print { .ticker-wrap, .progress-bar, .cursor-bubble { display: none !important; } }
 
