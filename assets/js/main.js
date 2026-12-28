@@ -373,3 +373,29 @@ document.querySelectorAll('.shot-tabs').forEach(tabs => {
     tabs.querySelectorAll('button').forEach((b, k) => { b.classList.toggle('is-on', k === i); b.setAttribute('aria-selected', k === i); b.setAttribute('aria-pressed', k === i); });
   });
 });
+
+
+/* ---------- Border draw: el borde se dibuja al pasar el ratón por lo que se puede pulsar ---------- */
+(function borderDraw() {
+  if (!window.matchMedia('(hover: hover)').matches) return;
+  const SEL = '.btn, .pcard, .exp-row, .cert, .lista .item, .nav-item, .lang-pill button, .footer-email, .logo-rg';
+  const NS = 'http://www.w3.org/2000/svg';
+  document.querySelectorAll(SEL).forEach(el => {
+    if (el.querySelector(':scope > .bd-svg')) return;
+    if (getComputedStyle(el).position === 'static') el.style.position = 'relative';
+    const svg = document.createElementNS(NS, 'svg');
+    svg.setAttribute('class', 'bd-svg'); svg.setAttribute('aria-hidden', 'true');
+    const r = document.createElementNS(NS, 'rect');
+    r.setAttribute('x', '1'); r.setAttribute('y', '1'); r.setAttribute('pathLength', '100');
+    svg.appendChild(r); el.appendChild(svg);
+    const fit = () => {
+      const box = svg.getBoundingClientRect(), sc = el.getBoundingClientRect().width / (el.offsetWidth || 1) || 1;
+      const w = box.width / sc, h = box.height / sc, inset = (el.offsetWidth - w) / 2;
+      const rad = Math.min(Math.max((parseFloat(getComputedStyle(el).borderTopLeftRadius) || 0) - inset, 0), h / 2, w / 2);
+      r.setAttribute('width', Math.max(w - 2, 0)); r.setAttribute('height', Math.max(h - 2, 0));
+      r.setAttribute('rx', Math.max(rad - 1, 0)); r.setAttribute('ry', Math.max(rad - 1, 0));
+    };
+    el.addEventListener('mouseenter', fit);
+    el.addEventListener('focus', fit);
+  });
+})();
