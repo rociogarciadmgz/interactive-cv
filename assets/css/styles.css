@@ -626,6 +626,13 @@ a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var
   .exp-row > .exp-company-row { padding-right: 300px; }
   .exp-row { padding-top: 16px !important; padding-bottom: 16px !important; }
 }
+/* Habilidades: 3 recuadros, softwares como subapartado */
+#habilidades .skills-grid { grid-template-columns: 1.15fr 1.15fr .8fr; }
+.sk-sub { display: block; margin: 14px 0 2px; padding-top: 12px; border-top: 1px solid var(--linea); font: 600 11px/1 var(--font-etiqueta); letter-spacing: .14em; text-transform: uppercase; color: var(--tinta-suave); }
+@media (max-width: 1100px) { #habilidades .skills-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { #habilidades .skills-grid { grid-template-columns: 1fr; } }
+.skill-grupo > .sk-sub { align-self: stretch; text-align: left; letter-spacing: .1em; font-size: 11px; margin: 18px 0 0; padding-top: 16px; }
+.skill-grupo > .skill-lista { align-self: stretch; justify-content: flex-start; }
 @media print { .captura { display: none; } }
 @media print { .ticker-wrap, .progress-bar, .cursor-bubble { display: none !important; } }
 
