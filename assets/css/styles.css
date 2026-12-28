@@ -814,6 +814,10 @@ a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var
 .exp-row.open .exp-practicas { animation: expAparece .35s ease both; }
 .exp-practicas { font: 600 10px/16px "IBM Plex Mono", var(--font-mono), monospace !important; letter-spacing: .12em; padding: 2px 7px; }
 @media (max-width: 760px) { .exp-company-row .exp-location { margin-left: 0; } }
+/* Prácticas debajo de las fechas */
+.exp-row > .exp-top { flex-direction: column; align-items: flex-start; gap: 6px; }
+.exp-top .exp-practicas { align-self: flex-start; }
+@media (min-width: 761px) { .exp-row > .exp-top { align-items: flex-end; } .exp-top .exp-practicas { align-self: flex-end; margin-right: 30px; } }
 @media print { .bd-svg { display: none; } }
 @media print { .captura { display: none; } }
 @media print { .ticker-wrap, .progress-bar, .cursor-bubble { display: none !important; } }
