@@ -755,6 +755,22 @@ a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var
 .pc-img, .pcard.azul .pc-img { display: inline-flex; align-self: flex-start; width: fit-content; max-width: 100%; padding: 5px; border: 0; background: #fff; border-radius: 12px; }
 .pc-img img, .pcard.coral .pc-img img { height: 150px; width: auto; border-radius: 8px; }
 @media (max-width: 760px) { .pc-img, .pcard.azul .pc-img { align-self: stretch; width: auto; } .pc-img img, .pcard.coral .pc-img img { width: 100%; height: auto; } }
+/* ===== Foundations como piezas de color ===== */
+#sobre-mi .found-grid.piezas-f { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 14px; }
+.piezas-f .found { position: relative; display: flex; flex-direction: column; gap: 6px; padding: 22px 20px 20px !important; border: 0 !important; border-radius: 20px; transition: transform .3s, border-radius .3s; }
+.piezas-f .found:hover { transform: translateY(-4px); border-top-right-radius: 4px; }
+.piezas-f .found::after { display: none !important; }
+.piezas-f .found:nth-child(1) { background: var(--marino); color: #fff; }
+.piezas-f .found:nth-child(2) { background: var(--verde); color: #fff; }
+.piezas-f .found:nth-child(3) { background: #e6eefd; color: var(--marino); }
+.piezas-f .found:nth-child(4) { background: var(--coral); color: var(--marino); }
+.piezas-f .found-ic { box-sizing: border-box; width: 40px; height: 40px; padding: 9px; margin: 0 0 8px; border-radius: 12px; border: 0 !important; background: rgba(255,255,255,.16) !important; color: inherit !important; transform: none !important; }
+.piezas-f .found:nth-child(3) .found-ic { background: #fff !important; color: var(--verde) !important; }
+.piezas-f .found:nth-child(4) .found-ic { background: rgba(10,37,64,.12) !important; }
+.piezas-f .found-titulo { font: 700 18px/1.2 var(--font-titular); color: inherit; margin: 0; }
+.piezas-f .found-texto { font-size: 13px; line-height: 1.55; color: inherit; opacity: .9; margin: 0; }
+@media (max-width: 960px) { #sobre-mi .found-grid.piezas-f { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 760px) { .piezas-f .found { display: flex !important; } }
 @media print { .captura { display: none; } }
 @media print { .ticker-wrap, .progress-bar, .cursor-bubble { display: none !important; } }
 
