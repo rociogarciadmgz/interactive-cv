@@ -488,6 +488,7 @@ a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var
 .hero-areas span { white-space: nowrap; }
 .hero-areas span:not(:last-child)::after { content: '·'; color: var(--coral); margin: 0 .8em; }
 @media (max-width: 560px) { .hero-areas { font-size: 12px; letter-spacing: .06em; } .hero-areas span:not(:last-child)::after { margin: 0 .5em; } }
+.captura img[src*="menu-matriz"] { object-fit: contain; }
 @media print { .captura { display: none; } }
 @media print { .ticker-wrap, .progress-bar, .cursor-bubble { display: none !important; } }
 
