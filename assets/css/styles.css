@@ -674,6 +674,7 @@ a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var
 .hero-dos { max-width: none; padding-left: max(var(--space-8), calc((100% - 1200px) / 2)); padding-right: max(var(--space-8), calc((100% - 1200px) / 2)); }
 .hero-dos .hl-inner { max-width: 1200px; margin: 0 auto; }
 @media (max-width: 760px) { .hero-dos { padding-left: 20px; padding-right: 20px; } }
+@media (max-width: 900px) { .hd-visual { display: none; } }
 @media print { .captura { display: none; } }
 @media print { .ticker-wrap, .progress-bar, .cursor-bubble { display: none !important; } }
 
