@@ -818,6 +818,13 @@ a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var
 .exp-row > .exp-top { flex-direction: column; align-items: flex-start; gap: 6px; }
 .exp-top .exp-practicas { align-self: flex-start; }
 @media (min-width: 761px) { .exp-row > .exp-top { align-items: flex-end; } .exp-top .exp-practicas { align-self: flex-end; margin-right: 30px; } }
+/* Etiquetas de prácticas y jornada bajo las fechas */
+.exp-etiquetas { display: flex; flex-wrap: wrap; gap: 6px; }
+.exp-etiquetas .exp-practicas { margin: 0 !important; }
+.exp-jornada { display: inline-flex; align-items: center; padding: 1px 7px; border: 1px solid var(--linea); border-radius: 4px; color: var(--tinta-suave); font: 600 10px/16px "IBM Plex Mono", var(--font-mono), monospace; letter-spacing: .12em; text-transform: uppercase; }
+.exp-row:not(.open) .exp-etiquetas { display: none; }
+.exp-row.open .exp-etiquetas { animation: expAparece .35s ease both; }
+@media (min-width: 761px) { .exp-etiquetas { justify-content: flex-end; margin-right: 30px; } }
 @media print { .bd-svg { display: none; } }
 @media print { .captura { display: none; } }
 @media print { .ticker-wrap, .progress-bar, .cursor-bubble { display: none !important; } }
