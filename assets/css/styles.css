@@ -843,6 +843,9 @@ a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var
 .pcard .pc-img img { width: 100% !important; height: 100% !important; object-fit: contain !important; border-radius: 8px; }
 .pcard.azul .pc-img img { object-fit: cover !important; }
 @media (max-width: 760px) { .pcard .pc-img { width: 100% !important; height: auto !important; aspect-ratio: 2 / 1; } }
+/* Pista para desplegar la experiencia */
+#experiencia .exp-hint { display: flex !important; align-items: center; gap: 8px; margin-top: 18px; padding-left: 0; font: 400 13px/20px var(--font-texto); color: var(--tinta-suave); }
+#experiencia .exp-hint::before { content: '↑'; color: var(--verde); font-weight: 600; }
 @media print { .bd-svg { display: none; } }
 @media print { .captura { display: none; } }
 @media print { .ticker-wrap, .progress-bar, .cursor-bubble { display: none !important; } }
