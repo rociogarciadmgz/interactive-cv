@@ -825,6 +825,12 @@ a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var
 .exp-row:not(.open) .exp-etiquetas { display: none; }
 .exp-row.open .exp-etiquetas { animation: expAparece .35s ease both; }
 @media (min-width: 761px) { .exp-etiquetas { justify-content: flex-end; margin-right: 30px; } }
+/* Jornada como texto gris junto al puesto */
+.exp-rol-fila .exp-jornada { padding: 0; border: 0; border-radius: 0; background: none; color: var(--tinta-suave); font: 400 13px/22px var(--font-texto); letter-spacing: 0; text-transform: none; }
+.exp-rol-fila .exp-jornada::before { content: '·'; margin-right: 10px; color: var(--tinta-suave); }
+.exp-row:not(.open) .exp-jornada { display: none; }
+.exp-row.open .exp-jornada { animation: expAparece .35s ease both; }
+@media (max-width: 760px) { .exp-rol-fila .exp-jornada::before { display: none; } }
 @media print { .bd-svg { display: none; } }
 @media print { .captura { display: none; } }
 @media print { .ticker-wrap, .progress-bar, .cursor-bubble { display: none !important; } }
