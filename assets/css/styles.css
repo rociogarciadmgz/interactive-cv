@@ -719,6 +719,7 @@ a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var
 .pc-pie { justify-content: flex-end; }
 @media (max-width: 760px) { .pc-img img { height: 170px; } }
 .pcard.coral .pc-img img { object-fit: contain; background: #fff; }
+.hero-dos .hl-inner { grid-template-columns: 1fr; }
 @media print { .captura { display: none; } }
 @media print { .ticker-wrap, .progress-bar, .cursor-bubble { display: none !important; } }
 
