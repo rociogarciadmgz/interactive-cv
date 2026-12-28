@@ -547,8 +547,45 @@ a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var
 @media (max-width: 760px) { .hero-limpia { padding: 48px 20px 40px; } }
 .sk-app { border-radius: 5px; }
 /* Menos carga visual */
-.exp-badges, .exp-hint { display: none !important; }
+.exp-hint { display: none !important; }
+.exp-badges .chip:not(.ver-s) { display: none; }
+.exp-top { gap: 12px; }
 .exp-top { justify-content: flex-end; }
+/* ===== Menos scroll ===== */
+.sk-wordmark { height: 15px; width: auto; display: block; }
+.section { padding-top: 40px; padding-bottom: 40px; }
+.hero-limpia { padding-top: 64px; padding-bottom: 48px; }
+.hero-limpia .hero-name { margin-bottom: 18px; }
+.hero-limpia .hero-areas { margin-bottom: 28px; }
+.sec-label { margin-bottom: 20px; }
+#sobre-mi .found-grid { margin-top: 28px; }
+.captura img { height: 190px; }
+.proj { gap: 12px; }
+.edu-anos { font-size: 36px; line-height: 1.1; }
+.certs-grid .cert { padding: 14px 12px; }
+.certs-grid .cert h3, .cert-titulo { font-size: 16px; line-height: 21px; }
+.pieza.marino { padding: 24px; }
+@media (max-width: 560px) { .captura img { height: 160px; } .section { padding-top: 28px; padding-bottom: 28px; } }
+/* Fecha en la línea de la empresa */
+.exp-row { position: relative; }
+.exp-row { display: flex; flex-direction: column; }
+.exp-top { position: static; order: 3; justify-content: flex-start !important; margin: 6px 0 0; }
+.exp-top .exp-chevron { margin-left: auto; }
+.exp-row > * { order: 3; }
+.exp-row > .exp-company-row, .exp-row > .exp-role { order: 1; }
+.exp-row > .exp-top { order: 2; }
+.exp-row > .exp-logo { order: 0; }
+.exp-badges:not(:has(.ver-s)) { display: none; }
+
+/* Proyectos en recuadros, imagen pequeña */
+#proyectos .pieza.proj { border: 1px solid var(--linea) !important; border-radius: 20px !important; padding: 24px !important; background: #fff !important; }
+#proyectos .captura img { height: 140px; }
+#proyectos .captura { border-radius: 10px; }
+@media (max-width: 560px) { #proyectos .captura img { height: 120px; } #proyectos .pieza.proj { padding: 18px !important; } }
+/* Logos de cada sitio */
+.exp-row { padding-left: 56px !important; }
+.exp-logo { position: absolute; left: 0; top: 16px; width: 42px; height: 42px; border-radius: 10px; border: 1px solid var(--linea); background: #fff; object-fit: contain; }
+.exp-logo.ini { display: grid; place-items: center; font: 600 10px/1 var(--font-etiqueta); letter-spacing: 0; color: var(--verde); background: #eef4ff; border-color: transparent; }
 @media print { .captura { display: none; } }
 @media print { .ticker-wrap, .progress-bar, .cursor-bubble { display: none !important; } }
 
