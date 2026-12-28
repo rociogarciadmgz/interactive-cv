@@ -458,6 +458,18 @@ a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var
 .edu-cuerpo p { font-size: 14px; line-height: 23px; }
 /* Michelin sin caja: texto en coral */
 .michelin { padding: 0; border-radius: 0; background: none; color: var(--coral); font: 600 13px/20px var(--font-mono); letter-spacing: .06em; text-transform: uppercase; }
+/* Capturas de proyectos */
+.captura { display: block; margin-top: var(--space-2); border: 1px solid var(--linea); border-radius: var(--radius-md); overflow: hidden; background: #fff; text-decoration: none; transition: transform var(--dur-rapida); }
+.captura:hover { transform: translateY(-2px); }
+.captura-barra { display: flex; align-items: center; gap: 6px; padding: 8px 12px; border-bottom: 1px solid var(--linea); background: #f4f6f8; }
+.captura-barra i { width: 8px; height: 8px; border-radius: 50%; background: #d5d9df; }
+.captura-url { margin-left: var(--space-2); font: 600 11px/16px var(--font-mono); color: var(--tinta-suave); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.captura img { display: block; width: 100%; height: 250px; object-fit: cover; object-position: center; background: #fff; }
+.captura img[src*="grocery-red"] { object-fit: contain; background: #efedec; }
+.pieza.verde .captura { border-color: transparent; }
+.proj .proj-pie { margin-top: auto; }
+@media (max-width: 560px) { .captura img { height: 180px; } }
+@media print { .captura { display: none; } }
 @media print { .ticker-wrap, .progress-bar, .cursor-bubble { display: none !important; } }
 
 /* ---------- Móvil: una columna, la pieza verde primero ---------- */
