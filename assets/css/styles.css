@@ -789,7 +789,7 @@ a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var
 /* ===== Border draw ===== */
 .bd-svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; z-index: 2; }
 .bd-svg rect { fill: none; stroke: var(--bd-color, var(--verde)); stroke-width: 2; stroke-dasharray: 100; stroke-dashoffset: 100; transition: stroke-dashoffset .6s cubic-bezier(.65,0,.35,1); }
-:is(.btn, .pcard, .exp-row, .cert, .lista .item, .nav-item, .lang-pill button, .footer-email, .logo-rg):is(:hover, :focus-visible) > .bd-svg rect { stroke-dashoffset: 0; }
+:is(.btn, .pcard, .cert, .lista .item, .nav-item, .lang-pill button, .footer-email, .logo-rg):is(:hover, :focus-visible) > .bd-svg rect { stroke-dashoffset: 0; }
 .btn-1, .pcard.azul { --bd-color: #fff; }
 .pcard.coral { --bd-color: var(--marino); }
 #contacto .lista .item, #contacto .footer-email { --bd-color: var(--coral); }
@@ -797,6 +797,15 @@ a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var
 @media (prefers-reduced-motion: reduce) { .bd-svg rect { transition: none; } }
 .pcard:hover { border-top-right-radius: 22px; }
 .btn > .bd-svg { inset: 4px; width: calc(100% - 8px); height: calc(100% - 8px); }
+/* ===== Experiencia: vista previa limpia ===== */
+.exp-row .exp-company, .exp-row:hover .exp-company { color: var(--verde); }
+.exp-row:not(.open) .exp-location,
+.exp-row:not(.open) .exp-company-row .exp-location + *,
+.exp-row:not(.open) .exp-badges { display: none !important; }
+.exp-row.open .exp-location, .exp-row.open .exp-badges { animation: expAparece .35s ease both; }
+@keyframes expAparece { from { opacity: 0; transform: translateY(-3px); } to { opacity: 1; transform: none; } }
+.exp-row { cursor: pointer; }
+.exp-row:hover .exp-chevron { color: var(--verde); }
 @media print { .bd-svg { display: none; } }
 @media print { .captura { display: none; } }
 @media print { .ticker-wrap, .progress-bar, .cursor-bubble { display: none !important; } }
