@@ -838,6 +838,11 @@ a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var
 .pcard.azul { --bd-color: var(--verde); }
 .pcard.coral { --bd-color: var(--coral); }
 .nav-item > .bd-svg, .lang-pill button > .bd-svg { inset: -3px !important; width: calc(100% + 6px) !important; height: calc(100% + 6px) !important; }
+/* Recuadros de captura iguales en los dos proyectos */
+.pcard .pc-img { display: flex !important; width: 340px !important; max-width: 100% !important; height: 170px !important; flex: none !important; padding: 6px !important; background: #fff; box-sizing: border-box; }
+.pcard .pc-img img { width: 100% !important; height: 100% !important; object-fit: contain !important; border-radius: 8px; }
+.pcard.azul .pc-img img { object-fit: cover !important; }
+@media (max-width: 760px) { .pcard .pc-img { width: 100% !important; height: auto !important; aspect-ratio: 2 / 1; } }
 @media print { .bd-svg { display: none; } }
 @media print { .captura { display: none; } }
 @media print { .ticker-wrap, .progress-bar, .cursor-bubble { display: none !important; } }
