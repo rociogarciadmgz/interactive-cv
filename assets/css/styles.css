@@ -479,6 +479,10 @@ a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var
 .found-titulo { font-size: 24px; line-height: 30px; }
 .found-titulo::before { content: none; }
 .found-texto { font-size: 15px; line-height: 26px; color: var(--tinta-suave); }
+.skill .sk-ic.sk-logo, .skill:hover .sk-ic.sk-logo { color: inherit; }
+.sk-dos { display: inline-flex; gap: 4px; flex: none; }
+.sk-dos .sk-ic { width: 18px; height: 18px; }
+.about-texto p { font-size: 16px; line-height: 27px; }
 @media print { .captura { display: none; } }
 @media print { .ticker-wrap, .progress-bar, .cursor-bubble { display: none !important; } }
 
