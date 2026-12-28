@@ -421,6 +421,10 @@ a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var
   .found-grid { grid-template-columns: 1fr; }
 }
 
+/* Logos de LinkedIn y GitHub */
+.lista .cua { border: none; width: 40px; height: 40px; color: var(--tinta); }
+.lista .cua .logo-red { width: 28px; height: 28px; }
+.lista .item:hover .cua { color: var(--verde); }
 @media print { .ticker-wrap, .progress-bar, .cursor-bubble { display: none !important; } }
 
 /* ---------- Móvil: una columna, la pieza verde primero ---------- */
