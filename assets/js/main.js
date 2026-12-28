@@ -1,7 +1,7 @@
 const T = {
   es: {
     nav_about:"Sobre mí", sec_about:"Sobre mí", about_t:"De emplatar en una cocina a entender los datos del sector",
-    about_p1:"Empecé en el pase de un restaurante con estrella Michelin y después llevé la facturación y el inventario de una bodega de más de 400 referencias. En una hamburguesería di el salto a la tecnología: monté flujos de automatización en n8n para quitar trabajo manual y recortar tiempos de operaciones, y revisé los procesos de cocina. Desde entonces he ordenado los datos de compras de un grupo de restauración y he trabajado entre producto y datos en una empresa tech del sector, con métricas de delivery y dashboards para clientes.", about_p2:"Por eso, cuando miro los datos de un restaurante, sé lo que hay detrás de cada cifra. Disfruto la parte analítica, usar la estadística para decidir mejor, y construyo mis propias herramientas cuando no existen: una web app de ingeniería de menús y un análisis del gasto del súper de casa, por ejemplo.",
+    about_p1:"Vengo de la cocina y de las operaciones de restaurantes, y hoy trabajo con sus datos. Lo que más me engancha es la parte analítica: usar la estadística para entender qué pasa en un negocio y automatizar o construir con IA las herramientas que le faltan.",
     sec_found:"Mis bases", found_t:"La base sobre la que trabajo",
     f1_t:"Cocina", f1_d:"Sé lo que hay detrás de los datos de un restaurante.",
     f2_t:"Operaciones", f2_d:"Facturación, compras, inventario y calidad.",
@@ -71,7 +71,7 @@ const T = {
   },
   en: {
     nav_about:"About me", sec_about:"About me", about_t:"From plating dishes in a kitchen to understanding the industry's data",
-    about_p1:"I started on the pass at a Michelin-starred restaurant and then handled invoicing and inventory for a wine cellar with over 400 references. At a burger restaurant I made the jump into technology: I built automation flows in n8n to cut manual work and operational times, and reviewed kitchen processes. Since then I've organised a restaurant group's purchasing data and worked across product and data at a restaurant tech company, with delivery metrics and client dashboards.", about_p2:"That's why, when I look at a restaurant's data, I know what's behind every number. I enjoy the analytical side, using statistics to make better decisions, and I build my own tools when they don't exist yet: a menu engineering web app and an analysis of my household's grocery spending, for example.",
+    about_p1:"I come from restaurant kitchens and operations, and today I work with their data. What hooks me most is the analytical side: using statistics to understand what's happening in a business, and automating or building with AI the tools it's missing.",
     sec_found:"Foundations", found_t:"The base I work from",
     f1_t:"Kitchen", f1_d:"I know what's behind a restaurant's data.",
     f2_t:"Operations", f2_d:"Invoicing, purchasing, inventory and quality.",
