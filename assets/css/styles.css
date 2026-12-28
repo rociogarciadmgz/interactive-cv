@@ -1,27 +1,27 @@
-/* Rocío García — brand book (dic. 2026): Royal Blue, Powder Blue, Bone y rosa; Merriweather, Roboto Mono e IBM Plex Mono */
+/* Rocío García — brand book actual: fondo blanco, Ocean Navy, azul #3b82f6 y coral; Merriweather, Roboto Mono e IBM Plex Mono */
 :root, [data-theme="light"] {
-  --fondo: #f1e4d1;
-  --tarjeta: #fbf7f0;
-  --linea: #e0cfb6;
-  --borde-control: #8a93a3;
-  --tinta: #10162b;
-  --tinta-suave: #55596b;
-  --verde: #162660;
-  --on-verde: #f1e4d1;
-  --verde-suave: #d0e6fd;
-  --mantequilla: #fde7ec;
-  --mantequilla-suave: #fde7ec;
-  --lila: #d0e6fd;
-  --lila-suave: #d0e6fd;
-  --sobre-claro: #10162b;
-  --accion: #162660;
-  --on-accion: #f1e4d1;
-  --foco: #162660;
-  --dato-1: #162660;
-  --dato-2: #e8476e;
-  --dato-3: #d99a2b;
-  --dato-4: #2f8f6b;
-  --dato-5: #8a93a3;
+  --fondo: #ffffff;
+  --tarjeta: #ffffff;
+  --linea: #e4e6ea;
+  --borde-control: #9aa5b1;
+  --tinta: #0a2540;
+  --tinta-suave: #4a6075;
+  --verde: #3b82f6;
+  --on-verde: #ffffff;
+  --verde-suave: #f4f6f8;
+  --mantequilla: #ff6b6b;
+  --mantequilla-suave: #ff6b6b;
+  --lila: #0a2540;
+  --lila-suave: #ffffff;
+  --sobre-claro: #0a2540;
+  --accion: #3b82f6;
+  --on-accion: #ffffff;
+  --foco: #3b82f6;
+  --dato-1: #3b82f6;
+  --dato-2: #ff6b6b;
+  --dato-3: #0a2540;
+  --dato-4: #d99a2b;
+  --dato-5: #9aa5b1;
   --dato-contexto: #80918b;
   --calor-1: #dcebe3;
   --calor-2: #a9d0c0;
@@ -31,7 +31,9 @@
   --positivo: #1e7f55;
   --aviso: #a8670f;
   --negativo: #c0362c;
-  --rosa: #f0446c;
+  --rosa: #ff6b6b;
+  --coral: #ff6b6b;
+  --marino: #0a2540;
 }
 :root {
   --space-1: 4px;
@@ -42,9 +44,9 @@
   --space-8: 32px;
   --space-12: 48px;
   --space-20: 80px;
-  --radius-sm: 4px;
-  --radius-md: 10px;
-  --radius-lg: 20px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 24px;
   --radius-full: 9999px;
   --dur-rapida: 160ms;
   --dur-forma: 320ms;
@@ -145,13 +147,6 @@ a.pieza:hover .ico { transform: translate(4px, -4px); }
 /* ---------- Navegación ---------- */
 nav { position: sticky; top: 0; z-index: 50; background: var(--fondo); border-bottom: 1px solid var(--linea); }
 .nav-inner { max-width: calc(1200px + 2 * var(--space-8)); margin: 0 auto; padding: var(--space-3) var(--space-8); display: flex; align-items: center; gap: var(--space-2); }
-.nav-inner .logo-r { margin-right: auto; }
-.logo-r { position: relative; display: inline-grid; place-content: center; width: 44px; height: 44px; border-radius: 50%; background: var(--verde); text-decoration: none; transition: transform var(--dur-forma) var(--curva); }
-.logo-r span { display: grid; place-content: center; width: 34px; height: 34px; border: 2.5px solid var(--on-verde); border-radius: 50%; color: var(--on-verde); font: 700 19px/1 var(--font-titular); padding-top: 1px; }
-.logo-r span::first-letter { letter-spacing: 0; }
-.logo-r::after { content: ''; position: absolute; right: 1px; bottom: 3px; width: 13px; height: 13px; border-radius: 50%; background: var(--rosa); border: 2px solid var(--fondo); transition: transform var(--dur-forma) var(--curva); }
-.logo-r:hover { transform: rotate(-8deg); }
-.logo-r:hover::after { transform: scale(1.25); }
 .nav-links { display: flex; gap: var(--space-1); list-style: none; }
 .nav-item { display: block; padding: var(--space-3) var(--space-4); border-radius: var(--radius-md); font: 600 15px/20px var(--font-mono); text-decoration: none; transition: background-color var(--dur-rapida); }
 .nav-item:hover, .nav-item.active { background: var(--verde-suave); }
@@ -329,6 +324,70 @@ footer.section { padding-bottom: var(--space-20); }
   .hero.v-a .hero-tagline { grid-row: auto; }
   .hero.v-a .hero-datos { grid-column: 1; grid-row: auto; margin-top: var(--space-8); }
   .hero.v-a #cvDownload { grid-column: 1; grid-row: auto; }
+}
+
+
+/* ===== Brand book actual ===== */
+/* Logo RG. */
+.logo-rg { display: inline-flex; align-items: baseline; margin-right: auto; font: 600 24px/1 var(--font-mono); letter-spacing: -.02em; color: var(--tinta); text-decoration: none; }
+.logo-rg .r { color: var(--verde); }
+.logo-rg .p { color: var(--coral); margin-left: -.28em; }
+/* Navegación sin rellenos de color */
+.nav-item:hover, .nav-item.active { background: none; color: var(--verde); }
+.icb:hover { background: none; color: var(--verde); }
+.seg { background: #fff; }
+/* Cabecera abierta: etiqueta, nombre, línea, resumen y halos */
+.hero.v-a .hero-blob { display: block; }
+.hero-blob.b1 { background: var(--verde); opacity: .16; }
+.hero-blob.b2 { background: var(--coral); opacity: .22; }
+.hero-eyebrow { font: 600 13px/16px var(--font-mono); letter-spacing: .2em; text-transform: uppercase; color: var(--verde); margin-bottom: var(--space-6); }
+.hero.v-a .hero-eyebrow { grid-column: 1; grid-row: 1; align-self: start; }
+.hero.v-a .hero-name { grid-row: 2 / 3; }
+.hero.v-a .hero-linea { grid-column: 1; grid-row: 3; height: 1px; background: var(--linea); margin-top: var(--space-6); }
+.hero.v-a .hero-tagline { grid-row: 4; }
+.hero.v-a .hero-datos { grid-row: 2; align-self: end; }
+.hero.v-a #cvDownload { grid-row: 3 / 5; align-self: start; }
+.hero-datos > div + div { border-left-color: var(--coral) !important; }
+.btn-1 { border-radius: var(--radius-full); padding-inline: 24px; }
+/* Títulos de sección: Merriweather con ★ coral, sin números */
+.sec-label { font: 700 32px/40px var(--font-titular); letter-spacing: 0; text-transform: none; color: var(--tinta); margin-bottom: var(--space-8); }
+.sec-label::before { content: '★'; display: inline-block; margin-right: .4em; font-size: .5em; vertical-align: .35em; color: var(--coral); }
+/* Bloques sin caja: línea fina encima */
+.pieza:not(.verde):not(.marino):not(.mantequilla) { background: none; border: 0; border-top: 1px solid var(--linea); border-radius: 0; padding-left: 0; padding-right: 0; }
+a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var(--verde); }
+.pieza.marino { background: var(--marino); color: #fff; border-color: var(--marino); }
+.pieza.marino .t-sm, .pieza.marino .t-etiqueta { color: rgba(255,255,255,.8); }
+.exp-row { background: none; border: 0; border-top: 1px solid var(--linea); border-radius: 0; padding: var(--space-6) 0; }
+.exp-row:hover { background: none; }
+.exp-row:hover .exp-company { color: var(--verde); }
+.exp-row.open::before { background: var(--coral); border-color: var(--coral); }
+.timeline-fill { background: linear-gradient(var(--verde), var(--coral)); }
+.certs-grid { background: none; border: 0; border-radius: 0; overflow: visible; }
+.cert { border: 0 !important; border-top: 1px solid var(--linea) !important; padding: var(--space-6) var(--space-6) var(--space-6) 0; }
+.cert:hover { background: none; }
+.cert:hover .t-sub-sm { color: var(--verde); }
+/* Etiquetas en línea: sin caja, mono mayúsculas, separadas por · coral */
+.chip, .chip.ver-s, .skill-tags .chip { display: inline; padding: 0; border: 0; border-radius: 0; background: none; font: 600 11px/20px var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--tinta-suave); }
+.chip + .chip::before { content: '·'; margin: 0 .6em; color: var(--coral); font-weight: 700; }
+.exp-badges, .skill-tags { gap: 0 !important; column-gap: 0 !important; }
+.skill-tags { line-height: 28px; }
+/* Viñetas con ★ coral */
+.exp-bullets li::before { content: '★'; width: auto; height: auto; margin-top: 0; border-radius: 0; background: none; color: var(--coral); font-size: 12px; line-height: 22px; }
+/* Michelin: coral con texto Ocean Navy */
+.michelin { background: var(--coral); color: var(--tinta); }
+/* Contacto */
+.cua { background: none; border: 1px solid var(--linea); }
+/* Aparición escalonada al cargar */
+@media (prefers-reduced-motion: no-preference) {
+  .mosaico > *, .exp-row, .certs-grid > *, .skill-grupo { animation: subir .6s var(--curva) both; }
+  .mosaico > *:nth-child(2), .exp-row:nth-child(2), .certs-grid > *:nth-child(2), .skill-grupo:nth-child(2) { animation-delay: 80ms; }
+  .mosaico > *:nth-child(3), .exp-row:nth-child(3), .certs-grid > *:nth-child(3), .skill-grupo:nth-child(3) { animation-delay: 160ms; }
+  .mosaico > *:nth-child(4), .exp-row:nth-child(4), .certs-grid > *:nth-child(4), .skill-grupo:nth-child(4) { animation-delay: 240ms; }
+  @keyframes subir { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+}
+@media (max-width: 960px) {
+  .hero.v-a .hero-eyebrow, .hero.v-a .hero-name, .hero.v-a .hero-linea, .hero.v-a .hero-tagline, .hero.v-a .hero-datos, .hero.v-a #cvDownload { grid-row: auto; }
+  .sec-label { font-size: 26px; line-height: 34px; }
 }
 
 @media print { .ticker-wrap, .progress-bar, .cursor-bubble { display: none !important; } }
