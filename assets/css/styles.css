@@ -745,6 +745,12 @@ a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var
 .pc-img img { height: 140px; }
 .pc-desc { margin-bottom: 14px; }
 @media (max-width: 760px) { .pc-pie { position: static; margin-top: 14px; } .pc-img img { height: 130px; } }
+/* Capturas de proyecto enteras, sin recortar ni estirar */
+.pc-img { display: flex; justify-content: center; align-items: center; overflow: hidden; }
+.pcard.azul .pc-img { background: #efedec; border: 6px solid #fff; padding: 0; }
+.pcard.coral .pc-img { background: #fff; }
+.pc-img img, .pcard.coral .pc-img img { width: auto; max-width: 100%; height: 170px; object-fit: contain; background: transparent; border-radius: 6px; }
+@media (max-width: 760px) { .pc-img img, .pcard.coral .pc-img img { width: 100%; height: auto; } }
 @media print { .captura { display: none; } }
 @media print { .ticker-wrap, .progress-bar, .cursor-bubble { display: none !important; } }
 
