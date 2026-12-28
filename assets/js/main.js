@@ -1,7 +1,19 @@
 const T = {
   es: {
+    nav_about:"Sobre mí", sec_about:"Sobre mí", about_t:"De emplatar en una cocina a entender los datos del sector",
+    about_p1:"Empecé en Maruja Limón, un restaurante con estrella Michelin, preparando mise en place y emplatando durante el pase. Al año siguiente, en Pepe Vieira, pasé a la facturación y al inventario de la bodega, y ahí vi la otra parte de un restaurante.",
+    about_p2:"Desde entonces la tecnología ha sido mi forma de entender el sector. He automatizado procesos en una hamburguesería, he ordenado los datos de compras de un grupo de restauración y he trabajado con datos de delivery y producto en The Restaurant Data Company.",
+    about_p3:"Soy bastante friki de los datos y de la estadística, hasta el punto de analizar los tickets del súper de mi casa. Lo siguiente es meterme poco a poco más en la inteligencia artificial y usarla para crear herramientas útiles para la hostelería.",
+    sec_found:"Foundations", found_t:"La base sobre la que trabajo",
+    f1_t:"Cocina", f1_d:"He estado en el pase y en la mise en place. Cuando miro los datos de un restaurante, sé qué está pasando detrás.",
+    f2_t:"Operaciones", f2_d:"Facturación, compras, inventario y control de calidad. Sé cómo se mueve un negocio de hostelería en el día a día.",
+    f3_t:"Datos y estadística", f3_d:"Limpio datos, busco patrones y los explico de forma que se entiendan. Es la parte que más me engancha.",
+    f4_t:"Producto e IA", f4_d:"Escucho qué necesita el cliente y lo convierto en mejoras o en herramientas propias. Automatizo con n8n y sigo aprendiendo IA.",
+    aporte_label:"Lo que aporté",
+    exp0_aporte:"Un puente entre los clientes y el equipo tech, para que cada problema con los datos llegara bien explicado a quien podía resolverlo.",
+    exp1_aporte:"Orden. Dejé estructurada la base de datos de compras y la documentación interna, con dashboards para seguir la gestión del grupo.",
     nav_exp:"Experiencia", nav_edu:"Formación", nav_projects:"Proyectos", nav_skills:"Habilidades", nav_contact:"Contacto",
-    hero_tag:"De la cocina a los datos: ayudo a los restaurantes a decidir mejor.", shot_red:"Red de productos", shot_cover:"Portada",
+    hero_tag:"Empecé en la cocina y acabé enganchada a los datos.", shot_red:"Red de productos", shot_cover:"Portada",
     tk_data:"Análisis de Datos", tk_op:"Gestión Operativa", tk_n8n:"n8n", tk_sql:"SQL · Supabase",
     tk_fb:"F&B Management", tk_ds:"Data Studio", tk_menu:"Ingeniería de Menús", tk_cost:"Control de Costes", tk_ai:"Inteligencia Artificial",
     sec_exp:"Experiencia",
@@ -63,8 +75,20 @@ const T = {
     copied:"Email copiado ✓"
   },
   en: {
+    nav_about:"About me", sec_about:"About me", about_t:"From plating dishes in a kitchen to understanding the industry's data",
+    about_p1:"I started at Maruja Limón, a Michelin-starred restaurant, prepping mise en place and plating during service. The following year, at Pepe Vieira, I moved to invoicing and the wine cellar inventory, and that's where I saw the other side of a restaurant.",
+    about_p2:"Since then, technology has been my way of understanding the industry. I've automated processes at a burger restaurant, organised the purchasing data of a restaurant group and worked with delivery and product data at The Restaurant Data Company.",
+    about_p3:"I'm a bit of a data and statistics geek, to the point of analysing the grocery receipts at home. Next, I want to get further into artificial intelligence, step by step, and use it to build useful tools for hospitality.",
+    sec_found:"Foundations", found_t:"The base I work from",
+    f1_t:"Kitchen", f1_d:"I've worked the pass and the mise en place. When I look at a restaurant's data, I know what's happening behind it.",
+    f2_t:"Operations", f2_d:"Invoicing, purchasing, inventory and quality control. I know how a hospitality business runs day to day.",
+    f3_t:"Data and statistics", f3_d:"I clean data, look for patterns and explain them so they make sense. It's the part that hooks me most.",
+    f4_t:"Product and AI", f4_d:"I listen to what the client needs and turn it into improvements or tools of my own. I automate with n8n and keep learning AI.",
+    aporte_label:"What I brought",
+    exp0_aporte:"A bridge between clients and the tech team, so every data problem reached the person who could fix it, clearly explained.",
+    exp1_aporte:"Order. I left the purchasing database and internal documentation structured, with dashboards to track the group's management.",
     nav_exp:"Experience", nav_edu:"Education", nav_projects:"Projects", nav_skills:"Skills", nav_contact:"Contact",
-    hero_tag:"From the kitchen to the data: I help restaurants make better decisions.", shot_red:"Product network", shot_cover:"Cover",
+    hero_tag:"I started in the kitchen and ended up hooked on data.", shot_red:"Product network", shot_cover:"Cover",
     tk_data:"Data Analysis", tk_op:"Operations Management", tk_n8n:"n8n", tk_sql:"SQL · Supabase",
     tk_fb:"F&B Management", tk_ds:"Data Studio", tk_menu:"Menu Engineering", tk_cost:"Cost Control", tk_ai:"Artificial Intelligence",
     sec_exp:"Experience",
@@ -221,6 +245,7 @@ window.addEventListener('scroll', onScroll, { passive: true });
 function cmdkItems() {
   const go = id => () => $(id).scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth' });
   const items = [
+    { label: T[currentLang].nav_about, grp: 'g_section', run: go('#sobre-mi') },
     { label: T[currentLang].nav_projects, grp: 'g_section', run: go('#proyectos') },
     { label: T[currentLang].nav_exp, grp: 'g_section', run: go('#experiencia') },
     { label: T[currentLang].nav_edu, grp: 'g_section', run: go('#formacion') },
