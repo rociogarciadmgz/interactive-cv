@@ -280,7 +280,7 @@ function runCmdk(i) {
   openCmdk(false);
   if (item) item.run();
 }
-$('#cmdkBtn').addEventListener('click', () => openCmdk(true));
+$('#cmdkBtn')?.addEventListener('click', () => openCmdk(true));
 $('#cmdk').addEventListener('click', e => { if (e.target.id === 'cmdk') openCmdk(false); });
 $('#cmdkInput').addEventListener('input', () => { cmdk.sel = 0; renderCmdk(); });
 document.addEventListener('keydown', e => {
