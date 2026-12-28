@@ -539,6 +539,16 @@ a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var
   .hm-pieza { min-height: 120px; padding: 22px; }
 }
 @media (prefers-reduced-motion: reduce) { .hm-pieza:hover { transform: none; } }
+.sk-flag { width: 24px; height: 16px; border-radius: 3px; box-shadow: 0 0 0 1px var(--linea); }
+/* ===== Portada limpia ===== */
+.hero-limpia { max-width: calc(1200px + 2 * var(--space-8)); margin: 0 auto; padding: 96px var(--space-8) 72px; border-bottom: 1px solid var(--linea); }
+.hero-limpia .hero-name { font-size: clamp(48px, 7vw, 96px); line-height: 1; margin: 0 0 24px; }
+.hero-limpia .hero-areas { margin: 0 0 36px; }
+@media (max-width: 760px) { .hero-limpia { padding: 48px 20px 40px; } }
+.sk-app { border-radius: 5px; }
+/* Menos carga visual */
+.exp-badges, .exp-hint { display: none !important; }
+.exp-top { justify-content: flex-end; }
 @media print { .captura { display: none; } }
 @media print { .ticker-wrap, .progress-bar, .cursor-bubble { display: none !important; } }
 
