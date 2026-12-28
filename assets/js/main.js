@@ -256,7 +256,7 @@ function cmdkItems() {
     { label: t('a_lang'), grp: 'g_action', run: () => setLang(currentLang === 'es' ? 'en' : 'es') },
     { label: t('a_email'), grp: 'g_action', run: copyEmail },
     { label: t('a_pdf'), grp: 'g_action', run: () => $('#cvDownload').click() },
-    { label: 'LinkedIn', grp: 'g_link', run: () => window.open('https://linkedin.com/in/rocio-garcia-dominguez', '_blank', 'noopener') },
+    { label: 'LinkedIn', grp: 'g_link', run: () => window.open('https://linkedin.com/in/rociogarciadmgz', '_blank', 'noopener') },
     { label: 'GitHub', grp: 'g_link', run: () => window.open('https://github.com/rociogarciadmgz', '_blank', 'noopener') },
     { label: 'The Grocery Report', grp: 'g_link', run: () => window.open('https://rociogarciadmgz.github.io/the-grocery-report/#idea', '_blank', 'noopener') },
     { label: T[currentLang].tool_title, grp: 'g_link', run: () => window.open('https://rociogarciadmgz.github.io/menu-engineering/', '_blank', 'noopener') }
