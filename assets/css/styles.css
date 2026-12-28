@@ -452,7 +452,7 @@ a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var
 .exp-top { margin-bottom: 2px; }
 .exp-company-row { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: var(--space-3); }
 .exp-company-row .exp-location { margin: 0; font-size: 13px; }
-.exp-company-row .exp-location::before { content: '·'; color: var(--coral); margin-right: var(--space-3); }
+.exp-company-row .exp-location { margin-left: var(--space-2); }
 .exp-role { margin-top: 2px; }
 .edu-cuerpo .t-sub { font-size: clamp(24px, 2.6vw, 32px); line-height: 1.15; }
 .edu-cuerpo p { font-size: 14px; line-height: 23px; }
@@ -806,6 +806,14 @@ a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var
 @keyframes expAparece { from { opacity: 0; transform: translateY(-3px); } to { opacity: 1; transform: none; } }
 .exp-row { cursor: pointer; }
 .exp-row:hover .exp-chevron { color: var(--verde); }
+/* Prácticas junto al puesto, como etiqueta suave */
+.exp-row > .exp-rol-fila { order: 1; display: flex; align-items: center; flex-wrap: wrap; gap: 4px 10px; margin-top: 2px; }
+.exp-rol-fila .exp-role { margin: 0; }
+.exp-practicas { display: inline-flex; align-items: center; padding: 2px 8px; border-radius: 4px; background: #e6eefd; color: var(--verde); font: 600 11px/18px var(--font-etiqueta); letter-spacing: .08em; text-transform: uppercase; }
+.exp-row:not(.open) .exp-practicas { display: none; }
+.exp-row.open .exp-practicas { animation: expAparece .35s ease both; }
+.exp-practicas { font: 600 10px/16px "IBM Plex Mono", var(--font-mono), monospace !important; letter-spacing: .12em; padding: 2px 7px; }
+@media (max-width: 760px) { .exp-company-row .exp-location { margin-left: 0; } }
 @media print { .bd-svg { display: none; } }
 @media print { .captura { display: none; } }
 @media print { .ticker-wrap, .progress-bar, .cursor-bubble { display: none !important; } }
