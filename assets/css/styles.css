@@ -469,6 +469,16 @@ a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var
 .pieza.verde .captura { border-color: transparent; }
 .proj .proj-pie { margin-top: auto; }
 @media (max-width: 560px) { .captura img { height: 180px; } }
+/* Habilidades con logos */
+.skill-lista { display: flex; flex-direction: column; gap: 10px; margin-top: var(--space-3); }
+.skill { display: flex; align-items: center; gap: 10px; font: 400 14px/20px var(--font-texto); color: var(--tinta); }
+.skill .sk-ic { flex: none; width: 20px; height: 20px; color: var(--tinta); transition: color var(--dur-rapida); }
+.skill:hover .sk-ic { color: var(--verde); }
+/* Foundations como la referencia: línea azul arriba, sin estrella */
+.found { border-top: 3px solid var(--verde); padding-top: var(--space-6); gap: var(--space-4); }
+.found-titulo { font-size: 24px; line-height: 30px; }
+.found-titulo::before { content: none; }
+.found-texto { font-size: 15px; line-height: 26px; color: var(--tinta-suave); }
 @media print { .captura { display: none; } }
 @media print { .ticker-wrap, .progress-bar, .cursor-bubble { display: none !important; } }
 
