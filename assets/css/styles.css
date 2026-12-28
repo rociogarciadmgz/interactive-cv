@@ -660,6 +660,20 @@ a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var
   .hd-ahora { position: static; display: inline-flex; box-shadow: none; }
   .hero-dos .hl-inner { gap: 24px; }
 }
+/* Más coral en la portada */
+.hero-dos { position: relative; overflow: hidden; }
+.hero-dos::before { content: ''; position: absolute; width: 520px; height: 520px; right: -140px; top: -160px; border-radius: 50%; background: radial-gradient(circle, rgba(255,107,107,.28), rgba(255,107,107,0) 68%); pointer-events: none; }
+.hero-dos::after { content: ''; position: absolute; width: 380px; height: 380px; left: -160px; bottom: -200px; border-radius: 50%; background: radial-gradient(circle, rgba(59,130,246,.16), rgba(59,130,246,0) 68%); pointer-events: none; }
+.hero-dos .hl-inner { position: relative; z-index: 1; }
+.hero-rol::before { content: '★'; color: var(--coral); margin-right: 10px; }
+.hd-ahora-k { color: var(--coral); }
+.hd-visual { border-color: rgba(255,107,107,.45); }
+.hero-dos .hero-name .azul { position: relative; }
+.hero-dos .hero-name .azul::after { content: ''; position: absolute; left: 2px; right: 0; bottom: -6px; height: 6px; border-radius: 3px; background: var(--coral); }
+/* Halos de la portada a todo el ancho, sin bordes recortados */
+.hero-dos { max-width: none; padding-left: max(var(--space-8), calc((100% - 1200px) / 2)); padding-right: max(var(--space-8), calc((100% - 1200px) / 2)); }
+.hero-dos .hl-inner { max-width: 1200px; margin: 0 auto; }
+@media (max-width: 760px) { .hero-dos { padding-left: 20px; padding-right: 20px; } }
 @media print { .captura { display: none; } }
 @media print { .ticker-wrap, .progress-bar, .cursor-bubble { display: none !important; } }
 

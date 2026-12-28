@@ -66,7 +66,7 @@ const T = {
     cta_pdf:"Descargar CV (PDF)",
     cmdk_ph:"Busca una sección, habilidad o acción…", cmdk_empty:"Sin resultados",
     g_section:"Sección", g_action:"Acción", g_link:"Enlace",
-    a_lang:"Switch to English", a_email:"Copiar email", a_pdf:"Descargar CV en PDF",
+    a_lang:"Switch to English", a_email:"Escribir por Gmail", a_pdf:"Descargar CV en PDF",
     copied:"Email copiado ✓"
   },
   en: {
@@ -136,7 +136,7 @@ const T = {
     cta_pdf:"Download CV (PDF)",
     cmdk_ph:"Search a section, skill or action…", cmdk_empty:"No results",
     g_section:"Section", g_action:"Action", g_link:"Link",
-    a_lang:"Cambiar a español", a_email:"Copy email", a_pdf:"Download CV as PDF",
+    a_lang:"Cambiar a español", a_email:"Write via Gmail", a_pdf:"Download CV as PDF",
     copied:"Email copied ✓"
   }
 };
@@ -184,9 +184,7 @@ $$('.exp-row').forEach(row => {
 /* ---------- Email ---------- */
 function copyEmail(e) {
   if (e) e.preventDefault();
-  navigator.clipboard.writeText(CONFIG.email)
-    .then(() => toast(t('copied')))
-    .catch(() => { window.location.href = 'mailto:' + CONFIG.email; });
+  window.open('https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(CONFIG.email), '_blank', 'noopener');
 }
 
 /* ---------- Idioma (se recuerda y se detecta del navegador) ---------- */
