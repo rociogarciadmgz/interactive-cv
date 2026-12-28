@@ -846,6 +846,21 @@ a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var
 /* Pista para desplegar la experiencia */
 #experiencia .exp-hint { display: flex !important; align-items: center; gap: 8px; margin-top: 18px; padding-left: 0; font: 400 13px/20px var(--font-texto); color: var(--tinta-suave); }
 #experiencia .exp-hint::before { content: '↑'; color: var(--verde); font-weight: 600; }
+/* Imágenes de proyecto centradas */
+.pcard .pc-img { align-self: center !important; margin-left: auto !important; margin-right: auto !important; }
+/* Contacto más compacto */
+#contacto .contacto { min-height: 0 !important; padding: 28px 32px !important; gap: 14px; justify-content: center; }
+#contacto .footer-email { font-size: clamp(22px, 2.6vw, 34px) !important; line-height: 1.2 !important; }
+#contacto .lista .item { padding-top: 12px !important; padding-bottom: 12px !important; }
+#contacto { padding-top: 40px !important; padding-bottom: 40px !important; }
+@media (max-width: 760px) { #contacto .contacto { padding: 22px !important; } }
+#contacto .contacto { align-self: center; }
+#contacto .lista .item { min-height: 52px !important; padding-top: 8px !important; padding-bottom: 8px !important; }
+#contacto .footer-copy { margin-top: 12px !important; }
+/* Márgenes laterales algo más amplios */
+:root { --lado: clamp(24px, 5vw, 64px); }
+.section, .nav-inner { max-width: calc(1200px + 2 * var(--lado)) !important; padding-left: var(--lado) !important; padding-right: var(--lado) !important; }
+.hero-dos { padding-left: max(var(--lado), calc((100% - 1200px) / 2)) !important; padding-right: max(var(--lado), calc((100% - 1200px) / 2)) !important; }
 @media print { .bd-svg { display: none; } }
 @media print { .captura { display: none; } }
 @media print { .ticker-wrap, .progress-bar, .cursor-bubble { display: none !important; } }
