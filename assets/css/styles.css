@@ -669,7 +669,6 @@ a.pieza:not(.verde):not(.marino):hover { background: none; border-top-color: var
 .hd-ahora-k { color: var(--coral); }
 .hd-visual { border-color: rgba(255,107,107,.45); }
 .hero-dos .hero-name .azul { position: relative; }
-.hero-dos .hero-name .azul::after { content: ''; position: absolute; left: 2px; right: 0; bottom: -6px; height: 6px; border-radius: 3px; background: var(--coral); }
 /* Halos de la portada a todo el ancho, sin bordes recortados */
 .hero-dos { max-width: none; padding-left: max(var(--space-8), calc((100% - 1200px) / 2)); padding-right: max(var(--space-8), calc((100% - 1200px) / 2)); }
 .hero-dos .hl-inner { max-width: 1200px; margin: 0 auto; }
